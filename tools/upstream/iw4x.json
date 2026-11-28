@@ -1,19 +1,19 @@
 {
-  "fingerprint": "b57ea8a13507",
+  "fingerprint": "f6366aa8e6fd",
   "sources": [
     {
       "name": "iw4x/iw4x-client",
       "kind": "release",
-      "version": "r5318",
-      "url": "https://github.com/iw4x/iw4x-client/releases/tag/r5318",
-      "key": "b333a7be4fce4b4603b0e39ab2148ec87cd0e5e9322be1f81ffb311a712c24c2"
+      "version": "r5423",
+      "url": "https://github.com/iw4x/iw4x-client/releases/tag/r5423",
+      "key": "5a84f54c01a552c3f3cc607c0d21e38dafbfa2cdee62d22ccc29f6ae27e3ccca"
     },
     {
       "name": "iw4x/iw4x-rawfiles",
       "kind": "release",
-      "version": "v0.2.43",
-      "url": "https://github.com/iw4x/iw4x-rawfiles/releases/tag/v0.2.43",
-      "key": "b0d9ce820c3cd68ac18e89fa45009cd8e11540320f13a771e5d74ea70fc08f81"
+      "version": "v0.3.0",
+      "url": "https://github.com/iw4x/iw4x-rawfiles/releases/tag/v0.3.0",
+      "key": "05c67e3947d769196884c5df31c5cba1e3b00a563a8eded68af3a4530b4dcac6"
     },
     {
       "name": "alterware/alterware-launcher",
