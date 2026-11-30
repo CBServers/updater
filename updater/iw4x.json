@@ -11,8 +11,8 @@
     ],
     [
         "companion64.dll",
-        492544,
-        "DE97C737A3F0FF78E9828395F445EFDA30FF8F84"
+        493568,
+        "34DCB4C3DD706577198EBBC96CC84ED6CA54AB46"
     ],
     [
         "crash-reporter/Sentry.CrashReporter",
@@ -25,94 +25,19 @@
         "33B29FBA12F5A78DE4A6FFEA93AD43A3D6651931"
     ],
     [
-        "iw4x/html/img/background_default.png",
-        426091,
-        "4AD0FACFB97D529E5AD9848BAB7663A780E3ECFE"
-    ],
-    [
-        "iw4x/html/index.html",
-        757,
-        "19009F8A2A017EBE97CE75DE61BF7902F9533214"
-    ],
-    [
-        "iw4x/html/script.js",
-        2705,
-        "DBCD757E34DA8BCB94CD5F44CD2CC5F035FD1B6B"
-    ],
-    [
-        "iw4x/html/style.css",
-        1518,
-        "BCB42CDD728A9775D4ACA707691C97B3102C1B40"
-    ],
-    [
-        "iw4x/images/icon.png",
-        9688,
-        "2A151913C37173E380A1DF6D7634559F18B98BB3"
-    ],
-    [
-        "iw4x/images/logo.bmp",
-        146538,
-        "9CC47CA91DA2F0C89F9ADB8F58731462BC61E453"
-    ],
-    [
-        "iw4x/images/splash.bmp",
-        1474698,
-        "3B9A947D572AD517095A85CBB8EBA59EA6535B00"
-    ],
-    [
-        "iw4x/iw4x_00.iwd",
-        13811396,
-        "697536F0A28CBF2799BE9604750EB7057569F712"
-    ],
-    [
-        "iw4x/iw4x_01.iwd",
-        76961572,
-        "8868A2C0E9EE53B0A1ED0C4D85E82FA67B922434"
-    ],
-    [
-        "iw4x/iw4x_02.iwd",
-        112,
-        "6D3AC8E74EDF6CEF1E0CC7BADB107D8E0A23537E"
-    ],
-    [
-        "iw4x/iw4x_03.iwd",
-        252304399,
-        "0368EB3F6A4D4291BDD2114AAFA2E622822F63A2"
-    ],
-    [
-        "iw4x/iw4x_04.iwd",
-        58675230,
-        "4028479C3BDFB7CFAEB3FE7781BD383EA0CAA060"
-    ],
-    [
-        "iw4x/iw4x_05.iwd",
-        264700029,
-        "EBF4D211AD569AD58EADAEBA66825C5801EA8FAD"
-    ],
-    [
-        "iw4x/playlists_default.info",
-        60196,
-        "0E9FBE6E7C550BD3FC009FFAD7264C4E1AF953BD"
-    ],
-    [
-        "iw4x/video/IW_logo.bik",
-        10530840,
-        "EA7E66E6EBFD26798C7937805284F0C7239C24D1"
-    ],
-    [
         "iw4x.dll",
-        4933120,
-        "9D400B3D83095B750F7659164352DFE4DD9C1002"
+        5808128,
+        "053B6D4740C856E78C4232F386CFE3252D45A780"
     ],
     [
         "iw4x.exe",
-        3932160,
-        "E1A6FE5B079398116C7937BE323A1472A7C5FC2A"
+        4644352,
+        "56D05827C6F31EF3D488B3800DB643312AD2C722"
     ],
     [
         "linux/companion",
-        1729472,
-        "29E43E96C3B84D3BD1BB06505B8FD6AD93638A34"
+        1741808,
+        "1A5F48F54772F1D4E483879037C1AD314B3A2E66"
     ],
     [
         "linux/crash-reporter",
@@ -121,23 +46,98 @@
     ],
     [
         "linux/lib/companion/haswell/libcompanion.so",
-        10168,
-        "DB8EA3BF1BC3FE95DED7E8EF886E59EF7AD6381E"
+        1372296,
+        "BEA12B60828AA5A4C773867D4F991B132623325F"
     ],
     [
         "linux/lib/companion/i686/libcompanion.so",
-        1407636,
-        "A6BF2A81D59AFE7409925BA082E1FF95E332B050"
+        1419924,
+        "C52D63683D87FA3B88AEAB5C66E7D7C4766EDEBD"
     ],
     [
         "linux/lib/companion/x86_64/libcompanion.so",
-        10168,
-        "DB8EA3BF1BC3FE95DED7E8EF886E59EF7AD6381E"
+        1372296,
+        "BEA12B60828AA5A4C773867D4F991B132623325F"
     ],
     [
         "linux/lib/companion/xeon_phi/libcompanion.so",
-        10168,
-        "DB8EA3BF1BC3FE95DED7E8EF886E59EF7AD6381E"
+        1372296,
+        "BEA12B60828AA5A4C773867D4F991B132623325F"
+    ],
+    [
+        "main/iw4x/x86/html/img/background_default.png",
+        426091,
+        "4AD0FACFB97D529E5AD9848BAB7663A780E3ECFE"
+    ],
+    [
+        "main/iw4x/x86/html/index.html",
+        757,
+        "19009F8A2A017EBE97CE75DE61BF7902F9533214"
+    ],
+    [
+        "main/iw4x/x86/html/script.js",
+        2705,
+        "DBCD757E34DA8BCB94CD5F44CD2CC5F035FD1B6B"
+    ],
+    [
+        "main/iw4x/x86/html/style.css",
+        1518,
+        "BCB42CDD728A9775D4ACA707691C97B3102C1B40"
+    ],
+    [
+        "main/iw4x/x86/images/icon.png",
+        9688,
+        "2A151913C37173E380A1DF6D7634559F18B98BB3"
+    ],
+    [
+        "main/iw4x/x86/images/logo.bmp",
+        146538,
+        "9CC47CA91DA2F0C89F9ADB8F58731462BC61E453"
+    ],
+    [
+        "main/iw4x/x86/images/splash.bmp",
+        1474698,
+        "3B9A947D572AD517095A85CBB8EBA59EA6535B00"
+    ],
+    [
+        "main/iw4x/x86/iw4x_00.iwd",
+        13811463,
+        "BCBF268EA355470AEEF842CD3C991BE7517800CB"
+    ],
+    [
+        "main/iw4x/x86/iw4x_01.iwd",
+        76961572,
+        "8868A2C0E9EE53B0A1ED0C4D85E82FA67B922434"
+    ],
+    [
+        "main/iw4x/x86/iw4x_02.iwd",
+        112,
+        "6D3AC8E74EDF6CEF1E0CC7BADB107D8E0A23537E"
+    ],
+    [
+        "main/iw4x/x86/iw4x_03.iwd",
+        252304399,
+        "0368EB3F6A4D4291BDD2114AAFA2E622822F63A2"
+    ],
+    [
+        "main/iw4x/x86/iw4x_04.iwd",
+        58675230,
+        "4028479C3BDFB7CFAEB3FE7781BD383EA0CAA060"
+    ],
+    [
+        "main/iw4x/x86/iw4x_05.iwd",
+        264700029,
+        "EBF4D211AD569AD58EADAEBA66825C5801EA8FAD"
+    ],
+    [
+        "main/iw4x/x86/playlists_default.info",
+        60196,
+        "0E9FBE6E7C550BD3FC009FFAD7264C4E1AF953BD"
+    ],
+    [
+        "main/iw4x/x86/video/IW_logo.bik",
+        10530840,
+        "EA7E66E6EBFD26798C7937805284F0C7239C24D1"
     ],
     [
         "miles/milesEq.flt",
@@ -176,306 +176,306 @@
     ],
     [
         "Unlinker.exe",
-        7487488,
-        "15797E9CACFF686972EB6477FAC300C2706D5A8E"
+        4574208,
+        "5CD2E393C74411773061EEC9A57726117FEFC806"
     ],
     [
-        "zone/patch/co_hunted_load.ff",
+        "zone/iw4x/x86/patch/co_hunted_load.ff",
         617,
         "23D209DF8EEA52823736E901CDEC1883C2AC16FC"
     ],
     [
-        "zone/patch/favela_escape_load.ff",
+        "zone/iw4x/x86/patch/favela_escape_load.ff",
         621,
         "C9F155B3C036E8B95CEBDE6F8B1947B4D5BFF18E"
     ],
     [
-        "zone/patch/iw4x_code_post_gfx_mp.ff",
+        "zone/iw4x/x86/patch/iw4x_code_post_gfx_mp.ff",
         93552,
         "B7FF788BAE2F84AEC0891E80F71ED3D2662FFD61"
     ],
     [
-        "zone/patch/iw4x_localized_english.ff",
-        10879,
-        "35AA3BA88F16D02CB66776C0DE6A198B163EF4B6"
+        "zone/iw4x/x86/patch/iw4x_localized_english.ff",
+        10910,
+        "44E351704D3C7FA36A88AC66BDCFB4D698E1544A"
     ],
     [
-        "zone/patch/iw4x_localized_french.ff",
-        12102,
-        "279653CA27387B4B795E95B220FD315E9AD3F6E9"
+        "zone/iw4x/x86/patch/iw4x_localized_french.ff",
+        12134,
+        "D73E02077AB29442E512F3203CFA7EECDCE6717A"
     ],
     [
-        "zone/patch/iw4x_localized_german.ff",
-        11395,
-        "2EE79430BC83F29A2FF3ABEF46BB4AA5E1D1B9BC"
+        "zone/iw4x/x86/patch/iw4x_localized_german.ff",
+        11431,
+        "5A7ADBB6D5D8E35AE7345B1D71509029EDC7EA91"
     ],
     [
-        "zone/patch/iw4x_localized_italian.ff",
-        11372,
-        "A110F44DA155B7F2FF9B11B172E12D5CCF302ABC"
+        "zone/iw4x/x86/patch/iw4x_localized_italian.ff",
+        11411,
+        "2BE4046B08B72077CFE1404BBA6855C16ADF4EB0"
     ],
     [
-        "zone/patch/iw4x_localized_polish.ff",
-        11782,
-        "97BAF5CE3FA211E16B602C4ACB6383D29E47DA38"
+        "zone/iw4x/x86/patch/iw4x_localized_polish.ff",
+        11817,
+        "D820FAF4B7CBF16B293F80A7923D02B25E0A2DCE"
     ],
     [
-        "zone/patch/iw4x_localized_russian.ff",
-        12588,
-        "2A13CCE769C943B16F85890D6B0405F75215BE35"
+        "zone/iw4x/x86/patch/iw4x_localized_russian.ff",
+        12624,
+        "0F5395D89DF294778F737C201CCE9350526B46F9"
     ],
     [
-        "zone/patch/iw4x_localized_spanish.ff",
-        11855,
-        "384A69C09B8543309639A06C4FAF73F4E36DBA8F"
+        "zone/iw4x/x86/patch/iw4x_localized_spanish.ff",
+        11895,
+        "A6620C8704785FF2165AA33B5962210223719F19"
     ],
     [
-        "zone/patch/iw4x_patch_mp.ff",
+        "zone/iw4x/x86/patch/iw4x_patch_mp.ff",
         11003041,
         "DB51EE8A4E7EA9CF21BA0DAEB20669BDA3C42FC3"
     ],
     [
-        "zone/patch/iw4x_team_delta_multicam.ff",
+        "zone/iw4x/x86/patch/iw4x_team_delta_multicam.ff",
         4966988,
         "F5955E15784760FC9CDEF4CD2C31AF1AB5C24413"
     ],
     [
-        "zone/patch/iw4x_team_gign_paris.ff",
+        "zone/iw4x/x86/patch/iw4x_team_gign_paris.ff",
         3400403,
         "B485C1CA5E6F6CAB9E1A9CA3C65F42CE36554875"
     ],
     [
-        "zone/patch/iw4x_team_iw3_opfor_desert.ff",
+        "zone/iw4x/x86/patch/iw4x_team_iw3_opfor_desert.ff",
         2480386,
         "AE3DAC8B84DBF9DC2436AE50B65E6C10AF99D650"
     ],
     [
-        "zone/patch/iw4x_team_iw3_sas_urban.ff",
+        "zone/iw4x/x86/patch/iw4x_team_iw3_sas_urban.ff",
         2296493,
         "D035C6F6EE952D66461359CD6C44D27DCE9906DC"
     ],
     [
-        "zone/patch/iw4x_team_iw3_sas_woodland.ff",
+        "zone/iw4x/x86/patch/iw4x_team_iw3_sas_woodland.ff",
         2865161,
         "903A26C2366ABE8773479D63B58AD1476781E6DC"
     ],
     [
-        "zone/patch/iw4x_team_iw3_spetsnaz_urban.ff",
+        "zone/iw4x/x86/patch/iw4x_team_iw3_spetsnaz_urban.ff",
         2443455,
         "33C01682E8DAA7FEE180713C86C5708F8CEBD037"
     ],
     [
-        "zone/patch/iw4x_team_iw3_spetsnaz_woodland.ff",
+        "zone/iw4x/x86/patch/iw4x_team_iw3_spetsnaz_woodland.ff",
         2702050,
         "1A4DB9C68E0D81C7AA5233E49C51CD107566CD12"
     ],
     [
-        "zone/patch/iw4x_team_iw3_usmc_desert.ff",
+        "zone/iw4x/x86/patch/iw4x_team_iw3_usmc_desert.ff",
         2427290,
         "B065E40C8AC1245F780566360553E0C490913F55"
     ],
     [
-        "zone/patch/iw4x_team_militia.ff",
+        "zone/iw4x/x86/patch/iw4x_team_militia.ff",
         2184621,
         "8978AE19A9DDA2BCCC3BF7CBCEBC27E948E759C0"
     ],
     [
-        "zone/patch/iw4x_team_opforce_africa.ff",
+        "zone/iw4x/x86/patch/iw4x_team_opforce_africa.ff",
         2405903,
         "75E1BE5CE55B0165C7A55897F6C6DB6A84ECEC99"
     ],
     [
-        "zone/patch/iw4x_team_opforce_air.ff",
+        "zone/iw4x/x86/patch/iw4x_team_opforce_air.ff",
         2853828,
         "C0612AE70A7BA689EC7F54F018BA29103ACEF509"
     ],
     [
-        "zone/patch/iw4x_team_opforce_airborne.ff",
+        "zone/iw4x/x86/patch/iw4x_team_opforce_airborne.ff",
         2875377,
         "92B5D75BD8E3A1C3613DDD175DED2F7463D78887"
     ],
     [
-        "zone/patch/iw4x_team_opforce_arctic.ff",
+        "zone/iw4x/x86/patch/iw4x_team_opforce_arctic.ff",
         2524516,
         "F3031BCEB9F6BA8CD545B739A4B43E57B7F539C6"
     ],
     [
-        "zone/patch/iw4x_team_opforce_composite.ff",
+        "zone/iw4x/x86/patch/iw4x_team_opforce_composite.ff",
         2407542,
         "1E44DA81F7CC7BA38DD69CF580ACC6306FA93DEC"
     ],
     [
-        "zone/patch/iw4x_team_opforce_henchmen.ff",
+        "zone/iw4x/x86/patch/iw4x_team_opforce_henchmen.ff",
         4906948,
         "0D70CAF8B14258798947BE648CA587486B2F24E2"
     ],
     [
-        "zone/patch/iw4x_team_opforce_snow.ff",
+        "zone/iw4x/x86/patch/iw4x_team_opforce_snow.ff",
         3011992,
         "B02008B09BCCBC3E349AD2AFF266BA5BA8751649"
     ],
     [
-        "zone/patch/iw4x_team_opforce_urban.ff",
+        "zone/iw4x/x86/patch/iw4x_team_opforce_urban.ff",
         2786824,
         "AC1D30222976F48F7277B1EBE79E5122500AE39E"
     ],
     [
-        "zone/patch/iw4x_team_opforce_woodland.ff",
+        "zone/iw4x/x86/patch/iw4x_team_opforce_woodland.ff",
         2813028,
         "7500B519D8ECB06F8217E1DD0CD39FDC343D3F61"
     ],
     [
-        "zone/patch/iw4x_team_pmc_africa.ff",
+        "zone/iw4x/x86/patch/iw4x_team_pmc_africa.ff",
         3390287,
         "82D00E5782821B4B0C9C46802FC79BAA9835FB30"
     ],
     [
-        "zone/patch/iw4x_team_sas_urban.ff",
+        "zone/iw4x/x86/patch/iw4x_team_sas_urban.ff",
         3113832,
         "A73BB9F6A98CF02FF3AFD3B78ABDF4097CE559A0"
     ],
     [
-        "zone/patch/iw4x_team_seals_udt.ff",
+        "zone/iw4x/x86/patch/iw4x_team_seals_udt.ff",
         2856360,
         "9AC338EE75A7A46054F731B6B0916E2D5F154C2C"
     ],
     [
-        "zone/patch/iw4x_team_socom_141_arctic.ff",
+        "zone/iw4x/x86/patch/iw4x_team_socom_141_arctic.ff",
         3366362,
         "F2B35E9B4CA705679EBC381DE8C457872D700218"
     ],
     [
-        "zone/patch/iw4x_team_socom_141_desert.ff",
+        "zone/iw4x/x86/patch/iw4x_team_socom_141_desert.ff",
         3270555,
         "78837DAECCB2B05E7D398BE8F388374F54D4BBBA"
     ],
     [
-        "zone/patch/iw4x_team_socom_141_forest.ff",
+        "zone/iw4x/x86/patch/iw4x_team_socom_141_forest.ff",
         3282389,
         "9C720FA08CDED131D815A6AA0A586AAC0CC97FBC"
     ],
     [
-        "zone/patch/iw4x_team_us_army.ff",
+        "zone/iw4x/x86/patch/iw4x_team_us_army.ff",
         3040038,
         "46D8EF62D32CA1BDE6FBAED83D6B4CA6D4ABE652"
     ],
     [
-        "zone/patch/iw4x_ui_mp.ff",
+        "zone/iw4x/x86/patch/iw4x_ui_mp.ff",
         1324,
         "9518231DC1431CCECB6CD0DDD508BAAD60CCC0BC"
     ],
     [
-        "zone/patch/iw4_credits_load.ff",
+        "zone/iw4x/x86/patch/iw4_credits_load.ff",
         619,
         "6136314F5F34A4556AC91AD2F1CB242488547215"
     ],
     [
-        "zone/patch/mp_rust_long_load.ff",
+        "zone/iw4x/x86/patch/mp_rust_long_load.ff",
         622,
         "00ED0C3E1160A7B18FEDA94829077A455EAC72D5"
     ],
     [
-        "zone/patch/mp_shipment_load.ff",
+        "zone/iw4x/x86/patch/mp_shipment_load.ff",
         620,
         "8AE1578BF079845F458EF8EC8224D6E128452287"
     ],
     [
-        "zone/patch/mp_shipment_long_load.ff",
+        "zone/iw4x/x86/patch/mp_shipment_long_load.ff",
         624,
         "F9039B5B7B5D27492C2E905943ABD91575FE7EC2"
     ],
     [
-        "zone/patch/oilrig_load.ff",
+        "zone/iw4x/x86/patch/oilrig_load.ff",
         617,
         "F561F1AA6525890A265CBB3F7B9186D9F21393FF"
     ],
     [
-        "zone/patch/patch_co_hunted.ff",
+        "zone/iw4x/x86/patch/patch_co_hunted.ff",
         35027,
         "26FFCC35C9E07624A311B6B2E23424D42CBFFA6A"
     ],
     [
-        "zone/patch/patch_mp_bloc.ff",
+        "zone/iw4x/x86/patch/patch_mp_bloc.ff",
         1648,
         "EFE200AB4430C89BC766406162AAB52FB0CC3255"
     ],
     [
-        "zone/patch/patch_mp_bloc_sh.ff",
+        "zone/iw4x/x86/patch/patch_mp_bloc_sh.ff",
         72762,
         "8734F3E9CAEC907129A113C4554BF4EC40A4C68D"
     ],
     [
-        "zone/patch/patch_mp_bog_sh.ff",
+        "zone/iw4x/x86/patch/patch_mp_bog_sh.ff",
         45329,
         "C5C5C30D4D211126E4A13D66D780FAA0EBF40368"
     ],
     [
-        "zone/patch/patch_mp_cargoship.ff",
+        "zone/iw4x/x86/patch/patch_mp_cargoship.ff",
         405393,
         "3435D84A52FE80F77FB5A20711C0C02EA83637CB"
     ],
     [
-        "zone/patch/patch_mp_cargoship_sh.ff",
+        "zone/iw4x/x86/patch/patch_mp_cargoship_sh.ff",
         95311,
         "73A8A99BF69F772C8A4ADA501013E672E94B47C8"
     ],
     [
-        "zone/patch/patch_mp_crash_tropical.ff",
+        "zone/iw4x/x86/patch/patch_mp_crash_tropical.ff",
         286373,
         "FD4FD6BD328652DDE39BA33682F3B3BE44E2D0B3"
     ],
     [
-        "zone/patch/patch_mp_cross_fire.ff",
+        "zone/iw4x/x86/patch/patch_mp_cross_fire.ff",
         1282,
         "9C84510592385B1B5FFF737B2928C92779FC6935"
     ],
     [
-        "zone/patch/patch_mp_estate_tropical.ff",
+        "zone/iw4x/x86/patch/patch_mp_estate_tropical.ff",
         855950,
         "D88008683B2AB7E06F4F5B7BB20B5847DBC6B0B2"
     ],
     [
-        "zone/patch/patch_mp_fav_tropical.ff",
+        "zone/iw4x/x86/patch/patch_mp_fav_tropical.ff",
         907362,
         "53BC91E4312E61E3B25A83BA967EE0CFD9A21500"
     ],
     [
-        "zone/patch/patch_mp_firingrange.ff",
+        "zone/iw4x/x86/patch/patch_mp_firingrange.ff",
         148195,
         "018BC6A6541602B5A0E3B5A6278AAA4A9A809BD1"
     ],
     [
-        "zone/patch/patch_mp_killhouse.ff",
+        "zone/iw4x/x86/patch/patch_mp_killhouse.ff",
         1284,
         "37478F95B3D0D957F392FC0E39D51C0B0F0107E1"
     ],
     [
-        "zone/patch/patch_mp_nuked.ff",
+        "zone/iw4x/x86/patch/patch_mp_nuked.ff",
         80835,
         "C65E0006339915EB121ED853B59993A6F86E6704"
     ],
     [
-        "zone/patch/patch_mp_rust_long.ff",
+        "zone/iw4x/x86/patch/patch_mp_rust_long.ff",
         22482,
         "E1611E56AAA2B422BD5D64B34187262297568179"
     ],
     [
-        "zone/patch/patch_mp_shipment_long.ff",
+        "zone/iw4x/x86/patch/patch_mp_shipment_long.ff",
         87206,
         "970D50F56656694210C8D79FFA3F674183C9D035"
     ],
     [
-        "zone/patch/patch_mp_storm_spring.ff",
+        "zone/iw4x/x86/patch/patch_mp_storm_spring.ff",
         121258,
         "57A99B2C99EA3D97AFCC3C5FA617734234972099"
     ],
     [
-        "zone/patch/patch_oilrig.ff",
+        "zone/iw4x/x86/patch/patch_oilrig.ff",
         36146,
         "8BAAD9E77CC2A806F39FAC6FA210E7156A033C81"
     ],
     [
-        "zone/zonebuilder/zonebuilder_minigun.ff",
+        "zone/iw4x/x86/zonebuilder/zonebuilder_minigun.ff",
         2139088,
         "AB81F58A58AE6BD39BF81DB05DD71B2658B84592"
     ],
@@ -485,6 +485,6 @@
         "BEEBCBDB5F515237E26A87C98F7ED5F0C385778E"
     ],
     {
-        "ManifestHash": "F1F018135C7009C9D9B9D405EFF797594F3636A85D5D0DB62AE300A4DA4790A5"
+        "ManifestHash": "C72F48F0445EE6F4E17BFC157D991C18E10143964819D456D46786FABB32D924"
     }
 ]
