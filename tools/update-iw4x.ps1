@@ -14,6 +14,44 @@ $hasherExe = Join-Path $scriptDir "update-hasher.exe"
 $ghHeaders = @{ "User-Agent" = "PowerShell" }
 if ($env:GITHUB_TOKEN) { $ghHeaders["Authorization"] = "Bearer $env:GITHUB_TOKEN" }
 
+# The client moves the old layout at each start, so files go where IW4x's own launcher installs them
+function Get-Iw4xInstallPath {
+    param([string]$Name)
+    $path = $Name -replace '\\', '/'
+    if ($path -ieq "iw4x (x86).exe") { return "iw4x.exe" }
+    if ($path -clike "codo/*") { $path = "zone/" + $path.Substring(5) }
+    if ($path -clike "zone/*") {
+        if ($path -clike "zone/iw4x/x86/*" -or $path -clike "zone/iw4x/x64/*") { return $path }
+        return "zone/iw4x/x86/" + $path.Substring(5)
+    }
+    if ($path -clike "iw4x/*") { return "main/iw4x/x86/" + $path.Substring(5) }
+    if (-not $path.Contains("/")) {
+        if ($path -ilike "*.iwd") { return "main/iw4x/x86/$path" }
+        if ($path -ilike "*.ff") { return "zone/iw4x/x86/dlc/$path" }
+    }
+    $path
+}
+
+function Remove-Iw4xOldLayout {
+    param([string]$Dir)
+    $root = [System.IO.Path]::GetFullPath($Dir).TrimEnd('\', '/') + [System.IO.Path]::DirectorySeparatorChar
+    $targets = @(Join-Path $Dir "iw4x")
+    $zoneDir = Join-Path $Dir "zone"
+    if (Test-Path -LiteralPath $zoneDir) {
+        $targets += Get-ChildItem -LiteralPath $zoneDir -Force | Where-Object { $_.Name -ne "iw4x" } | ForEach-Object { $_.FullName }
+    }
+    foreach ($target in $targets) {
+        $full = [System.IO.Path]::GetFullPath($target)
+        if (-not $full.StartsWith($root, [System.StringComparison]::OrdinalIgnoreCase)) {
+            throw "Refusing to remove $full, which is outside $root"
+        }
+        if (Test-Path -LiteralPath $full) {
+            Write-Host "Removing old layout: $($full.Substring($root.Length))"
+            Remove-Item -LiteralPath $full -Recurse -Force
+        }
+    }
+}
+
 # 1. Download release.zip from iw4x-rawfiles
 Write-Host "Downloading iw4x rawfiles..."
 $rawfilesApi = "https://api.github.com/repos/iw4x/iw4x-rawfiles/releases/latest"
@@ -52,10 +90,13 @@ if (Test-Path $extractPath) {
 }
 Expand-Archive -Path $zipPath -DestinationPath $extractPath -Force
 
+# Files left at the old paths would stay in the manifest
+Remove-Iw4xOldLayout $iw4xDir
+
 # Copy all extracted files into iw4x directory
 Get-ChildItem -Path $extractPath -Recurse -File | ForEach-Object {
     $relativePath = $_.FullName.Substring($extractPath.Length + 1)
-    $destPath = Join-Path $iw4xDir $relativePath
+    $destPath = Join-Path $iw4xDir (Get-Iw4xInstallPath $relativePath)
     $destDir = Split-Path -Parent $destPath
     if (-not (Test-Path $destDir)) {
         New-Item -ItemType Directory -Path $destDir -Force | Out-Null
@@ -92,6 +133,18 @@ Move-Item $hashedJson -Destination $destJson -Force
 # 8. Cleanup - remove hasher from iw4x directory
 Write-Host "Cleaning up..."
 Remove-Item $hasherDest
+
+# 9. A path the client moves at start would be downloaded again at every Play
+$oldPaths = foreach ($row in (Get-Content -Raw $destJson | ConvertFrom-Json)) {
+    if ($row -isnot [array]) { continue }
+    $name = $row[0] -replace '\\', '/'
+    if ($name -like "iw4x/*" -or $name -like "codo/*" -or ($name -like "zone/*" -and $name -notlike "zone/iw4x/*")) { $name }
+}
+if ($oldPaths) {
+    Write-Host "ERROR: iw4x.json lists paths the client moves at start: $($oldPaths -join ', ')" -ForegroundColor Red
+    if (-not $env:CI) { Read-Host }
+    throw "iw4x.json lists old-layout paths"
+}
 
 Write-Host "Done!"
 if (-not $env:CI) { Read-Host }
