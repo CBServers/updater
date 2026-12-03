@@ -159,7 +159,38 @@
 449892787,158,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,70,(main chunk)
 449892787,159,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,73,(main chunk)
 449892787,160,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,73,(main chunk)
-449892787,161,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,73,(main chunk)
+449892787,161,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,83,(main chunk)
+449892787,162,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,85,(main chunk)
+449892787,163,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,85,(main chunk)
+449892787,164,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,85,(main chunk)
+449892787,165,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,85,(main chunk)
+449892787,166,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,85,(main chunk)
+449892787,167,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,85,(main chunk)
+449892787,168,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,85,(main chunk)
+449892787,169,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,86,(main chunk)
+449892787,170,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,86,(main chunk)
+449892787,171,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,86,(main chunk)
+449892787,172,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,86,(main chunk)
+449892787,173,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,91,(main chunk)
+449892787,174,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,91,(main chunk)
+449892787,175,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,91,(main chunk)
+449892787,176,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,91,(main chunk)
+449892787,177,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,93,(main chunk)
+449892787,178,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,93,(main chunk)
+449892787,179,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,93,(main chunk)
+449892787,180,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,93,(main chunk)
+449892787,181,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,93,(main chunk)
+449892787,182,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,93,(main chunk)
+449892787,183,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,93,(main chunk)
+449892787,184,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,94,(main chunk)
+449892787,185,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,94,(main chunk)
+449892787,186,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,94,(main chunk)
+449892787,187,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,94,(main chunk)
+449892787,188,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,99,(main chunk)
+449892787,189,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,99,(main chunk)
+449892787,190,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,99,(main chunk)
+449892787,191,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,99,(main chunk)
+449892787,192,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,99,(main chunk)
 2637359940,0,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,33,
 2637359940,1,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,33,
 2637359940,2,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,33,
@@ -304,3 +335,81 @@
 2637359940,0,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,72,
 2637359940,1,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,72,
 2637359940,2,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,73,
+1235806617,0,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,77,HasWeaponStats
+1235806617,1,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,77,HasWeaponStats
+1235806617,2,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,77,HasWeaponStats
+1235806617,3,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,77,HasWeaponStats
+1235806617,4,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,77,HasWeaponStats
+1235806617,5,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,77,HasWeaponStats
+1235806617,6,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,77,HasWeaponStats
+1235806617,7,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,77,HasWeaponStats
+1235806617,8,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,77,HasWeaponStats
+1235806617,9,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,78,HasWeaponStats
+1235806617,10,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,78,HasWeaponStats
+1235806617,11,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,78,HasWeaponStats
+1235806617,12,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,78,HasWeaponStats
+1235806617,13,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,78,HasWeaponStats
+1235806617,14,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,78,HasWeaponStats
+1235806617,15,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,78,HasWeaponStats
+1235806617,16,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,78,HasWeaponStats
+1235806617,17,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,78,HasWeaponStats
+1235806617,18,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,78,HasWeaponStats
+1235806617,19,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,78,HasWeaponStats
+1235806617,20,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,78,HasWeaponStats
+1235806617,21,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,78,HasWeaponStats
+1235806617,22,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,78,HasWeaponStats
+1235806617,23,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,78,HasWeaponStats
+1235806617,24,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,78,HasWeaponStats
+1235806617,25,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,79,HasWeaponStats
+1235806617,26,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,79,HasWeaponStats
+1235806617,27,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,81,HasWeaponStats
+1235806617,28,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,81,HasWeaponStats
+1235806617,29,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,81,HasWeaponStats
+1235806617,30,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,81,HasWeaponStats
+1235806617,31,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,81,HasWeaponStats
+1235806617,32,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,81,HasWeaponStats
+1235806617,33,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,82,HasWeaponStats
+1235806617,34,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,82,HasWeaponStats
+1235806617,35,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,82,HasWeaponStats
+1235806617,36,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,82,HasWeaponStats
+1235806617,37,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,82,HasWeaponStats
+1235806617,38,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,82,HasWeaponStats
+1235806617,39,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,82,HasWeaponStats
+1235806617,40,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,82,HasWeaponStats
+1235806617,41,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,82,HasWeaponStats
+1235806617,42,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,82,HasWeaponStats
+1235806617,43,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,82,HasWeaponStats
+1235806617,44,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,82,HasWeaponStats
+1235806617,45,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,82,HasWeaponStats
+1235806617,46,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,82,HasWeaponStats
+1235806617,47,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,82,HasWeaponStats
+1235806617,48,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,83,HasWeaponStats
+2637359940,0,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,87,
+2637359940,1,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,87,
+2637359940,2,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,87,
+2637359940,3,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,87,
+2637359940,4,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,87,
+2637359940,5,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,87,
+2637359940,6,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,88,
+2637359940,7,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,88,
+2637359940,8,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,90,
+2637359940,9,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,90,
+2637359940,10,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,90,
+2637359940,11,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,90,
+2637359940,12,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,90,
+2637359940,13,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,91,
+2637359940,0,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,95,
+2637359940,1,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,95,
+2637359940,2,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,95,
+2637359940,3,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,95,
+2637359940,4,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,95,
+2637359940,5,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,95,
+2637359940,6,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,96,
+2637359940,7,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,96,
+2637359940,8,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,98,
+2637359940,9,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,98,
+2637359940,10,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,98,
+2637359940,11,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,98,
+2637359940,12,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,98,
+2637359940,13,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,98,
+2637359940,14,@Lua\Frontend Side\Progression Fixes\ProgressionFixes.lua,99,
