@@ -385,6 +385,14 @@
         },
         {
             "type": "luafile",
+            "name": "ui/shield/Elixirs",
+            "path": "Lua\\Frontend\\Elixirs.luac",
+            "hooks_post": [
+                "x64:4ed0bcba9d999e0f"
+            ]
+        },
+        {
+            "type": "luafile",
             "name": "ui/shield/EarnCodPoints",
             "path": "Lua\\Frontend\\EarnCodPoints.luac",
             "hooks_post": [
@@ -405,6 +413,16 @@
             "path": "Lua\\Frontend\\ShieldLoot.luac",
             "hooks_post": [
                 "x64:4ed0bcba9d999e0f"
+            ]
+        },
+        {
+            "type": "luafile",
+            "name": "ui/shield/CallingCardWidgets",
+            "path": "Lua\\Frontend\\CallingCardWidgets.luac",
+            "hooks_post": [
+                "x64:4ed0bcba9d999e0f",
+                "x64:46f417a74d9ab424",
+                "x64:57d27ab8e2f7a9d0"
             ]
         },
         {
@@ -617,6 +635,14 @@
         },
         {
             "type": "luafile",
+            "name": "ui/shield/EmblemImport",
+            "path": "Lua\\Frontend\\EmblemImport.luac",
+            "hooks_post": [
+                "x64:4ed0bcba9d999e0f"
+            ]
+        },
+        {
+            "type": "luafile",
             "name": "ui/shield/Mastercraft",
             "path": "Lua\\Frontend\\Mastercraft.luac",
             "hooks_post": [
@@ -641,8 +667,25 @@
         },
         {
             "type": "luafile",
+            "name": "ui/shield/ZMDifficulty1337",
+            "path": "Lua\\Frontend\\ZMDifficulty1337.luac",
+            "hooks_post": [
+                "x64:4ed0bcba9d999e0f"
+            ]
+        },
+        {
+            "type": "luafile",
             "name": "ui/shield/GameUtils",
             "path": "Lua\\Game\\Utils.luac",
+            "hooks_post": [
+                "x64:46f417a74d9ab424",
+                "x64:57d27ab8e2f7a9d0"
+            ]
+        },
+        {
+            "type": "luafile",
+            "name": "ui/shield/GameElixirsHud",
+            "path": "Lua\\Game\\ElixirsHud.luac",
             "hooks_post": [
                 "x64:46f417a74d9ab424",
                 "x64:57d27ab8e2f7a9d0"
@@ -795,6 +838,15 @@
             "type": "luafile",
             "name": "ui/shield/GameDraftArrows",
             "path": "Lua\\Game\\DraftArrows.luac",
+            "hooks_post": [
+                "x64:46f417a74d9ab424",
+                "x64:57d27ab8e2f7a9d0"
+            ]
+        },
+        {
+            "type": "luafile",
+            "name": "ui/shield/GameSpecialistCategories",
+            "path": "Lua\\Game\\SpecialistCategories.luac",
             "hooks_post": [
                 "x64:46f417a74d9ab424",
                 "x64:57d27ab8e2f7a9d0"
@@ -1611,6 +1663,16 @@
             "type": "localizeentry",
             "name": "shield/mastercraft/strife_ferris",
             "value": "Ferris Wheel"
+        },
+        {
+            "type": "localizeentry",
+            "name": "shield/emblem_import/tab",
+            "value": "IMPORTED"
+        },
+        {
+            "type": "localizeentry",
+            "name": "shield/emblem_import/button",
+            "value": "Import Image"
         },
         {
             "type": "localizeentry",
@@ -2460,7 +2522,7 @@
         {
             "type": "localizeentry",
             "name": "shield/bm_case_minutes_desc",
-            "value": "Time played in matches, of any mode, for one Reserve Case. The original game filled a bar with time played, about one case an hour."
+            "value": "Time played in matches, of any mode, for one Reserve Case, at most one a match, from Grand Heist on: the original game's rules, except that its Zombies earned none."
         },
         {
             "type": "localizeentry",
@@ -2480,7 +2542,7 @@
         {
             "type": "localizeentry",
             "name": "shield/bm_tier_per_match_desc",
-            "value": "The season pass and the active contract go up one tier at the end of every match."
+            "value": "The season pass and the active contract go up one tier at the end of every match, the most the original game gave for one. Daily tier skips come on top."
         },
         {
             "type": "localizeentry",
@@ -3158,6 +3220,13 @@
         {
             "type": "eventstring",
             "name": "shield_callout",
+            "mode": [
+                "zm"
+            ]
+        },
+        {
+            "type": "eventstring",
+            "name": "shield_calling_card",
             "mode": [
                 "zm"
             ]
