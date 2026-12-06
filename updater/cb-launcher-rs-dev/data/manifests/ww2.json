@@ -1,33 +1,177 @@
 {
-    "ManifestHash": "F3A1AF11438716341F5945D4310FF8E630841446384A32EA35494CB423BE949B",
-    "components": {
-        "mp": {
-            "displayName": "Multiplayer/Zombies",
-            "show": true,
-            "required": false,
-            "defaultEnabled": true,
-            "totalSize": 60988786753
+    "version": 3,
+    "ManifestHash": "70CA02E776B651B55017E4A4D9AFA642AD11A74439DF8CF6B5DC27704FC7D3D4",
+    "defaultLanguage": "en",
+    "languages": {
+        "en": {
+            "displayName": "English",
+            "folder": ""
         },
+        "fr": {
+            "displayName": "Français",
+            "folder": "lang/fr"
+        },
+        "es": {
+            "displayName": "Español",
+            "folder": "lang/es"
+        },
+        "ru": {
+            "displayName": "Русский",
+            "folder": "lang/ru"
+        }
+    },
+    "components": {
         "base": {
             "displayName": "Base Game",
             "show": true,
             "required": true,
             "defaultEnabled": true,
-            "totalSize": 29999145107
+            "totalSize": 26664033108,
+            "hash": "6FFA5296A1B97D70EDC7420ED70AB3931F7AF64CB1FD1DA6B815FC44078E6CB9"
+        },
+        "mp": {
+            "displayName": "Multiplayer/Zombies",
+            "show": true,
+            "required": false,
+            "defaultEnabled": true,
+            "totalSize": 60988786753,
+            "hash": "0BED292AB5EDC48208E9DA21DA57ABD8B53BBA8038801D5D431C44D48D2F7B64"
         },
         "sp": {
             "displayName": "Campaign",
             "show": true,
             "required": false,
             "defaultEnabled": false,
-            "totalSize": 20705588224
+            "totalSize": 20346600580,
+            "hash": "0ADD05AF055D2753503C4F4A3078CE42BE69023DB9F426C3530DB5A0491EFA19"
         },
         "dlc": {
             "displayName": "MP/ZM DLC",
             "show": true,
             "required": false,
             "defaultEnabled": true,
-            "totalSize": 21311264594
+            "totalSize": 21174954025,
+            "hash": "EC5D7C97E4ABEF3CBF347EB644611B6C53C456A871BF3419453FEA23012DF828"
+        },
+        "en_base": {
+            "displayName": "Base Game (English)",
+            "language": "en",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 3335112008,
+            "hash": "FEC6680942155CD102A7A17BC1C91BCBFAB38E1D7A9F441599742EF64A4BC104"
+        },
+        "en_sp": {
+            "displayName": "Campaign (English)",
+            "language": "en",
+            "parent": "sp",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 358987644,
+            "hash": "7750D71E155795576E3FECA270AF032D75F2C39DC61FEBC01AF16BEAE533B27A"
+        },
+        "en_dlc": {
+            "displayName": "MP/ZM DLC (English)",
+            "language": "en",
+            "parent": "dlc",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 136310569,
+            "hash": "CB9972B67E28CC6C8D68E53D35253B598DFD54EB4AA2B9576CA5447E67EE6157"
+        },
+        "fr_base": {
+            "displayName": "Base Game (Français)",
+            "language": "fr",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 3358927188,
+            "hash": "F6CAD9F83ED13AC104284B703F8DB13EB88C9511760246DE56F7A9B4AA05E6C0"
+        },
+        "fr_sp": {
+            "displayName": "Campaign (Français)",
+            "language": "fr",
+            "parent": "sp",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 179513560,
+            "hash": "AAEC98C81BE98D32FFAFEFE848056E5B8BDFBCFA6B78287B8571C3E2923BDBD2"
+        },
+        "fr_dlc": {
+            "displayName": "MP/ZM DLC (Français)",
+            "language": "fr",
+            "parent": "dlc",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 147260074,
+            "hash": "2001ABE9FF6092D9854351BA05C1EE04685469B800D4CC7ED2069F71BB2D95F7"
+        },
+        "es_base": {
+            "displayName": "Base Game (Español)",
+            "language": "es",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 3631796358,
+            "hash": "E1CFA99BB130F2693105CE6FCFB5F53B6FED3B3D460A39464DC3D7BD301E860A"
+        },
+        "es_sp": {
+            "displayName": "Campaign (Español)",
+            "language": "es",
+            "parent": "sp",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 179512476,
+            "hash": "3E6C78FC184B961D87E1CEF9DB8FB627F7FA0FE3C70CF187C1CB1F45C02ECC5F"
+        },
+        "es_dlc": {
+            "displayName": "MP/ZM DLC (Español)",
+            "language": "es",
+            "parent": "dlc",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 141938797,
+            "hash": "23B08B7271F043728EEB91870F9B9DDFC8DA89CA9B7DC084192AD9A3B4957446"
+        },
+        "ru_base": {
+            "displayName": "Base Game (Русский)",
+            "language": "ru",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 3221794879,
+            "hash": "7AFBE0DEC1C8B84B56DD89E0ED54864137121DD70DA61B92EB3B625AA0C12A3B"
+        },
+        "ru_sp": {
+            "displayName": "Campaign (Русский)",
+            "language": "ru",
+            "parent": "sp",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 179613624,
+            "hash": "DB42AA9E65CFCE5043467D35FF9D0EE351CFE8EA67E5FD8FEFDFC9A4664B8291"
+        },
+        "ru_dlc": {
+            "displayName": "MP/ZM DLC (Русский)",
+            "language": "ru",
+            "parent": "dlc",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 142697818,
+            "hash": "7A8667643AD4813C8D247C2BA51734D653E103585971ED5C9E7CE9020BD9925E"
         }
     },
     "files": [
@@ -233,763 +377,763 @@
             "english/eng_aachen.ff",
             985728,
             "7040704409D1D5EF",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_aachen_b.ff",
             2542108,
             "301B4180A5F72434",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_bulge.ff",
             574856,
             "993B0981CB314F00",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_cobra.ff",
             2487532,
             "D1585B55A2D21506",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_code_post_gfx.ff",
             670112,
             "3A3FA694498D112A",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_code_post_gfx_mp.ff",
             934280,
             "65BA6B057C993E6D",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_code_post_gfx_zm_mp.ff",
             98696,
             "B6F4EF0675F17884",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_code_pre_gfx.ff",
             208,
             "6873E5A39F1BB634",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_code_pre_gfx_mp.ff",
             49544,
             "2FAC3056B89AC1EE",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_common.ff",
             92208,
             "2ED295D23E7ABCAF",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_common_core_mp.ff",
             164232,
             "0182CA37B530FD0B",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_common_core_zm_mp.ff",
             49544,
             "A65DFA4AA0DC06EE",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_common_hub_mp.ff",
             49544,
             "3ED8FF3FACB20717",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_common_mp.ff",
             591432,
             "A8190211CA567A94",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_common_raid_mp.ff",
             266920,
             "0D225587C5221B65",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_common_shared_core_mp.ff",
             49544,
             "1A096DC6DA508438",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_common_zm_mp.ff",
             3331112,
             "1BEB045C117A8C4E",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_hill.ff",
             845624,
             "2DF3C0B1DFE815B0",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_hurtgen.ff",
             1842320,
             "134F256707D0AFA4",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_labor_camp.ff",
             97836,
             "87300AD68A2299BB",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_marigny.ff",
             1533092,
             "A35E631BD7C9113F",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mission_select.ff",
             59360,
             "09CD292CD2F4CDAC",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_aachen_v2.ff",
             96904,
             "7043F93494903AF7",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_airship.ff",
             49544,
             "0A83B7A3B7C487E6",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_allieshub_combat_01.ff",
             49544,
             "292971BF61F9FA9E",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_battleship_2.ff",
             94600,
             "38B39B02000C0142",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_canon_farm.ff",
             114824,
             "ECC2FBE0440BAA64",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_carentan_s2.ff",
             118664,
             "EBCD7D33C3A990C3",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_carentan_s2_winter.ff",
             49544,
             "A3EA718135537C14",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_dunkirk.ff",
             49544,
             "9350151290B38AEE",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/eng_mp_d_day.ff",
             96632,
             "72306160EC30729B",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_egypt_02.ff",
             49544,
             "3E32E0C34684945D",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/eng_mp_egypt_02_dogfight.ff",
             49544,
             "77FAFFCBD71BB9DC",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_flak_tower.ff",
             95352,
             "57BC690AE007254A",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_forest_01.ff",
             96648,
             "E339A68439825B8E",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_france_village.ff",
             116360,
             "FFF19246065117DE",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_fuhrerbunker.ff",
             49544,
             "DA22A7BBEC3CD3A4",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_gibraltar_02.ff",
             116360,
             "54142C29E3B91F70",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_house.ff",
             49544,
             "30695F777A8D6DBE",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_hub_allies.ff",
             5341880,
             "4779BA0A458692EF",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_hub_allies_slim.ff",
             5309112,
             "4168984004830337",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_hub_zombies_01.ff",
             5308792,
             "E98E09620023C77C",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_london.ff",
             117112,
             "47D7EDF6CFE365A8",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_market_garden.ff",
             49544,
             "F5B92C8B77FE5CFE",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/eng_mp_monte_cassino_v2.ff",
             49544,
             "C8C7F43A5CEAE675",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/eng_mp_mountain_dogfight.ff",
             49544,
             "08AE67329A5B6FF4",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_paris_s2.ff",
             113064,
             "1E4C0CC7BD550B4C",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/eng_mp_prague.ff",
             95368,
             "6ECF4A4D03680893",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/eng_mp_raid_aachen.ff",
             49544,
             "BDE2BD8868866DB2",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/eng_mp_raid_bulge.ff",
             110328,
             "4B76916F4AB0D7A7",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_raid_cobra.ff",
             94888,
             "EECEC3FE89B46F1E",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_raid_dlc2.ff",
             65928,
             "67B73AC5B8BA3F28",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/eng_mp_raid_dlc3.ff",
             108744,
             "FB1A95344076853D",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/eng_mp_raid_dlc4.ff",
             65928,
             "22B1B87EA364A348",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_raid_d_day.ff",
             82312,
             "BA802666E36DBDDD",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_sandbox_01.ff",
             49592,
             "9988516B35B74813",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_scorestreak_training.ff",
             49544,
             "7D2352422B49E7BC",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_shipment_s2.ff",
             49544,
             "9E473896D394B913",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_stalingrad.ff",
             49544,
             "772E0A4D7B9A24D8",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/eng_mp_tank_graveyard_2.ff",
             49544,
             "71CE2FFF6BE603EB",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_v2_rocket_02.ff",
             49544,
             "F0D6E8376A6B6746",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/eng_mp_wolfslair.ff",
             49544,
             "6454F42B13A47D06",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/eng_mp_wolfslair_free.ff",
             49544,
             "C6FCA23983765570",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_zombie_berlin.ff",
             276872,
             "4FC17F491486D07A",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/eng_mp_zombie_descent.ff",
             252360,
             "6656A9AE9E6DE7ED",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_zombie_dig_02.ff",
             251960,
             "E44A37364919B831",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/eng_mp_zombie_dig_02_srv.ff",
             234568,
             "9D48A09EEC8777DA",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/eng_mp_zombie_dnk.ff",
             251576,
             "2A6E81FD38065A1C",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/eng_mp_zombie_dnk_srv.ff",
             251576,
             "686FA4D7A0AAED66",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/eng_mp_zombie_house.ff",
             86152,
             "FEBD07E5F50460D5",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_zombie_island.ff",
             333480,
             "5369149D31F9124B",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/eng_mp_zombie_nest_01.ff",
             724088,
             "4700ED3BF5382449",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_zombie_training.ff",
             50440,
             "60BE6B03541FA42E",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_mp_zombie_windmill.ff",
             234568,
             "9600E036F2D5EAA2",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/eng_mp_zombie_windmill_srv.ff",
             234568,
             "2D0ACDB61F2ABC9D",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/eng_normandy.ff",
             1190032,
             "11259E6181FA8D9A",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_paris.ff",
             1886792,
             "BBC3BDD1056B1491",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_patch_1_marigny.ff",
             176,
             "6357C9981E0A16BA",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_remagen.ff",
             180728,
             "9C58F7B3BB860C3E",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_soundfile.toc",
             1103116,
             "669196F86B1A6E2E",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_soundfile1.pak",
             88975732,
             "08293D63692DAAA6",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_soundfile11.pak",
             290558060,
             "06FEA90172080050",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_soundfile127.pak",
             6816371,
             "149444B85ACF8A8D",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_soundfile131.pak",
             70781805,
             "4C31D8BF68DB887A",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_soundfile133.pak",
             67092675,
             "CBEF236663514EF5",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_soundfile135.pak",
             121119078,
             "BAFCFABE6C61522C",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_soundfile137.pak",
             53328737,
             "71E381E16D5D903E",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_soundfile139.pak",
             67094378,
             "7A2E72F7828C15B4",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_soundfile141.pak",
             28286866,
             "3F69889DBB05FEDA",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_soundfile143.pak",
             27562490,
             "8FB5D2A1CC0400BB",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_soundfile145.pak",
             107548891,
             "1F70A44A417BFE7C",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_soundfile147.pak",
             38583826,
             "B1E2DBB18B2B303E",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_soundfile149.pak",
             65478770,
             "0B1BFA73FD278B8B",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_soundfile15.pak",
             115558,
             "0A393EFF452478A8",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_soundfile151.pak",
             47597138,
             "C52A2AD612D8D2D8",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_soundfile153.pak",
             4970257,
             "21EB9D463857D2F6",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_soundfile155.pak",
             33913669,
             "F531F0A8FB3FAE71",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_soundfile157.pak",
             4343910,
             "A05AB0861E2D5CC3",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_soundfile172.pak",
             62541510,
             "16D284C4E79FBB83",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/eng_soundfile174.pak",
             15913085,
             "AB791F316B7C0DC0",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/eng_soundfile184.pak",
             28161374,
             "DCBCD67070982C28",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/eng_soundfile31.pak",
             40789656,
             "B7FBED587D6999E8",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_soundfile4.toc",
             5236,
             "D0C0DB7EF4B198C0",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/eng_soundfile47.pak",
             2310890,
             "81D2564E24C0ED1E",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_soundfile49.pak",
             66493,
             "C548C4BA90EF2AF9",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_soundfile5.toc",
             916,
             "FA0AD9DF683C1443",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/eng_soundfile6.toc",
             10816,
             "B06AD0EB271B004C",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/eng_soundfile67.pak",
             551552225,
             "3A7E7FD06839E417",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_soundfile69.pak",
             521316921,
             "ABB8038DD48A8EAC",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_soundfile71.pak",
             58672807,
             "1095F61A0B725249",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_soundfile73.pak",
             984559984,
             "A7655BF6C3C1D51D",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_taken.ff",
             198492,
             "83B951E0F11E2A5F",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_taken_tent.ff",
             8076,
             "C261A25A43B2E4C4",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_train.ff",
             1930740,
             "1B927FA8A9966134",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_transport_ship.ff",
             1005744,
             "0237B3D20FEEA9EC",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_ui.ff",
             23780,
             "8DFE89E9F5EC6D93",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_ui_mp.ff",
             65928,
             "75109BCB1988752A",
-            "base"
+            "en_base"
         ],
         [
             "english/eng_ui_zm_mp.ff",
             226408,
             "540A7CC71B908432",
-            "base"
+            "en_base"
         ],
         [
             "english/ga/transport_ship_load.bik",
             179493240,
             "89A052BA6D3A576F",
-            "sp"
+            "en_sp"
         ],
         [
             "english/ma/transport_ship_load.bik",
             179494404,
             "97534E2075D7442B",
-            "sp"
+            "en_sp"
         ],
         [
             "english/mp/mp_zombie_berlin_load_aud.bik",
             4753696,
             "06FDC13C2124DD6E",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/mp/mp_zombie_berlin_outro_aud.bik",
             4078020,
             "1CD9E1762E188FA3",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/mp/mp_zombie_descent_load_aud.bik",
             4403464,
             "6F181CDA3A5895B5",
-            "base"
+            "en_base"
         ],
         [
             "english/mp/mp_zombie_island_load_aud.bik",
             9796412,
             "E17D82FDA03D41A6",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/mp/mp_zombie_windmill_load_aud.bik",
             3483364,
             "698F01FA2A39D1BB",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/mp/mp_zom_dlc3_outro_aud.bik",
             4717516,
             "37E6955F662ED751",
-            "dlc"
+            "en_dlc"
         ],
         [
             "english/mp/mp_zom_dlc4_outro_aud.bik",
             3051192,
             "FB767762B7AD3938",
-            "base"
+            "en_base"
         ],
         [
             "ga/aachen_b_load.bik",
@@ -1566,6 +1710,12 @@
             103975448,
             "1641020DAF3E2E02",
             "sp"
+        ],
+        [
+            "localization.txt",
+            9,
+            "5EA3C73029E0E117",
+            "en_base"
         ],
         [
             "ma/aachen_b_load.bik",
@@ -3858,6 +4008,2292 @@
             1597468780,
             "1149B6E0165EE4BC",
             "mp"
+        ],
+        [
+            "french/fra_aachen.ff",
+            986724,
+            "E00FE0886DF4EC54",
+            "fr_base"
+        ],
+        [
+            "french/fra_aachen_b.ff",
+            2550604,
+            "AFE1D73DC7EDCCC5",
+            "fr_base"
+        ],
+        [
+            "french/fra_bulge.ff",
+            577964,
+            "A40C57F336B7B237",
+            "fr_base"
+        ],
+        [
+            "french/fra_cobra.ff",
+            2491176,
+            "B44DE20B4694EA95",
+            "fr_base"
+        ],
+        [
+            "french/fra_code_post_gfx.ff",
+            696048,
+            "679E569544D25120",
+            "fr_base"
+        ],
+        [
+            "french/fra_code_post_gfx_mp.ff",
+            967048,
+            "79CA05921108C8C7",
+            "fr_base"
+        ],
+        [
+            "french/fra_code_post_gfx_zm_mp.ff",
+            98696,
+            "4C21706A3FC96DB0",
+            "fr_base"
+        ],
+        [
+            "french/fra_code_pre_gfx.ff",
+            208,
+            "73DCDFD80380C26D",
+            "fr_base"
+        ],
+        [
+            "french/fra_code_pre_gfx_mp.ff",
+            49544,
+            "80019EE2D713F77A",
+            "fr_base"
+        ],
+        [
+            "french/fra_common.ff",
+            96620,
+            "76F10D3E248A2A78",
+            "fr_base"
+        ],
+        [
+            "french/fra_common_core_mp.ff",
+            180616,
+            "9F8BEC135C2F5D62",
+            "fr_base"
+        ],
+        [
+            "french/fra_common_core_zm_mp.ff",
+            49544,
+            "C6778A27FB00DCA4",
+            "fr_base"
+        ],
+        [
+            "french/fra_common_hub_mp.ff",
+            49544,
+            "9EFF7BACC79C854A",
+            "fr_base"
+        ],
+        [
+            "french/fra_common_mp.ff",
+            558664,
+            "98112C20A7914C96",
+            "fr_base"
+        ],
+        [
+            "french/fra_common_raid_mp.ff",
+            266920,
+            "750CE93A0E213454",
+            "fr_base"
+        ],
+        [
+            "french/fra_common_shared_core_mp.ff",
+            49544,
+            "47BE1DA8507E8FFA",
+            "fr_base"
+        ],
+        [
+            "french/fra_common_zm_mp.ff",
+            3675352,
+            "00FF3AABA9F866BF",
+            "fr_base"
+        ],
+        [
+            "french/fra_hill.ff",
+            847852,
+            "69F16083AAC20D47",
+            "fr_base"
+        ],
+        [
+            "french/fra_hurtgen.ff",
+            1842820,
+            "4F73C51A88AE1312",
+            "fr_base"
+        ],
+        [
+            "french/fra_labor_camp.ff",
+            98088,
+            "FFA3170A80D8E24F",
+            "fr_base"
+        ],
+        [
+            "french/fra_marigny.ff",
+            1523932,
+            "A67D9FD0705CED0A",
+            "fr_base"
+        ],
+        [
+            "french/fra_mission_select.ff",
+            59388,
+            "C06E73B63DD46137",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_aachen_v2.ff",
+            96904,
+            "0B4AF0906346662B",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_airship.ff",
+            49544,
+            "4EFC9034B28E3438",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_allieshub_combat_01.ff",
+            49544,
+            "3959640CD4F7925E",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_battleship_2.ff",
+            94600,
+            "3A9C96FF19936D3C",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_canon_farm.ff",
+            114824,
+            "19ABDB9165CE72E5",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_carentan_s2.ff",
+            118664,
+            "4DBEAAC19080AE76",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_carentan_s2_winter.ff",
+            49544,
+            "F3CFA146EF13021B",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_dunkirk.ff",
+            49544,
+            "E4C9B3F4587B3BF0",
+            "fr_dlc"
+        ],
+        [
+            "french/fra_mp_d_day.ff",
+            96632,
+            "AC8DB25E7B94CFCD",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_egypt_02.ff",
+            49544,
+            "21D9117A834BEFCB",
+            "fr_dlc"
+        ],
+        [
+            "french/fra_mp_egypt_02_dogfight.ff",
+            49544,
+            "9C1913ED172B4636",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_flak_tower.ff",
+            95352,
+            "D9A8AD529CFA6EBA",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_forest_01.ff",
+            96648,
+            "B84263643E85D67B",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_france_village.ff",
+            116360,
+            "AFB286C54E292F7C",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_fuhrerbunker.ff",
+            49544,
+            "B6CB9E15C21A62D5",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_gibraltar_02.ff",
+            116360,
+            "3C4047EDAD6E6F06",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_house.ff",
+            49544,
+            "0E0E384E2402FFD3",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_hub_allies.ff",
+            5325496,
+            "15539387C8016CCD",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_hub_allies_slim.ff",
+            5292728,
+            "62DF8E4470D58257",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_hub_zombies_01.ff",
+            5292408,
+            "9F90DA300ED67095",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_london.ff",
+            117112,
+            "F6A03862992F6801",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_market_garden.ff",
+            49544,
+            "A9A22128D6D3816A",
+            "fr_dlc"
+        ],
+        [
+            "french/fra_mp_monte_cassino_v2.ff",
+            49544,
+            "5DAC1BA64128E445",
+            "fr_dlc"
+        ],
+        [
+            "french/fra_mp_mountain_dogfight.ff",
+            49544,
+            "315DEE77CA902A05",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_paris_s2.ff",
+            113064,
+            "75022BD47F183AD7",
+            "fr_dlc"
+        ],
+        [
+            "french/fra_mp_prague.ff",
+            95368,
+            "9D33B39A4F2F9BFB",
+            "fr_dlc"
+        ],
+        [
+            "french/fra_mp_raid_aachen.ff",
+            49544,
+            "91B1FE1793F1076A",
+            "fr_dlc"
+        ],
+        [
+            "french/fra_mp_raid_bulge.ff",
+            110328,
+            "F603B9456F41B80F",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_raid_cobra.ff",
+            94888,
+            "D989C90831B85E04",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_raid_dlc2.ff",
+            65928,
+            "C22B3DF92E749BE8",
+            "fr_dlc"
+        ],
+        [
+            "french/fra_mp_raid_dlc3.ff",
+            108744,
+            "8DE8324F20DF9B70",
+            "fr_dlc"
+        ],
+        [
+            "french/fra_mp_raid_dlc4.ff",
+            65928,
+            "A53D3BAFFBE17F60",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_raid_d_day.ff",
+            82312,
+            "F0BFEDA0E435BBC5",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_sandbox_01.ff",
+            49592,
+            "DFD74A697764905A",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_scorestreak_training.ff",
+            49544,
+            "D4C7F97B93E10993",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_shipment_s2.ff",
+            49544,
+            "1F69DBB6A16B79CB",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_stalingrad.ff",
+            49544,
+            "5BE420E1E4AA98FB",
+            "fr_dlc"
+        ],
+        [
+            "french/fra_mp_tank_graveyard_2.ff",
+            49544,
+            "950BC32005A4437B",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_v2_rocket_02.ff",
+            49544,
+            "B0EB5554873CC4F0",
+            "fr_dlc"
+        ],
+        [
+            "french/fra_mp_wolfslair.ff",
+            49544,
+            "1C6C2A20C106220B",
+            "fr_dlc"
+        ],
+        [
+            "french/fra_mp_wolfslair_free.ff",
+            49544,
+            "F4B003BFF853BE29",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_zombie_berlin.ff",
+            276872,
+            "8B88469BC62E5A6C",
+            "fr_dlc"
+        ],
+        [
+            "french/fra_mp_zombie_descent.ff",
+            252360,
+            "A3AD4F682BFF7BD4",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_zombie_dig_02.ff",
+            251960,
+            "3727BA40343CD633",
+            "fr_dlc"
+        ],
+        [
+            "french/fra_mp_zombie_dig_02_srv.ff",
+            234568,
+            "F7FCD64AC47EC1B6",
+            "fr_dlc"
+        ],
+        [
+            "french/fra_mp_zombie_dnk.ff",
+            251576,
+            "43BA3C1299FC0B63",
+            "fr_dlc"
+        ],
+        [
+            "french/fra_mp_zombie_dnk_srv.ff",
+            251576,
+            "4372094DC9ED1B6F",
+            "fr_dlc"
+        ],
+        [
+            "french/fra_mp_zombie_house.ff",
+            102536,
+            "D3FD9786C798FAF9",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_zombie_island.ff",
+            333480,
+            "A97EAB233823BB74",
+            "fr_dlc"
+        ],
+        [
+            "french/fra_mp_zombie_nest_01.ff",
+            724088,
+            "30691833088B268C",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_zombie_training.ff",
+            50440,
+            "37D64DDB07AF495D",
+            "fr_base"
+        ],
+        [
+            "french/fra_mp_zombie_windmill.ff",
+            234568,
+            "F0DF9DFD206A04CF",
+            "fr_dlc"
+        ],
+        [
+            "french/fra_mp_zombie_windmill_srv.ff",
+            234568,
+            "0D7F6AE1E5236C87",
+            "fr_dlc"
+        ],
+        [
+            "french/fra_normandy.ff",
+            1159176,
+            "B19B2D5106F41FC6",
+            "fr_base"
+        ],
+        [
+            "french/fra_paris.ff",
+            1850504,
+            "6150130EF38E33E1",
+            "fr_base"
+        ],
+        [
+            "french/fra_patch_1_marigny.ff",
+            176,
+            "6357C9981E0A16BA",
+            "fr_base"
+        ],
+        [
+            "french/fra_remagen.ff",
+            181520,
+            "93BB8B5253F330CA",
+            "fr_base"
+        ],
+        [
+            "french/fra_soundfile.toc",
+            1103026,
+            "21D27D1C721D5004",
+            "fr_base"
+        ],
+        [
+            "french/fra_soundfile1.pak",
+            76891676,
+            "68137A9651D294E0",
+            "fr_base"
+        ],
+        [
+            "french/fra_soundfile11.pak",
+            294184531,
+            "74CA37AD398D375B",
+            "fr_base"
+        ],
+        [
+            "french/fra_soundfile127.pak",
+            7254622,
+            "7AF79FAD780006C1",
+            "fr_base"
+        ],
+        [
+            "french/fra_soundfile131.pak",
+            71914241,
+            "61FD6F9A8287E143",
+            "fr_base"
+        ],
+        [
+            "french/fra_soundfile133.pak",
+            71373153,
+            "7CCE57487AACB2C2",
+            "fr_base"
+        ],
+        [
+            "french/fra_soundfile135.pak",
+            65631353,
+            "42D809C25E3A2039",
+            "fr_base"
+        ],
+        [
+            "french/fra_soundfile137.pak",
+            59415708,
+            "0720966DB700507B",
+            "fr_base"
+        ],
+        [
+            "french/fra_soundfile139.pak",
+            67953199,
+            "5F506A10D1224382",
+            "fr_base"
+        ],
+        [
+            "french/fra_soundfile141.pak",
+            29846791,
+            "B80D5276E4A60CA0",
+            "fr_base"
+        ],
+        [
+            "french/fra_soundfile143.pak",
+            28510841,
+            "211A46DDFA4CEC2A",
+            "fr_base"
+        ],
+        [
+            "french/fra_soundfile145.pak",
+            94949429,
+            "864F106A249CED9B",
+            "fr_base"
+        ],
+        [
+            "french/fra_soundfile147.pak",
+            41919756,
+            "EB4FC78DDD2353D6",
+            "fr_base"
+        ],
+        [
+            "french/fra_soundfile149.pak",
+            64795411,
+            "4725E670F93488F1",
+            "fr_base"
+        ],
+        [
+            "french/fra_soundfile15.pak",
+            126925,
+            "43C3C1C3D73B0637",
+            "fr_base"
+        ],
+        [
+            "french/fra_soundfile151.pak",
+            48772507,
+            "DE0BF55F7373ABBD",
+            "fr_base"
+        ],
+        [
+            "french/fra_soundfile153.pak",
+            5318244,
+            "EB3BA073466720B0",
+            "fr_base"
+        ],
+        [
+            "french/fra_soundfile155.pak",
+            33382536,
+            "FACF8B09C9D8D76E",
+            "fr_base"
+        ],
+        [
+            "french/fra_soundfile157.pak",
+            4595632,
+            "389E186EE443596D",
+            "fr_base"
+        ],
+        [
+            "french/fra_soundfile172.pak",
+            64533777,
+            "1165F88AC07E9012",
+            "fr_dlc"
+        ],
+        [
+            "french/fra_soundfile174.pak",
+            14646879,
+            "EB6EDC189A9F2624",
+            "fr_dlc"
+        ],
+        [
+            "french/fra_soundfile184.pak",
+            38477486,
+            "FEFD3FF7089CC6DB",
+            "fr_dlc"
+        ],
+        [
+            "french/fra_soundfile31.pak",
+            44637085,
+            "27BDF3092F08AB6F",
+            "fr_base"
+        ],
+        [
+            "french/fra_soundfile4.toc",
+            5236,
+            "2071C715938699C1",
+            "fr_dlc"
+        ],
+        [
+            "french/fra_soundfile47.pak",
+            2296686,
+            "B2CEEF9F50E44771",
+            "fr_base"
+        ],
+        [
+            "french/fra_soundfile49.pak",
+            57937,
+            "EE33FD380D3712F5",
+            "fr_base"
+        ],
+        [
+            "french/fra_soundfile5.toc",
+            916,
+            "EFF4286AE7F8BAE1",
+            "fr_dlc"
+        ],
+        [
+            "french/fra_soundfile6.toc",
+            10816,
+            "5A5B6E7BC443E9F8",
+            "fr_dlc"
+        ],
+        [
+            "french/fra_soundfile67.pak",
+            555219764,
+            "1B968EF285A18CD0",
+            "fr_base"
+        ],
+        [
+            "french/fra_soundfile69.pak",
+            559472676,
+            "48586BAC88F8036B",
+            "fr_base"
+        ],
+        [
+            "french/fra_soundfile71.pak",
+            64321627,
+            "736D1F8113870EBB",
+            "fr_base"
+        ],
+        [
+            "french/fra_soundfile73.pak",
+            1014205688,
+            "F5832629F1576E34",
+            "fr_base"
+        ],
+        [
+            "french/fra_taken.ff",
+            199604,
+            "434084BF5BFF3832",
+            "fr_base"
+        ],
+        [
+            "french/fra_taken_tent.ff",
+            8412,
+            "64012CB7561ECCA4",
+            "fr_base"
+        ],
+        [
+            "french/fra_train.ff",
+            1912736,
+            "1B4176D6D5F06732",
+            "fr_base"
+        ],
+        [
+            "french/fra_transport_ship.ff",
+            1007192,
+            "4E89988D49F23F52",
+            "fr_base"
+        ],
+        [
+            "french/fra_ui.ff",
+            27020,
+            "EE16391EB3BE9E80",
+            "fr_base"
+        ],
+        [
+            "french/fra_ui_mp.ff",
+            82312,
+            "517FC72A4A4E04E9",
+            "fr_base"
+        ],
+        [
+            "french/fra_ui_zm_mp.ff",
+            226408,
+            "857F1456FCB602B5",
+            "fr_base"
+        ],
+        [
+            "french/mp/mp_zombie_berlin_load_aud.bik",
+            4616784,
+            "931ED5380B14A94B",
+            "fr_dlc"
+        ],
+        [
+            "french/mp/mp_zombie_berlin_outro_aud.bik",
+            4085528,
+            "6F0906C056C3C4E8",
+            "fr_dlc"
+        ],
+        [
+            "french/mp/mp_zombie_descent_load_aud.bik",
+            4420644,
+            "C862588D9B62378A",
+            "fr_base"
+        ],
+        [
+            "french/mp/mp_zombie_island_load_aud.bik",
+            9839852,
+            "6CC379E8853C5C6E",
+            "fr_dlc"
+        ],
+        [
+            "french/mp/mp_zombie_windmill_load_aud.bik",
+            3462172,
+            "A4441BB8BCFF02F3",
+            "fr_dlc"
+        ],
+        [
+            "french/mp/mp_zom_dlc3_outro_aud.bik",
+            4732004,
+            "6C059FA021C93B5D",
+            "fr_dlc"
+        ],
+        [
+            "french/mp/mp_zom_dlc4_outro_aud.bik",
+            2931992,
+            "3605AFAE74E95ED1",
+            "fr_base"
+        ],
+        [
+            "french/transport_ship_load.bik",
+            179513560,
+            "295D9A5E007CD9AA",
+            "fr_sp"
+        ],
+        [
+            "localization.txt",
+            8,
+            "6B97EE0DD5DCE25D",
+            "fr_base"
+        ],
+        [
+            "localization.txt",
+            9,
+            "0E55444BEA9BDF5E",
+            "es_base"
+        ],
+        [
+            "spanish/mp/mp_zombie_berlin_load_aud.bik",
+            4621796,
+            "BBC85ED5E0E77D6F",
+            "es_dlc"
+        ],
+        [
+            "spanish/mp/mp_zombie_berlin_outro_aud.bik",
+            4084736,
+            "5C305517C04FA0C0",
+            "es_dlc"
+        ],
+        [
+            "spanish/mp/mp_zombie_descent_load_aud.bik",
+            4366584,
+            "CB4FFB3450471C9C",
+            "es_base"
+        ],
+        [
+            "spanish/mp/mp_zombie_island_load_aud.bik",
+            9831984,
+            "9C30EB3288A8C12B",
+            "es_dlc"
+        ],
+        [
+            "spanish/mp/mp_zombie_windmill_load_aud.bik",
+            3467032,
+            "32FBB3FC86AF349A",
+            "es_dlc"
+        ],
+        [
+            "spanish/mp/mp_zom_dlc3_outro_aud.bik",
+            4712484,
+            "55E0A8FFB67838F6",
+            "es_dlc"
+        ],
+        [
+            "spanish/mp/mp_zom_dlc4_outro_aud.bik",
+            2932276,
+            "94CE0902F3993696",
+            "es_base"
+        ],
+        [
+            "spanish/spa_aachen.ff",
+            986456,
+            "A6192A53905D384C",
+            "es_base"
+        ],
+        [
+            "spanish/spa_aachen_b.ff",
+            2544932,
+            "4DAF348D77EC59D1",
+            "es_base"
+        ],
+        [
+            "spanish/spa_bulge.ff",
+            578580,
+            "B2C24C08C4981BBD",
+            "es_base"
+        ],
+        [
+            "spanish/spa_cobra.ff",
+            2491112,
+            "A1C22FAFC12B0FCD",
+            "es_base"
+        ],
+        [
+            "spanish/spa_code_post_gfx.ff",
+            690264,
+            "BA337A6B2F5C730C",
+            "es_base"
+        ],
+        [
+            "spanish/spa_code_post_gfx_mp.ff",
+            967048,
+            "EF026FDC73839CEC",
+            "es_base"
+        ],
+        [
+            "spanish/spa_code_post_gfx_zm_mp.ff",
+            98696,
+            "9A8249276DD4BB6B",
+            "es_base"
+        ],
+        [
+            "spanish/spa_code_pre_gfx.ff",
+            208,
+            "D289F275237FF502",
+            "es_base"
+        ],
+        [
+            "spanish/spa_code_pre_gfx_mp.ff",
+            49544,
+            "F841CD76DC5B93DB",
+            "es_base"
+        ],
+        [
+            "spanish/spa_common.ff",
+            94776,
+            "455724F30426B8F5",
+            "es_base"
+        ],
+        [
+            "spanish/spa_common_core_mp.ff",
+            164232,
+            "908A054521FD828C",
+            "es_base"
+        ],
+        [
+            "spanish/spa_common_core_zm_mp.ff",
+            49544,
+            "FA57BE7459F26190",
+            "es_base"
+        ],
+        [
+            "spanish/spa_common_hub_mp.ff",
+            49544,
+            "8C8E37660EE639C2",
+            "es_base"
+        ],
+        [
+            "spanish/spa_common_mp.ff",
+            558664,
+            "E433FC3DC207A123",
+            "es_base"
+        ],
+        [
+            "spanish/spa_common_raid_mp.ff",
+            266920,
+            "7403C78BC589B56B",
+            "es_base"
+        ],
+        [
+            "spanish/spa_common_shared_core_mp.ff",
+            49544,
+            "76DEAC3EA415AF43",
+            "es_base"
+        ],
+        [
+            "spanish/spa_common_zm_mp.ff",
+            3937640,
+            "5DCA1441971ABA96",
+            "es_base"
+        ],
+        [
+            "spanish/spa_hill.ff",
+            878048,
+            "513DA2BDDAB62405",
+            "es_base"
+        ],
+        [
+            "spanish/spa_hurtgen.ff",
+            1907852,
+            "44878C04BAA21E12",
+            "es_base"
+        ],
+        [
+            "spanish/spa_labor_camp.ff",
+            97932,
+            "3D2B3FE5545140E0",
+            "es_base"
+        ],
+        [
+            "spanish/spa_marigny.ff",
+            1581628,
+            "79F7E3C3F407C7F2",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mission_select.ff",
+            59396,
+            "2CB0A4540B1D52D8",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_aachen_v2.ff",
+            96904,
+            "E6BA041315566109",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_airship.ff",
+            49544,
+            "4976082099F9CEB8",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_allieshub_combat_01.ff",
+            49544,
+            "668E5DF183089E62",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_battleship_2.ff",
+            94600,
+            "DC595B6276FF026C",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_canon_farm.ff",
+            114824,
+            "BF2A6896BF8FA1DC",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_carentan_s2.ff",
+            118664,
+            "EAE85C34A1268F63",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_carentan_s2_winter.ff",
+            49544,
+            "D556BC60E3779B28",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_dunkirk.ff",
+            49544,
+            "9D1255BEC5902BD8",
+            "es_dlc"
+        ],
+        [
+            "spanish/spa_mp_d_day.ff",
+            96632,
+            "D6F3250C2ADA803D",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_egypt_02.ff",
+            49544,
+            "C61A0F85E4DCCD8D",
+            "es_dlc"
+        ],
+        [
+            "spanish/spa_mp_egypt_02_dogfight.ff",
+            49544,
+            "DE9C7733D2253B60",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_flak_tower.ff",
+            95352,
+            "4450613EF83317D2",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_forest_01.ff",
+            96648,
+            "763811074A6153A8",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_france_village.ff",
+            116360,
+            "67DA176E8410296E",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_fuhrerbunker.ff",
+            49544,
+            "F780F448ED7B80F6",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_gibraltar_02.ff",
+            116360,
+            "F8E811A5E7964C90",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_house.ff",
+            49544,
+            "F7608DA0677E9F0F",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_hub_allies.ff",
+            5325496,
+            "4D4A9D6CB6EF7DF3",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_hub_allies_slim.ff",
+            5292728,
+            "8C6295BAE54E31B5",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_hub_zombies_01.ff",
+            5276024,
+            "264CD62341F6FE5F",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_london.ff",
+            117112,
+            "2815C150899D2068",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_market_garden.ff",
+            49544,
+            "F1FA44170FD9F473",
+            "es_dlc"
+        ],
+        [
+            "spanish/spa_mp_monte_cassino_v2.ff",
+            49544,
+            "E87ED62B0D66A9E4",
+            "es_dlc"
+        ],
+        [
+            "spanish/spa_mp_mountain_dogfight.ff",
+            49544,
+            "5003088231F24AB9",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_paris_s2.ff",
+            113064,
+            "1F901267DABFAF57",
+            "es_dlc"
+        ],
+        [
+            "spanish/spa_mp_prague.ff",
+            95368,
+            "CDFD517FF21D9AD0",
+            "es_dlc"
+        ],
+        [
+            "spanish/spa_mp_raid_aachen.ff",
+            49544,
+            "AB5406319DAF0A06",
+            "es_dlc"
+        ],
+        [
+            "spanish/spa_mp_raid_bulge.ff",
+            110328,
+            "8761C70582097FC5",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_raid_cobra.ff",
+            94888,
+            "32BB04C285B52C8A",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_raid_dlc2.ff",
+            65928,
+            "ED4659E7AAD04C17",
+            "es_dlc"
+        ],
+        [
+            "spanish/spa_mp_raid_dlc3.ff",
+            108744,
+            "9A4E7C7C546C4425",
+            "es_dlc"
+        ],
+        [
+            "spanish/spa_mp_raid_dlc4.ff",
+            65928,
+            "F23C9F13BE40CEE7",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_raid_d_day.ff",
+            82312,
+            "05DCA23CADDE1EC7",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_sandbox_01.ff",
+            49592,
+            "AA554A95A4712FD8",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_scorestreak_training.ff",
+            49544,
+            "D790009642EDE955",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_shipment_s2.ff",
+            49544,
+            "4736B44090A78A88",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_stalingrad.ff",
+            49544,
+            "FD9716C047E897C5",
+            "es_dlc"
+        ],
+        [
+            "spanish/spa_mp_tank_graveyard_2.ff",
+            49544,
+            "F6F7C6129997CDA6",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_v2_rocket_02.ff",
+            49544,
+            "E07A88CA9D297468",
+            "es_dlc"
+        ],
+        [
+            "spanish/spa_mp_wolfslair.ff",
+            49544,
+            "B8CC10C4E4947526",
+            "es_dlc"
+        ],
+        [
+            "spanish/spa_mp_wolfslair_free.ff",
+            49544,
+            "C561418F3DC4DAEA",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_zombie_berlin.ff",
+            276872,
+            "B918ED0DD32F41BB",
+            "es_dlc"
+        ],
+        [
+            "spanish/spa_mp_zombie_descent.ff",
+            252360,
+            "060D5ACD98F27CC2",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_zombie_dig_02.ff",
+            251960,
+            "EB086B135B0A5A3B",
+            "es_dlc"
+        ],
+        [
+            "spanish/spa_mp_zombie_dig_02_srv.ff",
+            234568,
+            "767BA5165762E960",
+            "es_dlc"
+        ],
+        [
+            "spanish/spa_mp_zombie_dnk.ff",
+            251576,
+            "CA11E161276E5138",
+            "es_dlc"
+        ],
+        [
+            "spanish/spa_mp_zombie_dnk_srv.ff",
+            251576,
+            "30037AC22D778EE1",
+            "es_dlc"
+        ],
+        [
+            "spanish/spa_mp_zombie_house.ff",
+            86152,
+            "E73F64B3841FC9CD",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_zombie_island.ff",
+            333480,
+            "E8EE0AC2ED33ADB7",
+            "es_dlc"
+        ],
+        [
+            "spanish/spa_mp_zombie_nest_01.ff",
+            724088,
+            "543384392F7EB987",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_zombie_training.ff",
+            50440,
+            "77CCD56FF27F621F",
+            "es_base"
+        ],
+        [
+            "spanish/spa_mp_zombie_windmill.ff",
+            234568,
+            "F3E606341426C2E1",
+            "es_dlc"
+        ],
+        [
+            "spanish/spa_mp_zombie_windmill_srv.ff",
+            234568,
+            "C2CB263326409AFB",
+            "es_dlc"
+        ],
+        [
+            "spanish/spa_normandy.ff",
+            1158784,
+            "B8F20ECDA31DF69C",
+            "es_base"
+        ],
+        [
+            "spanish/spa_paris.ff",
+            1886284,
+            "A0FA4B3024E3C4E7",
+            "es_base"
+        ],
+        [
+            "spanish/spa_patch_1_marigny.ff",
+            176,
+            "6357C9981E0A16BA",
+            "es_base"
+        ],
+        [
+            "spanish/spa_remagen.ff",
+            181292,
+            "3180A2DAD0389114",
+            "es_base"
+        ],
+        [
+            "spanish/spa_soundfile.toc",
+            1103056,
+            "EF7A9537CE195668",
+            "es_base"
+        ],
+        [
+            "spanish/spa_soundfile1.pak",
+            81299355,
+            "A8811D05D52536FB",
+            "es_base"
+        ],
+        [
+            "spanish/spa_soundfile11.pak",
+            314653457,
+            "04D8B4889A209D64",
+            "es_base"
+        ],
+        [
+            "spanish/spa_soundfile127.pak",
+            7820856,
+            "B919387415661199",
+            "es_base"
+        ],
+        [
+            "spanish/spa_soundfile131.pak",
+            79353723,
+            "42CD9F019200E841",
+            "es_base"
+        ],
+        [
+            "spanish/spa_soundfile133.pak",
+            79368456,
+            "A46A0E45E894D8A8",
+            "es_base"
+        ],
+        [
+            "spanish/spa_soundfile135.pak",
+            72220823,
+            "19BF7A6189A1685D",
+            "es_base"
+        ],
+        [
+            "spanish/spa_soundfile137.pak",
+            64388776,
+            "8A9E3E7E2FB28491",
+            "es_base"
+        ],
+        [
+            "spanish/spa_soundfile139.pak",
+            70897770,
+            "F6C14D3FDA16960F",
+            "es_base"
+        ],
+        [
+            "spanish/spa_soundfile141.pak",
+            30871847,
+            "ECDF28565997336C",
+            "es_base"
+        ],
+        [
+            "spanish/spa_soundfile143.pak",
+            29508804,
+            "16262DAF9C006E32",
+            "es_base"
+        ],
+        [
+            "spanish/spa_soundfile145.pak",
+            99291999,
+            "10AA5B42CB4CE555",
+            "es_base"
+        ],
+        [
+            "spanish/spa_soundfile147.pak",
+            44225394,
+            "78665780DC854876",
+            "es_base"
+        ],
+        [
+            "spanish/spa_soundfile149.pak",
+            73031309,
+            "DF48FE5DEF15F06C",
+            "es_base"
+        ],
+        [
+            "spanish/spa_soundfile15.pak",
+            123311,
+            "7327C0C7CC1B7772",
+            "es_base"
+        ],
+        [
+            "spanish/spa_soundfile151.pak",
+            51401381,
+            "8FE44D9AD86EC9DE",
+            "es_base"
+        ],
+        [
+            "spanish/spa_soundfile153.pak",
+            4938635,
+            "3DEDF38683344C7A",
+            "es_base"
+        ],
+        [
+            "spanish/spa_soundfile155.pak",
+            35797351,
+            "882DBA251839FE6D",
+            "es_base"
+        ],
+        [
+            "spanish/spa_soundfile157.pak",
+            4426369,
+            "C43F6D5287CA8A3E",
+            "es_base"
+        ],
+        [
+            "spanish/spa_soundfile172.pak",
+            64836494,
+            "64CC9F4FC9F82EDB",
+            "es_dlc"
+        ],
+        [
+            "spanish/spa_soundfile174.pak",
+            15194659,
+            "6A149177B744A334",
+            "es_dlc"
+        ],
+        [
+            "spanish/spa_soundfile184.pak",
+            32324020,
+            "141BB3F678B5352D",
+            "es_dlc"
+        ],
+        [
+            "spanish/spa_soundfile31.pak",
+            48299777,
+            "9B2E4D7A8B138DB4",
+            "es_base"
+        ],
+        [
+            "spanish/spa_soundfile4.toc",
+            5236,
+            "53F0CEE96060E802",
+            "es_dlc"
+        ],
+        [
+            "spanish/spa_soundfile47.pak",
+            2302745,
+            "CF2A1892A726D26E",
+            "es_base"
+        ],
+        [
+            "spanish/spa_soundfile49.pak",
+            80533,
+            "B0F2123F9A1372B7",
+            "es_base"
+        ],
+        [
+            "spanish/spa_soundfile5.toc",
+            916,
+            "76C2E614E5ABABC4",
+            "es_dlc"
+        ],
+        [
+            "spanish/spa_soundfile6.toc",
+            10816,
+            "2F03198889B2D6D2",
+            "es_dlc"
+        ],
+        [
+            "spanish/spa_soundfile67.pak",
+            560565013,
+            "E1E143FCD03C885C",
+            "es_base"
+        ],
+        [
+            "spanish/spa_soundfile69.pak",
+            583466054,
+            "84DF94D1A146A7F5",
+            "es_base"
+        ],
+        [
+            "spanish/spa_soundfile71.pak",
+            76393728,
+            "46237D3EFED10241",
+            "es_base"
+        ],
+        [
+            "spanish/spa_soundfile73.pak",
+            1164769103,
+            "BCF5A2DC0E169420",
+            "es_base"
+        ],
+        [
+            "spanish/spa_taken.ff",
+            213400,
+            "1C58358109C006C5",
+            "es_base"
+        ],
+        [
+            "spanish/spa_taken_tent.ff",
+            8240,
+            "9313BEAFDEB52CFD",
+            "es_base"
+        ],
+        [
+            "spanish/spa_train.ff",
+            1930884,
+            "0C4D75492EC39F26",
+            "es_base"
+        ],
+        [
+            "spanish/spa_transport_ship.ff",
+            1080272,
+            "603B94B01D84B269",
+            "es_base"
+        ],
+        [
+            "spanish/spa_ui.ff",
+            24860,
+            "8AA6B09251CC2330",
+            "es_base"
+        ],
+        [
+            "spanish/spa_ui_mp.ff",
+            65928,
+            "C72C185670758A28",
+            "es_base"
+        ],
+        [
+            "spanish/spa_ui_zm_mp.ff",
+            226408,
+            "FC681AFCC49D7CFB",
+            "es_base"
+        ],
+        [
+            "spanish/transport_ship_load.bik",
+            179512476,
+            "8AA88F10F6D4934F",
+            "es_sp"
+        ],
+        [
+            "localization.txt",
+            14,
+            "A6086FA2D7F9F958",
+            "ru_base"
+        ],
+        [
+            "russian_full/mp/mp_zombie_berlin_load_aud.bik",
+            4618976,
+            "D0CD1393283BF21E",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/mp/mp_zombie_berlin_outro_aud.bik",
+            4082432,
+            "7DC3DC4F6471E34C",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/mp/mp_zombie_descent_load_aud.bik",
+            4436520,
+            "7A745B76F64BA959",
+            "ru_base"
+        ],
+        [
+            "russian_full/mp/mp_zombie_island_load_aud.bik",
+            9823560,
+            "46FDAB2D45D91C05",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/mp/mp_zombie_windmill_load_aud.bik",
+            3470388,
+            "190B3054000AF549",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/mp/mp_zom_dlc3_outro_aud.bik",
+            4736308,
+            "4B1A326805331D05",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/mp/mp_zom_dlc4_outro_aud.bik",
+            2914592,
+            "A6D9EBABE2106570",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_aachen.ff",
+            985604,
+            "8032B36D9A541FE7",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_aachen_b.ff",
+            2530096,
+            "257B350FF6E212F8",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_bulge.ff",
+            574836,
+            "B47CCF5ECD1C8B73",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_cobra.ff",
+            2502240,
+            "CD459E728BAF0E3F",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_code_post_gfx.ff",
+            844920,
+            "79F7FFA31255AB40",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_code_post_gfx_mp.ff",
+            1147272,
+            "63821982F28872AF",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_code_post_gfx_zm_mp.ff",
+            98696,
+            "8DB07F63CF823D04",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_code_pre_gfx.ff",
+            208,
+            "C48F4DD55337B881",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_code_pre_gfx_mp.ff",
+            49544,
+            "F3CFE7A3F3FA3DD8",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_common.ff",
+            101032,
+            "02C1B9EB7D4717A8",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_common_core_mp.ff",
+            164232,
+            "40BDF38FDED2C5AF",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_common_core_zm_mp.ff",
+            49544,
+            "54746312EE111BC5",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_common_hub_mp.ff",
+            49544,
+            "4FD99D54A9D7B834",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_common_mp.ff",
+            624200,
+            "586CB1C19D60422B",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_common_raid_mp.ff",
+            283304,
+            "93D55C32F7E9125D",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_common_shared_core_mp.ff",
+            49544,
+            "52668257D5181B21",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_common_zm_mp.ff",
+            3396664,
+            "E9C86C8A2E878A49",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_hill.ff",
+            847328,
+            "58431DA9BD266EB2",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_hurtgen.ff",
+            1789516,
+            "C70A97545026CE33",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_labor_camp.ff",
+            98228,
+            "8DD4916638AF5FF1",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_marigny.ff",
+            1483708,
+            "3016FF45A40EFD76",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mission_select.ff",
+            59520,
+            "325360D88E7221D2",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_aachen_v2.ff",
+            96904,
+            "0F6E6E6CE898F533",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_airship.ff",
+            49544,
+            "BEDD03350DB1BC08",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_allieshub_combat_01.ff",
+            49544,
+            "805C077676D56D9D",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_battleship_2.ff",
+            94600,
+            "1AC1B563104E1159",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_canon_farm.ff",
+            114824,
+            "B024FABE0C512947",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_carentan_s2.ff",
+            118664,
+            "4FC9D7687A35EF53",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_carentan_s2_winter.ff",
+            49544,
+            "468CE74E1EB2B508",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_dunkirk.ff",
+            49544,
+            "235E63658C66D2E0",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/ruf_mp_d_day.ff",
+            96632,
+            "A4B07A61766BF0C3",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_egypt_02.ff",
+            49544,
+            "95BA38E91B655797",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/ruf_mp_egypt_02_dogfight.ff",
+            49544,
+            "4733B4B88A70CB4F",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_flak_tower.ff",
+            95352,
+            "C028D7527B7ED848",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_forest_01.ff",
+            96648,
+            "F08FE657CE5AFEFC",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_france_village.ff",
+            116360,
+            "FC019B55108DBCF5",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_fuhrerbunker.ff",
+            49544,
+            "B60FE15D98299F1A",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_gibraltar_02.ff",
+            116360,
+            "B7A4FF198C1EA6B1",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_house.ff",
+            49544,
+            "B8E25242A12D0FCC",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_hub_allies.ff",
+            5325496,
+            "82BB9059A982FE3C",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_hub_allies_slim.ff",
+            5309112,
+            "40727EEEC58DA1B0",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_hub_zombies_01.ff",
+            5292408,
+            "C2234D3302C5DBB8",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_london.ff",
+            117112,
+            "FA75BA773EADE67C",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_market_garden.ff",
+            49544,
+            "757B2345B8357DE1",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/ruf_mp_monte_cassino_v2.ff",
+            49544,
+            "E2AFF68449C28720",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/ruf_mp_mountain_dogfight.ff",
+            49544,
+            "C56731B4F5D3D139",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_paris_s2.ff",
+            113064,
+            "DE14B11A530018C4",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/ruf_mp_prague.ff",
+            95368,
+            "F1E5D5E499302FB2",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/ruf_mp_raid_aachen.ff",
+            49544,
+            "AF07F590066BA408",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/ruf_mp_raid_bulge.ff",
+            110328,
+            "23A564578B0A52F2",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_raid_cobra.ff",
+            94888,
+            "B5DC2E579B8B24F9",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_raid_dlc2.ff",
+            65928,
+            "D6F4D9F38B1C93D8",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/ruf_mp_raid_dlc3.ff",
+            108744,
+            "C70A8A4A84E48C04",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/ruf_mp_raid_dlc4.ff",
+            65928,
+            "DC459A0CC3DC0A0F",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_raid_d_day.ff",
+            82312,
+            "99D56E0C0E85463F",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_sandbox_01.ff",
+            49592,
+            "D3918D34B89D7193",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_scorestreak_training.ff",
+            49544,
+            "EEF123EBC146D77F",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_shipment_s2.ff",
+            49544,
+            "9AE23B561B003E55",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_stalingrad.ff",
+            49544,
+            "5BDB9AAEE1AF9BA1",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/ruf_mp_tank_graveyard_2.ff",
+            49544,
+            "F013E57D9293FBA8",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_v2_rocket_02.ff",
+            49544,
+            "C2FE43AD8F04754D",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/ruf_mp_wolfslair.ff",
+            49544,
+            "01E1708E6734749D",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/ruf_mp_wolfslair_free.ff",
+            49544,
+            "D1AFE98704CEB510",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_zombie_berlin.ff",
+            276872,
+            "6D4DCC5A94BACDF4",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/ruf_mp_zombie_descent.ff",
+            252360,
+            "84B55970B86CF3A3",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_zombie_dig_02.ff",
+            251960,
+            "9AF5E83D4380B0FC",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/ruf_mp_zombie_dig_02_srv.ff",
+            250952,
+            "4E42D35B1C60BF45",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/ruf_mp_zombie_dnk.ff",
+            251576,
+            "2E5E1CAC67D88FAF",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/ruf_mp_zombie_dnk_srv.ff",
+            251576,
+            "500C605B9A697A93",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/ruf_mp_zombie_house.ff",
+            102536,
+            "2FABFACC1268E586",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_zombie_island.ff",
+            333480,
+            "06907ACDE70B0981",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/ruf_mp_zombie_nest_01.ff",
+            691320,
+            "A1D4CD0B2B53A2F5",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_zombie_training.ff",
+            50440,
+            "8045C966440988D7",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_mp_zombie_windmill.ff",
+            250952,
+            "B3BD0011F0D8E7EB",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/ruf_mp_zombie_windmill_srv.ff",
+            250952,
+            "763D50A4EB62CA8E",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/ruf_normandy.ff",
+            1122212,
+            "3D4D763024596C42",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_paris.ff",
+            1853084,
+            "999CCF0A126499F6",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_patch_1_marigny.ff",
+            176,
+            "6357C9981E0A16BA",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_remagen.ff",
+            181788,
+            "C7E38013844D79C1",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_soundfile.toc",
+            1103026,
+            "6764F3EF66CD8FB5",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_soundfile1.pak",
+            108446220,
+            "86C26503058601D7",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_soundfile11.pak",
+            284332742,
+            "57FDAEDE2610A7D7",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_soundfile127.pak",
+            6575058,
+            "6CC5D08394858CD9",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_soundfile131.pak",
+            70268997,
+            "E8E7CC3F040DF44E",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_soundfile133.pak",
+            65853284,
+            "9AD5A815D4A18DD3",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_soundfile135.pak",
+            60931485,
+            "BC0C79AC4E884AA0",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_soundfile137.pak",
+            51019532,
+            "8B1B78F14E033005",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_soundfile139.pak",
+            63572955,
+            "9B2433263C05177B",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_soundfile141.pak",
+            26137408,
+            "B55F686B90DCDB57",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_soundfile143.pak",
+            26378023,
+            "070C70CFCA56FEFB",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_soundfile145.pak",
+            114251152,
+            "A1FDCDBDBEE465FC",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_soundfile147.pak",
+            38586210,
+            "AB229AE0E81759B4",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_soundfile149.pak",
+            61604047,
+            "4CBB5695728CEA38",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_soundfile15.pak",
+            89186,
+            "F5AB014107E3D3D6",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_soundfile151.pak",
+            45065653,
+            "B02D960552C9B003",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_soundfile153.pak",
+            4495552,
+            "0543D4E02FFBEEA2",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_soundfile155.pak",
+            30039335,
+            "3414E0EFF7742539",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_soundfile157.pak",
+            4027113,
+            "B2661B1DE3D7C601",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_soundfile172.pak",
+            63822709,
+            "39CEA6AABC60980F",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/ruf_soundfile174.pak",
+            15763179,
+            "E58600AEBE82545A",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/ruf_soundfile184.pak",
+            33465522,
+            "DEA87350EFD78C77",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/ruf_soundfile31.pak",
+            39225960,
+            "BC75956EAB365C5F",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_soundfile4.toc",
+            5236,
+            "11D8177108D36EA0",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/ruf_soundfile47.pak",
+            2309141,
+            "876B5E6C91BA6D74",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_soundfile49.pak",
+            58065,
+            "983120BE1C9D03E2",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_soundfile5.toc",
+            916,
+            "822C1F4FBE54D387",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/ruf_soundfile6.toc",
+            10816,
+            "5E3056FD466721D6",
+            "ru_dlc"
+        ],
+        [
+            "russian_full/ruf_soundfile67.pak",
+            541144037,
+            "C63CE6BD86F2B26B",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_soundfile69.pak",
+            521439532,
+            "511C0BE1EA3BE44D",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_soundfile71.pak",
+            57837013,
+            "D5610EE4695F719B",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_soundfile73.pak",
+            946209139,
+            "D860ADDFF816549F",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_taken.ff",
+            200324,
+            "E2107D52BC536C1E",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_taken_tent.ff",
+            8504,
+            "CEF3546805DDAD52",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_train.ff",
+            1935120,
+            "988042D54DD9EB89",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_transport_ship.ff",
+            1019412,
+            "7D5785433FCE0BC5",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_ui.ff",
+            33224,
+            "A0B59D55A10BEEDD",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_ui_mp.ff",
+            82312,
+            "F10C52D446023964",
+            "ru_base"
+        ],
+        [
+            "russian_full/ruf_ui_zm_mp.ff",
+            242792,
+            "EC3582C6E9E51B3F",
+            "ru_base"
+        ],
+        [
+            "russian_full/transport_ship_load.bik",
+            179613624,
+            "746885F4A0D3CCEB",
+            "ru_sp"
         ]
     ]
 }
