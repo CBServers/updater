@@ -9,6 +9,77 @@
             "totalSize": 28341760637
         }
     },
+    "parts": {
+        "size": 268435456,
+        "files": {
+            "F73514C2545BCD49": [
+                "55AD520EEA3FF91E",
+                "FE2BDA1B90224515",
+                "0C76597FF7D1DC96"
+            ],
+            "4567A7E96F399F6D": [
+                "74504C1FF0B8C428",
+                "ED7DADD82BDCF66E",
+                "9AE10BD8CB11F0CE"
+            ],
+            "6B4C6213C371E250": [
+                "75F5FE6E3B641FFE",
+                "56D1C664A397F4C2",
+                "0BA533A3C0871BBA"
+            ],
+            "AA95BBE72F0DB377": [
+                "4CCD9FF639B561E3",
+                "887406F9910F6B12",
+                "BF57AE4885241CC9",
+                "335AC3A528471E09"
+            ],
+            "F2F38CE7F03D2919": [
+                "FC5FCBE567B47600",
+                "E044F4AE97DC1579",
+                "9A33941594ABCFBC"
+            ],
+            "A71D4F07AD8516B9": [
+                "FEA636FF2D1B5E24",
+                "37FE75F978FA7A14",
+                "8931D497E91A321B"
+            ],
+            "02BEF09E1D00A4B3": [
+                "E67EB35240E302E8",
+                "CF930EE5B612EFF7",
+                "AEA1DE28820ECFFA",
+                "9FD901EEF9E8189C"
+            ],
+            "646B26183B6C1894": [
+                "1610D6A1F03EB09B",
+                "AF1B9E12DDFE58EC",
+                "F4EFCFFC9E1CC91A",
+                "845BCD4F58103E63",
+                "0F1AF2170CDB429D",
+                "16B4375E10CA2B8A"
+            ],
+            "C0C0FC1F69E8E27A": [
+                "30EE6C1686FBCA20",
+                "E7F13F4DDCF4190E",
+                "1EAE8E41971889F8"
+            ],
+            "A4C45BC95724BC9F": [
+                "3C348086DC792DC2",
+                "CA4C2C5F05973FA3",
+                "3E8F2D76C696D261"
+            ],
+            "9BD8EF8E1B2537C2": [
+                "1266365E4F0E4B55",
+                "ACA25431059934BA",
+                "3BFE23ACC522C37D",
+                "314E409013038C5C"
+            ],
+            "99EFB3F396DE653F": [
+                "81ACDDCAB5A320C2",
+                "B773B7D4FF946032",
+                "106682A167CDD020"
+            ]
+        }
+    },
     "files": [
         [
             "hmw-mod/maps/mp/mp_vlobby_room.d3dbsp.ents",

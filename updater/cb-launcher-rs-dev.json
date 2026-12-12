@@ -371,8 +371,8 @@
     ],
     [
         "data/manifests/aw.json",
-        561213,
-        "008FB8BB185B1802C0C26451DCD1DACC85EA40EF"
+        570554,
+        "414F6F91828AF9DAB48A86F026B6B9617D2F8136"
     ],
     [
         "data/manifests/bo1.json",
@@ -381,18 +381,18 @@
     ],
     [
         "data/manifests/bo2.json",
-        185748,
-        "41C0A2BD50471DBE8EDD5768565B1A67EEE8376E"
+        186701,
+        "2249B1782EB478BF45E9DDA61EF7D1137BCB8BE1"
     ],
     [
         "data/manifests/bo3.json",
-        492527,
-        "CF5DCA90F3C5535BFA4F1B6D4B3375DA4A167F3F"
+        510220,
+        "E6DE7980CB173BB9DE6DC5E183D25E8B22277164"
     ],
     [
         "data/manifests/bo4.json",
-        47476,
-        "A48EF7B706EDC1CB49584DA6273EDF28B0782AAC"
+        75861,
+        "C15DD5FFCBFC6FC4369E8E37300E155AF870955D"
     ],
     [
         "data/manifests/cod1.json",
@@ -416,18 +416,18 @@
     ],
     [
         "data/manifests/ghosts.json",
-        269864,
-        "200138CDA9C6B122CBA86163CBC10A497475B510"
+        272857,
+        "A36D0163E07EF6E083A64069B3BE1378A1E82F77"
     ],
     [
         "data/manifests/hmw.json",
-        20078,
-        "F5BB9C21187925AC0541715B017D1EF1D6B53B58"
+        22243,
+        "5E8F80FBBA7C3D6E1443D6B59445DDACFC371D26"
     ],
     [
         "data/manifests/iw.json",
-        466880,
-        "CECE5E7F27CB07CF89E86E3E20B9DD8F1A311D5E"
+        484345,
+        "AF9C144A68C027D5F24976EEC4701A70182FFBCF"
     ],
     [
         "data/manifests/mw2.json",
@@ -436,8 +436,8 @@
     ],
     [
         "data/manifests/mw2r.json",
-        24995,
-        "DDE26736C061B642C6FDC71F12E7F06A692536A9"
+        37156,
+        "3FDD0F5E58631DC068B449D80AB8DA0365BAAB8D"
     ],
     [
         "data/manifests/mw3.json",
@@ -446,8 +446,8 @@
     ],
     [
         "data/manifests/mwr.json",
-        1053221,
-        "6F832030DD83EBB01E880F5B13F06BA113F2BC70"
+        1062658,
+        "6A9A5382025D948145AB892C19C9A17E8D1743F4"
     ],
     [
         "data/manifests/waw.json",
@@ -456,25 +456,25 @@
     ],
     [
         "data/manifests/ww2.json",
-        141861,
-        "B55794A54D015644926C61B5714C4EBC7F4E202B"
+        158606,
+        "475AD12E395DAD0655058A182FCF6A0C019DD0FD"
     ],
     [
         "linux/cb-ipc-bridge.exe",
         436736,
-        "A590DF99ADCEC02CCA8984D81813A2330E1B221A"
+        "B22A3F5BEBE44E3ADBE115308358B4D34ED43DAF"
     ],
     [
         "linux/cb-launcher",
-        40696016,
-        "14913B50C3E82CF089D268698D5AB2F395962B22"
+        40724784,
+        "C9319392885059410548E54293CA88772C3BFE77"
     ],
     [
         "windows/cb-launcher.exe",
-        32555520,
-        "85F5B7899795BCEDF1750E33036FC8F8BD602B14"
+        32604160,
+        "08DE21911AD80F56A320119E306CF4B109213CD9"
     ],
     {
-        "ManifestHash": "E14BF766B0868654598BDE4C6CF38C74CBA2C5616C21CA8B85ABB1F8F708101F"
+        "ManifestHash": "7ED4C90F337E309B39C81BCB51B7D288F7DF902ECC44A9C8EC3F34A5F68C376A"
     }
 ]

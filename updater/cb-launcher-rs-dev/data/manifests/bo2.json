@@ -174,6 +174,38 @@
             "hash": "FADF7C9AABF25C468C0D10ADAC44A60FED856617F300DCA7500E3A9731127FDD"
         }
     },
+    "parts": {
+        "size": 268435456,
+        "files": {
+            "E3D6926ABDD9C6D2": [
+                "8A4FB3A8DACFDE4F",
+                "1EB74BB40C3158B1",
+                "D68BD25A230ED75A"
+            ],
+            "89A62B0D93A50399": [
+                "5E0B0FCE564E877D",
+                "3C4A11B9986ECB45",
+                "06D5CAA42C2581A9",
+                "2E639FC474115972",
+                "5733C95B08BD0174",
+                "E203CC00D6C4A422",
+                "4B936F8E7A255A20",
+                "7A973D7602EDB21D",
+                "3B9387FF4FC13F99",
+                "119BCF84DD50BE22"
+            ],
+            "B209A98C12CFBE95": [
+                "67F37A278384538B",
+                "53C6B224D19CA66E",
+                "0337EA8FF6B19210"
+            ],
+            "9FFFC29C9B7805CB": [
+                "412888D8C85C2157",
+                "AFA6827AF1C865F1",
+                "896A382A8D7B9A5B"
+            ]
+        }
+    },
     "files": [
         [
             "binkw32.dll",
