@@ -11,8 +11,8 @@
     ],
     [
         "companion64.dll",
-        492544,
-        "DE97C737A3F0FF78E9828395F445EFDA30FF8F84"
+        493568,
+        "34DCB4C3DD706577198EBBC96CC84ED6CA54AB46"
     ],
     [
         "crash-reporter/Sentry.CrashReporter",
@@ -26,18 +26,18 @@
     ],
     [
         "iw4x.dll",
-        4933120,
-        "9D400B3D83095B750F7659164352DFE4DD9C1002"
+        5842944,
+        "0F488F0004DF27CF2905EBECEA88BDFCE09CC7DF"
     ],
     [
         "iw4x.exe",
-        3932160,
-        "E1A6FE5B079398116C7937BE323A1472A7C5FC2A"
+        4644352,
+        "56D05827C6F31EF3D488B3800DB643312AD2C722"
     ],
     [
         "linux/companion",
-        1729472,
-        "29E43E96C3B84D3BD1BB06505B8FD6AD93638A34"
+        1741808,
+        "1A5F48F54772F1D4E483879037C1AD314B3A2E66"
     ],
     [
         "linux/crash-reporter",
@@ -46,23 +46,23 @@
     ],
     [
         "linux/lib/companion/haswell/libcompanion.so",
-        10168,
-        "DB8EA3BF1BC3FE95DED7E8EF886E59EF7AD6381E"
+        1372296,
+        "BEA12B60828AA5A4C773867D4F991B132623325F"
     ],
     [
         "linux/lib/companion/i686/libcompanion.so",
-        1407636,
-        "A6BF2A81D59AFE7409925BA082E1FF95E332B050"
+        1419924,
+        "C52D63683D87FA3B88AEAB5C66E7D7C4766EDEBD"
     ],
     [
         "linux/lib/companion/x86_64/libcompanion.so",
-        10168,
-        "DB8EA3BF1BC3FE95DED7E8EF886E59EF7AD6381E"
+        1372296,
+        "BEA12B60828AA5A4C773867D4F991B132623325F"
     ],
     [
         "linux/lib/companion/xeon_phi/libcompanion.so",
-        10168,
-        "DB8EA3BF1BC3FE95DED7E8EF886E59EF7AD6381E"
+        1372296,
+        "BEA12B60828AA5A4C773867D4F991B132623325F"
     ],
     [
         "main/iw4x/x86/html/img/background_default.png",
@@ -101,8 +101,8 @@
     ],
     [
         "main/iw4x/x86/iw4x_00.iwd",
-        13811396,
-        "697536F0A28CBF2799BE9604750EB7057569F712"
+        13824070,
+        "6A32B54EAFD43C604ABB2C3D71A536E86283173A"
     ],
     [
         "main/iw4x/x86/iw4x_01.iwd",
@@ -176,8 +176,8 @@
     ],
     [
         "Unlinker.exe",
-        7487488,
-        "15797E9CACFF686972EB6477FAC300C2706D5A8E"
+        4582400,
+        "476442CAC6439955F2430E5911415ACBC77EB3EC"
     ],
     [
         "zone/iw4x/x86/patch/co_hunted_load.ff",
@@ -196,38 +196,38 @@
     ],
     [
         "zone/iw4x/x86/patch/iw4x_localized_english.ff",
-        10879,
-        "35AA3BA88F16D02CB66776C0DE6A198B163EF4B6"
+        11560,
+        "C17B80D766C48B826DF04A57CE6B95016AC8C556"
     ],
     [
         "zone/iw4x/x86/patch/iw4x_localized_french.ff",
-        12102,
-        "279653CA27387B4B795E95B220FD315E9AD3F6E9"
+        12134,
+        "48D491A5D2EDB9FAFABD03A271EBD03D70B339A2"
     ],
     [
         "zone/iw4x/x86/patch/iw4x_localized_german.ff",
-        11395,
-        "2EE79430BC83F29A2FF3ABEF46BB4AA5E1D1B9BC"
+        11431,
+        "A9F03D848E5E0708D6E9F09BB7B62D85516DBF0E"
     ],
     [
         "zone/iw4x/x86/patch/iw4x_localized_italian.ff",
-        11372,
-        "A110F44DA155B7F2FF9B11B172E12D5CCF302ABC"
+        11411,
+        "95D1AF49BA442AF988460DB7A3B587743216C0F6"
     ],
     [
         "zone/iw4x/x86/patch/iw4x_localized_polish.ff",
-        11782,
-        "97BAF5CE3FA211E16B602C4ACB6383D29E47DA38"
+        11817,
+        "B5FEBFCB56D426054F937FAC6603436125A2A891"
     ],
     [
         "zone/iw4x/x86/patch/iw4x_localized_russian.ff",
-        12588,
-        "2A13CCE769C943B16F85890D6B0405F75215BE35"
+        12624,
+        "A02D7495A71EF2FC8D27221084FD17623D6F1D63"
     ],
     [
         "zone/iw4x/x86/patch/iw4x_localized_spanish.ff",
-        11855,
-        "384A69C09B8543309639A06C4FAF73F4E36DBA8F"
+        11895,
+        "D545957845870796F0E7C1C56425274D35026800"
     ],
     [
         "zone/iw4x/x86/patch/iw4x_patch_mp.ff",
@@ -485,6 +485,6 @@
         "BEEBCBDB5F515237E26A87C98F7ED5F0C385778E"
     ],
     {
-        "ManifestHash": "0BF5EAD8839963011228339C66168F4800BE37A004FCE735D1E0111230657F27"
+        "ManifestHash": "9BEF9A8A422401164D036F66A278CD6099F6BFA04CA44D876B57A720322C3F08"
     }
 ]
