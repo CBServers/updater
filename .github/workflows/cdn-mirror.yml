@@ -26,7 +26,7 @@ concurrency:
 
 env:
   PINNED_RCLONE: v1.71.0
-  BUCKETS: cbservers-storage cbservers-storage-eu
+  BUCKETS: cbservers-storage
   PREFIX: updater
 
 jobs:
