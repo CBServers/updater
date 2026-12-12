@@ -2376,6 +2376,16 @@
         },
         {
             "type": "localizeentry",
+            "name": "shield/bots_custom",
+            "value": "Bots Use Custom Characters"
+        },
+        {
+            "type": "localizeentry",
+            "name": "shield/bots_custom_desc",
+            "value": "Lets bots use custom characters, outfits and skins. Off: bots only use the game's own (Zombies: outfits)."
+        },
+        {
+            "type": "localizeentry",
             "name": "shield/discordrpc",
             "value": "Discord RPC"
         },
