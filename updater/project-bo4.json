@@ -531,23 +531,23 @@
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/MiscSettings.luac",
-        12898,
-        "0C023C328BE532F48D60AD51F5D0665E63F322CC"
+        13350,
+        "14756023BDFF46C7C73CC8DEA63884011C0348A4"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/MiscSettings.luacallstackdb",
-        109311,
-        "38D08F23E06CE8595FC08D64A07FD05B3FEABD62"
+        114672,
+        "78DC16CE78EB5A9CCB77971546531E648B09D91D"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/ModManager.luac",
-        59474,
-        "1FE76780176687D809F98A6A82D6DA71ADB0FEE5"
+        59506,
+        "4B06C22E1FC43684704546F5DD321782566CC11F"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/ModManager.luacallstackdb",
-        498564,
-        "A98DF18E3DAB01E2D0EF743C14652AC930C2151E"
+        498487,
+        "76573A2B21A2BBA0D77404D2F800AA7861952813"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/MovementSettings.luac",
@@ -1666,13 +1666,13 @@
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Game/ReloadOverrides.luac",
-        1713,
-        "1622807C0DA8E66DE03700858D69BB17F954F337"
+        2145,
+        "5870A7EB7CE8025AEB2F4D26DFC59FD1F2E54F3C"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Game/ReloadOverrides.luacallstackdb",
-        10929,
-        "79CBC19ECC280B3E4B3EB823295FD87252566FFB"
+        13991,
+        "20FBFD79223A27AE11E426393692ACE69B734DEA"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Game/RoundPatch255.luac",
@@ -1786,18 +1786,18 @@
     ],
     [
         "project-bo4/internals/T8ShieldSupport/metadata.json",
-        107225,
-        "BF90F2D42B828487E8DDCC217ED3EE06B2D387E6"
+        107619,
+        "F6A46DF6D74BA3500AC53FAB52E194992E063531"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Scripts/SupportCSC.csic",
         52348,
-        "284E19E18BD24FD2F2BACA25D85B8DD10CB2028D"
+        "4BC09EF0389F74B09A169AB8834BCF65387962CE"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Scripts/SupportGSC.gsic",
-        398168,
-        "C7D8C633F6599C6DE72F6D8E54E09F1714DC3876"
+        400096,
+        "61CEA0FE013D79E9A20903D7F445B024545BB709"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/SupportUtils/SupportErrors.tsv",
@@ -1806,8 +1806,8 @@
     ],
     [
         "project-bo4/internals/T8ShieldSupport/SupportUtils/SupportHashes.txt",
-        80775,
-        "AB9FF031799A67A0BA850DFBDE0ABE851627DA34"
+        81168,
+        "83FA0136B478A99ECE4BC109248DAE7B0953A010"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/SupportUtils/SupportStrings.txt",
@@ -2021,8 +2021,8 @@
     ],
     [
         "project-bo4/launcher/XInput9_1_0.dll",
-        6370816,
-        "9678FDACA25499EE354780E91871AFC157381CAE"
+        6430720,
+        "3A86D7369F4482543ACA2B1009E4C8B935830122"
     ],
     [
         "project-bo4/music_manager/music/add your own musics here.txt",
@@ -2056,8 +2056,8 @@
     ],
     [
         "project-bo4/package_index/support_elixirs_zm.wni",
-        22784,
-        "687246A9388008F7C3562CF515BB7F2B05B6EDCA"
+        22723,
+        "3237D57D9D4E02D3C1E5EEDE1BFD1AA8C1F7D1F4"
     ],
     [
         "project-bo4/package_index/support_mp.wni",
@@ -2102,17 +2102,17 @@
     [
         "project-bo4/zone/support_elixirs.ff",
         788936,
-        "664524AC1A83C21BEE7BE487A89743199CDDC32E"
+        "5C6052A39366E93CAD7B0C78AF5B18CBC64910C6"
     ],
     [
         "project-bo4/zone/support_elixirs_ui.ff",
         2119316,
-        "7E1E899AB5335F76B3ABBC1C3FA931EB3EB294DD"
+        "F63DF27A808BD0E8E7AA5A2FF522FD8EEAAA16C3"
     ],
     [
         "project-bo4/zone/support_elixirs_zm.ff",
-        8148204,
-        "1760E6523B90AF8EE766BF5C6A7F3FA2FBC05845"
+        8148108,
+        "0935130A219E5C3B0AC02362A7991C1702BCF9D2"
     ],
     [
         "project-bo4/zone/support_elixirs_zm.xpak",
@@ -2160,6 +2160,6 @@
         "5CCB0ED300B28BD5A6C605626800F7AC62A87B37"
     ],
     {
-        "ManifestHash": "505BE91607EA549F0DE0F22605D5F4425E7ED185CCA5B0F97D0DCB8A3B9F200C"
+        "ManifestHash": "AEA852EF4BE1171013B89B3984E6E0B7FF6B5D1995CDC156207224D31B463E78"
     }
 ]
