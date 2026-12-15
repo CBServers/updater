@@ -1,26 +1,89 @@
 {
-    "ManifestHash": "2FF3A2DF9A9AEE89851E47BD9749540228C0A0F374AAD05EE1741759E879D19C",
-    "components": {
-        "redist": {
-            "displayName": "redist",
-            "show": false,
-            "required": true,
-            "defaultEnabled": true,
-            "totalSize": 121575525
+    "version": 3,
+    "ManifestHash": "6BC1C8084296C7C857923E03F8199BA95F314FB06FB1EA26D5AFD3AE79BB6395",
+    "defaultLanguage": "en",
+    "languages": {
+        "en": {
+            "displayName": "English",
+            "folder": ""
         },
+        "fr": {
+            "displayName": "Français",
+            "folder": "lang/fr"
+        },
+        "es": {
+            "displayName": "Español",
+            "folder": "lang/es"
+        },
+        "ru": {
+            "displayName": "Русский",
+            "folder": "lang/ru"
+        }
+    },
+    "components": {
         "base": {
             "displayName": "Base Game (SP/MP/ZM)",
             "show": true,
             "required": true,
             "defaultEnabled": true,
-            "totalSize": 9518343894
+            "totalSize": 6751943683,
+            "hash": "9DC09273B28909840658D9CA57EFF74D56499B382E6F7902B7E5D435C0629768"
         },
         "dlc": {
             "displayName": "MP/ZM DLC",
             "show": true,
             "required": false,
             "defaultEnabled": true,
-            "totalSize": 2515516597
+            "totalSize": 2515516597,
+            "hash": "15E11F01E6CA3EFC033D0D85894225A20747AD4F204895F34080D7B66BCED3A3"
+        },
+        "redist": {
+            "displayName": "redist",
+            "show": false,
+            "required": true,
+            "defaultEnabled": true,
+            "totalSize": 121575525,
+            "hash": "D02B5B10BA0DB14AD172F6E4031E7253AAB2EF2077AE76A4F95215D75C9C66F7"
+        },
+        "en_base": {
+            "displayName": "Base Game (SP/MP/ZM) (English)",
+            "language": "en",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 2766400211,
+            "hash": "DA0FE5B76EC3C52661FDC39E40F4A03288E5EE92751D5CE3AB4BD859AB08C44B"
+        },
+        "fr_base": {
+            "displayName": "Base Game (SP/MP/ZM) (Français)",
+            "language": "fr",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 2538696636,
+            "hash": "9B4791A7875BA9A9B80F92F0014F2C977EB25859736DC87D2F9E51DC8D177CF4"
+        },
+        "es_base": {
+            "displayName": "Base Game (SP/MP/ZM) (Español)",
+            "language": "es",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 2601051745,
+            "hash": "6A9FFB63820C6D137A825F716886FCE565B2A82A67344B197955D7E96B614FB3"
+        },
+        "ru_base": {
+            "displayName": "Base Game (SP/MP/ZM) (Русский)",
+            "language": "ru",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 2635907977,
+            "hash": "02D2813436DE2B21BFB6E9BB90B0BFC02CA2A7587801F30A5407F7559CAC21CF"
         }
     },
     "files": [
@@ -46,7 +109,7 @@
             "localization.txt",
             2470,
             "E5A3CD98D6A3BB5A",
-            "base"
+            "en_base"
         ],
         [
             "main/iw_00.iwd",
@@ -304,103 +367,103 @@
             "main/localized_English_iw00.iwd",
             35653705,
             "175F21C2AA8BAFA3",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_English_iw01.iwd",
             168306366,
             "92B2EE20E8BA588C",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_English_iw02.iwd",
             168072870,
             "6FF30AFF1C5E3693",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_English_iw03.iwd",
             168283594,
             "E7C10FA73AA7C5F3",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_English_iw04.iwd",
             168302454,
             "4008106986D183A5",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_English_iw05.iwd",
             93087352,
             "DB50BD7E238C3231",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_English_iw06.iwd",
             100833222,
             "309F1FD49848A98B",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_English_iw07.iwd",
             140933902,
             "A46AD0890386D4D8",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_English_iw08.iwd",
             156343632,
             "7EF91638710CA863",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_English_iw09.iwd",
             168109532,
             "5402FCD993A66650",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_English_iw10.iwd",
             168071838,
             "FD0CBBCCDB52A28F",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_English_iw11.iwd",
             68574460,
             "4E2DBDCBE01C22C7",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_English_iw12.iwd",
             4373220,
             "73BD91B9F705EEBA",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_English_iw13.iwd",
             168279434,
             "37F907BA4D35887C",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_English_iw14.iwd",
             27447952,
             "3A92ED047A0A4606",
-            "base"
+            "en_base"
         ],
         [
             "main/video/creek_1_load.bik",
             39204804,
             "F9DD4D60334E9C87",
-            "base"
+            "en_base"
         ],
         [
             "main/video/cuba_load.bik",
             50965136,
             "A66F5B05A42D2B67",
-            "base"
+            "en_base"
         ],
         [
             "main/video/default.bik",
@@ -412,7 +475,7 @@
             "main/video/flashpoint_load.bik",
             34980248,
             "4F17D1B7DC035C67",
-            "base"
+            "en_base"
         ],
         [
             "main/video/frontend.bik",
@@ -424,19 +487,19 @@
             "main/video/fullahead_load.bik",
             30133328,
             "AC09CA4DBBA35D4F",
-            "base"
+            "en_base"
         ],
         [
             "main/video/hue_city_load.bik",
             43476088,
             "6D6BAA632968707D",
-            "base"
+            "en_base"
         ],
         [
             "main/video/Int_escape_load.bik",
             45705084,
             "52EB2281BCFFB004",
-            "base"
+            "en_base"
         ],
         [
             "main/video/int_hudson_explains_2.bik",
@@ -460,13 +523,13 @@
             "main/video/khe_sanh_load.bik",
             35948416,
             "F037A629B298EFE8",
-            "base"
+            "en_base"
         ],
         [
             "main/video/kowloon_load.bik",
             39214360,
             "E3EB09773FF917E6",
-            "base"
+            "en_base"
         ],
         [
             "main/video/mid_cuba_1.bik",
@@ -532,31 +595,31 @@
             "main/video/outro_load.bik",
             74295392,
             "5F196B738E1EFD3E",
-            "base"
+            "en_base"
         ],
         [
             "main/video/pentagon_load.bik",
             35989564,
             "75E1F0CED12EF54C",
-            "base"
+            "en_base"
         ],
         [
             "main/video/pow_load.bik",
             43114852,
             "107D515A4E84EAB4",
-            "base"
+            "en_base"
         ],
         [
             "main/video/rebirth_load.bik",
             39244400,
             "31D9361387ED9EA3",
-            "base"
+            "en_base"
         ],
         [
             "main/video/river_load.bik",
             37694272,
             "9C656E48720ABE61",
-            "base"
+            "en_base"
         ],
         [
             "main/video/so_narrative1_frontend_load.bik",
@@ -586,7 +649,7 @@
             "main/video/so_narrative5_frontend_load.bik",
             20568968,
             "B40B239C4AEDDA8A",
-            "base"
+            "en_base"
         ],
         [
             "main/video/treyarch.bik",
@@ -598,25 +661,25 @@
             "main/video/underwaterbase_load.bik",
             60499896,
             "4549DD0B32C9DA46",
-            "base"
+            "en_base"
         ],
         [
             "main/video/vorkuta_load.bik",
             49186396,
             "969DF379B1163D5B",
-            "base"
+            "en_base"
         ],
         [
             "main/video/wmd_load.bik",
             15981044,
             "287700E02A122CA6",
-            "base"
+            "en_base"
         ],
         [
             "main/video/wmd_sr71_load.bik",
             37783180,
             "345D8CBC54DCDFF6",
-            "base"
+            "en_base"
         ],
         [
             "main/video/zombietron_load.bik",
@@ -628,13 +691,13 @@
             "main/video/zombie_coast_load.bik",
             100415896,
             "17D9BEE9E9FAC7A1",
-            "base"
+            "en_base"
         ],
         [
             "main/video/zombie_coast_outro.bik",
             29639140,
             "D02BC4F7D3B740BC",
-            "base"
+            "en_base"
         ],
         [
             "main/video/zombie_cod5_asylum_load.bik",
@@ -664,7 +727,7 @@
             "main/video/zombie_cosmodrome_load.bik",
             6975576,
             "9919685F56A24743",
-            "base"
+            "en_base"
         ],
         [
             "main/video/zombie_moon_load.bik",
@@ -676,7 +739,7 @@
             "main/video/zombie_pentagon_load.bik",
             63366512,
             "DE57AB910F4DA02A",
-            "base"
+            "en_base"
         ],
         [
             "main/video/zombie_temple_load.bik",
@@ -688,7 +751,7 @@
             "main/video/zombie_theater_load.bik",
             4572504,
             "C3D5CC6638773EB4",
-            "base"
+            "en_base"
         ],
         [
             "redist/DirectX/Apr2005_d3dx9_25_x64.cab",
@@ -2170,433 +2233,2437 @@
             "zone/English/en_code_post_gfx.ff",
             137472,
             "40E19BF0550BBD87",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_code_post_gfx_mp.ff",
             156224,
             "B337C1237D8C80F2",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_code_pre_gfx.ff",
             928,
             "CE406F30FB95195B",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_code_pre_gfx_mp.ff",
             2016,
             "B6BAD56092077E48",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_common.ff",
             64,
             "94039FB2F84B7BD3",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_common_mp.ff",
             493408,
             "202C0D8F3B2C40B8",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_common_zombie.ff",
             12448,
             "24B9EB044875F76B",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_creek_1.ff",
             184864,
             "447F1131A8E32707",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_cuba.ff",
             965120,
             "6ADFC88B580242F0",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_flashpoint.ff",
             442016,
             "2D30EA1EF396C430",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_frontend.ff",
             429536,
             "AFDF28036528770E",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_fullahead.ff",
             1258880,
             "64ABA41FA09E0CF0",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_hue_city.ff",
             697280,
             "98D83A7A30ED27EB",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_int_escape.ff",
             3571296,
             "A4A05EA541AAE58A",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_khe_sanh.ff",
             924928,
             "FBCA62DA0BFA4359",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_kowloon.ff",
             136544,
             "2CDE5B4DB0470D2A",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_mp_area51.ff",
             20416,
             "A99C3FCAD25AE435",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_mp_array.ff",
             20416,
             "9FDD25D0063212E0",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_mp_berlinwall2.ff",
             18368,
             "5A1EAD839B5D305B",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_mp_cairo.ff",
             20512,
             "8EF387AB281BAFCD",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_mp_cosmodrome.ff",
             20480,
             "E77895A404CC1F8B",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_mp_cracked.ff",
             19296,
             "85EBF41C1C406A5F",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_mp_crisis.ff",
             20512,
             "FA752B5699F1D06D",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_mp_discovery.ff",
             20480,
             "FDAC8CB85355D067",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_mp_drivein.ff",
             20416,
             "05C1708D3E29A7F6",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_mp_duga.ff",
             20416,
             "A05B95F64CE2FDF3",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_mp_firingrange.ff",
             20896,
             "05185FFA301F8E3B",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_mp_golfcourse.ff",
             20480,
             "649B205B5A1B2C5A",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_mp_gridlock.ff",
             20480,
             "913B3BF2D987758F",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_mp_hanoi.ff",
             19296,
             "F7035BAA5A9D8F53",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_mp_havoc.ff",
             19296,
             "1A9D0095486B56B1",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_mp_hotel.ff",
             20512,
             "F22BC363D8355A50",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_mp_kowloon.ff",
             20416,
             "393C1C15A609B954",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_mp_mountain.ff",
             20480,
             "8509479AD1176D30",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_mp_nuked.ff",
             20416,
             "2D6D6C5EB3EFABFC",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_mp_outskirts.ff",
             20480,
             "F9DE101FA3E6592B",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_mp_radiation.ff",
             20480,
             "5927C44711ABAA93",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_mp_russianbase.ff",
             20480,
             "52FBF9B9CB70709C",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_mp_silo.ff",
             20416,
             "C38A5409C002161A",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_mp_stadium.ff",
             20416,
             "26E39570DDC42908",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_mp_villa.ff",
             20512,
             "6BBF6BB7E19CDC27",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_mp_zoo.ff",
             20448,
             "ECEC3057336B0DC3",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_outro.ff",
             428896,
             "1AF6BB1737E12555",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_patch.ff",
             8704,
             "635F8E7F47313DD6",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_patch_mp.ff",
             7232,
             "CD4BCFF9BB9E5796",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_pentagon.ff",
             452480,
             "F41CD91049B62EAA",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_pow.ff",
             208672,
             "F65A15C01D65BD42",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_rebirth.ff",
             884320,
             "B965757C28367EDE",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_river.ff",
             269696,
             "711C061DFB5D6A85",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_so_narrative1_frontend.ff",
             96,
             "4BD5D49218873BF6",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_so_narrative2_frontend.ff",
             96,
             "0EDEAA66878D796D",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_so_narrative3_frontend.ff",
             96,
             "23FBA7D97562A6F4",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_so_narrative4_frontend.ff",
             96,
             "FE7B72CAECB43FA4",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_so_narrative5_frontend.ff",
             96,
             "D9E3F12EE7352229",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_so_narrative6_frontend.ff",
             96,
             "A538A7E410CC72C8",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_terminal.ff",
             192,
             "0C5A4B4381772D37",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_ui_mp.ff",
             64,
             "03FA053D495F41A5",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_underwaterbase.ff",
             97760,
             "A014DE5D44D9C81A",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_vorkuta.ff",
             449376,
             "8A68CFD5D7BB8BE9",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_wmd.ff",
             124768,
             "77471FD7054D8280",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_wmd_sr71.ff",
             133440,
             "09A1E7131B4026EB",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_zombietron.ff",
             66816,
             "3C5FB8BD57B5F236",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_zombie_coast.ff",
             41920,
             "90FE7389FE311334",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_zombie_cod5_asylum.ff",
             1052736,
             "E4E6D16B0CFEC07A",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_zombie_cod5_factory.ff",
             4908960,
             "4AD3C725396131A0",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_zombie_cod5_prototype.ff",
             585568,
             "9FCECE2CBABE65C5",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_zombie_cod5_sumpf.ff",
             805216,
             "42E440620FCD3812",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_zombie_cosmodrome.ff",
             32064,
             "AC8A4F60C9E26C99",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_zombie_moon.ff",
             111136,
             "D744ABD97E68B849",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_zombie_pentagon.ff",
             985024,
             "DEF939471038EC43",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_zombie_temple.ff",
             395520,
             "C13178F22BB78BFF",
-            "base"
+            "en_base"
         ],
         [
             "zone/English/en_zombie_theater.ff",
             778176,
             "F9CA778BCAEAB7CC",
-            "base"
+            "en_base"
+        ],
+        [
+            "localization.txt",
+            2794,
+            "8907994E03A1B6F0",
+            "fr_base"
+        ],
+        [
+            "main/localized_French_iw00.iwd",
+            35683773,
+            "3998A9A94F8751D7",
+            "fr_base"
+        ],
+        [
+            "main/localized_French_iw01.iwd",
+            168289632,
+            "DEA2B3889008E4DC",
+            "fr_base"
+        ],
+        [
+            "main/localized_French_iw02.iwd",
+            168163704,
+            "CCDAAD4C74BAE7D5",
+            "fr_base"
+        ],
+        [
+            "main/localized_French_iw03.iwd",
+            168337170,
+            "AE63A0AA628C7F80",
+            "fr_base"
+        ],
+        [
+            "main/localized_French_iw04.iwd",
+            135286998,
+            "BFA19AE02FE50B31",
+            "fr_base"
+        ],
+        [
+            "main/localized_French_iw05.iwd",
+            22927,
+            "FE649A752C6B723C",
+            "fr_base"
+        ],
+        [
+            "main/localized_French_iw06.iwd",
+            98816352,
+            "3D2D9AFEFB86AFC2",
+            "fr_base"
+        ],
+        [
+            "main/localized_French_iw07.iwd",
+            122013840,
+            "52ED156E423D4261",
+            "fr_base"
+        ],
+        [
+            "main/localized_French_iw08.iwd",
+            150659054,
+            "C8083660C7A039F3",
+            "fr_base"
+        ],
+        [
+            "main/localized_French_iw09.iwd",
+            168204120,
+            "6A04ED605B535178",
+            "fr_base"
+        ],
+        [
+            "main/localized_French_iw10.iwd",
+            167406204,
+            "3C43F1E2023D1773",
+            "fr_base"
+        ],
+        [
+            "main/localized_French_iw11.iwd",
+            23029242,
+            "2BC39EACAB9EFB5D",
+            "fr_base"
+        ],
+        [
+            "main/localized_French_iw12.iwd",
+            4373220,
+            "7AEF9415362DBFB0",
+            "fr_base"
+        ],
+        [
+            "main/localized_French_iw13.iwd",
+            168289838,
+            "CDD39329FB7F1BAF",
+            "fr_base"
+        ],
+        [
+            "main/localized_French_iw14.iwd",
+            2481564,
+            "72D3B314FA2ACCCD",
+            "fr_base"
+        ],
+        [
+            "main/video/creek_1_load.bik",
+            39160468,
+            "552A14C655F0F622",
+            "fr_base"
+        ],
+        [
+            "main/video/cuba_load.bik",
+            50887528,
+            "69F09417E29A4B97",
+            "fr_base"
+        ],
+        [
+            "main/video/flashpoint_load.bik",
+            34953772,
+            "86D2512825EF7D6B",
+            "fr_base"
+        ],
+        [
+            "main/video/fullahead_load.bik",
+            30111304,
+            "5C2351AC3C90CB4A",
+            "fr_base"
+        ],
+        [
+            "main/video/hue_city_load.bik",
+            43426460,
+            "56349BEF845AEE98",
+            "fr_base"
+        ],
+        [
+            "main/video/Int_escape_load.bik",
+            45579960,
+            "0134B1620FACE5D3",
+            "fr_base"
+        ],
+        [
+            "main/video/khe_sanh_load.bik",
+            35862132,
+            "64A00290A1465C62",
+            "fr_base"
+        ],
+        [
+            "main/video/kowloon_load.bik",
+            39139932,
+            "B8C9D3913E30A41D",
+            "fr_base"
+        ],
+        [
+            "main/video/outro_load.bik",
+            74159216,
+            "3772C50179CDDBBE",
+            "fr_base"
+        ],
+        [
+            "main/video/pentagon_load.bik",
+            35918344,
+            "3C623A12DE955F36",
+            "fr_base"
+        ],
+        [
+            "main/video/pow_load.bik",
+            43027764,
+            "3276BD2C8283F34D",
+            "fr_base"
+        ],
+        [
+            "main/video/rebirth_load.bik",
+            39153912,
+            "C6A51758E5E2CD5B",
+            "fr_base"
+        ],
+        [
+            "main/video/river_load.bik",
+            37579920,
+            "6CFC962F7C2B9E85",
+            "fr_base"
+        ],
+        [
+            "main/video/so_narrative5_frontend_load.bik",
+            20483720,
+            "962FFB8D14CBC600",
+            "fr_base"
+        ],
+        [
+            "main/video/underwaterbase_load.bik",
+            60228996,
+            "5075437411DDE104",
+            "fr_base"
+        ],
+        [
+            "main/video/vorkuta_load.bik",
+            49093600,
+            "6579D5AAB6D30FBD",
+            "fr_base"
+        ],
+        [
+            "main/video/wmd_load.bik",
+            16406404,
+            "E2F702885B424F12",
+            "fr_base"
+        ],
+        [
+            "main/video/wmd_sr71_load.bik",
+            37670080,
+            "EE1EEB99EEA3BD02",
+            "fr_base"
+        ],
+        [
+            "main/video/zombie_coast_load.bik",
+            102232052,
+            "FF6959C22FBDB1A3",
+            "fr_base"
+        ],
+        [
+            "main/video/zombie_coast_outro.bik",
+            28797568,
+            "60B10B8D0CDFBFAA",
+            "fr_base"
+        ],
+        [
+            "main/video/zombie_cosmodrome_load.bik",
+            6508636,
+            "42C85BA80C58660A",
+            "fr_base"
+        ],
+        [
+            "main/video/zombie_pentagon_load.bik",
+            62179256,
+            "48F21B0F81E6083A",
+            "fr_base"
+        ],
+        [
+            "main/video/zombie_theater_load.bik",
+            4496396,
+            "BAEED893775122AE",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_code_post_gfx.ff",
+            144992,
+            "3E732DAE68FBEF69",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_code_post_gfx_mp.ff",
+            165824,
+            "2309E82C8E25973B",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_code_pre_gfx.ff",
+            960,
+            "37AA3AC3C400DCA0",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_code_pre_gfx_mp.ff",
+            2080,
+            "9B965EF65AB12763",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_common.ff",
+            64,
+            "94039FB2F84B7BD3",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_common_mp.ff",
+            494080,
+            "EFB8B8A44E45D30E",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_common_zombie.ff",
+            12800,
+            "8BE57858570BAE1A",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_creek_1.ff",
+            180000,
+            "7AA057279637BCBD",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_cuba.ff",
+            875872,
+            "55494F9660D7B2C7",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_flashpoint.ff",
+            442016,
+            "81C6739CC3A5A0A0",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_frontend.ff",
+            420320,
+            "50E307255E8A8879",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_fullahead.ff",
+            1154560,
+            "155E5B052563BDEE",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_hue_city.ff",
+            693280,
+            "8BA82B810B69EC38",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_int_escape.ff",
+            2899168,
+            "4B0A6FFADEE1554C",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_khe_sanh.ff",
+            921504,
+            "7EDE2E5458DFDD0D",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_kowloon.ff",
+            135648,
+            "8B4A7C3F8BC91DE8",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_mp_area51.ff",
+            13216,
+            "145642D7970448DB",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_mp_array.ff",
+            13216,
+            "E7795186FC580281",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_mp_berlinwall2.ff",
+            11104,
+            "4E2F0DF03258C1FE",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_mp_cairo.ff",
+            13280,
+            "33CF79FE3749D18F",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_mp_cosmodrome.ff",
+            13216,
+            "4D13D42C2744D789",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_mp_cracked.ff",
+            12768,
+            "3E890E743F61356E",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_mp_crisis.ff",
+            13280,
+            "4C7646A4F93FAB6E",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_mp_discovery.ff",
+            13216,
+            "A936608C2D6E84FC",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_mp_drivein.ff",
+            13216,
+            "4E178347E7AA30E4",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_mp_duga.ff",
+            13216,
+            "FEE52CAA1A9F45F3",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_mp_firingrange.ff",
+            13664,
+            "45FDA0DB6153E1F8",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_mp_golfcourse.ff",
+            13248,
+            "D0A6BC7D43842FD3",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_mp_gridlock.ff",
+            13216,
+            "B9E36D15499BCE11",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_mp_hanoi.ff",
+            12768,
+            "063B974A5FDFC580",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_mp_havoc.ff",
+            12768,
+            "67C6906A71A90345",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_mp_hotel.ff",
+            13280,
+            "70EEBB10DBD337C3",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_mp_kowloon.ff",
+            13216,
+            "1244295ABBDEADD9",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_mp_mountain.ff",
+            13216,
+            "3B8147268205586A",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_mp_nuked.ff",
+            13216,
+            "3E8F75B6E1EFAFA0",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_mp_outskirts.ff",
+            13216,
+            "168619B09D64A4E2",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_mp_radiation.ff",
+            13216,
+            "B64F0C874C4C15B5",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_mp_russianbase.ff",
+            13248,
+            "27E783C00956D80D",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_mp_silo.ff",
+            13216,
+            "B9A8A66E56240D0B",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_mp_stadium.ff",
+            13216,
+            "D6B2423DE1DAFF95",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_mp_villa.ff",
+            13280,
+            "FE8F711BBA2433E9",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_mp_zoo.ff",
+            13216,
+            "737CED51798D6B8C",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_outro.ff",
+            419680,
+            "F3AA5CE177E81A7E",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_patch.ff",
+            12960,
+            "A32454F1E3D168ED",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_patch_mp.ff",
+            8512,
+            "E43408E0B9C2F7B0",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_pentagon.ff",
+            395552,
+            "B3CDACACFB067F61",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_pow.ff",
+            167840,
+            "D1285DB20588C75F",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_rebirth.ff",
+            880672,
+            "EF8FB70C519ADFAC",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_river.ff",
+            266848,
+            "7927538E5D794C32",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_so_narrative1_frontend.ff",
+            96,
+            "4BD5D49218873BF6",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_so_narrative2_frontend.ff",
+            96,
+            "0EDEAA66878D796D",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_so_narrative3_frontend.ff",
+            96,
+            "23FBA7D97562A6F4",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_so_narrative4_frontend.ff",
+            96,
+            "FE7B72CAECB43FA4",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_so_narrative5_frontend.ff",
+            96,
+            "D9E3F12EE7352229",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_so_narrative6_frontend.ff",
+            96,
+            "A538A7E410CC72C8",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_terminal.ff",
+            192,
+            "0C5A4B4381772D37",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_ui_mp.ff",
+            64,
+            "03FA053D495F41A5",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_underwaterbase.ff",
+            95552,
+            "9BBAB8113FC1BC00",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_vorkuta.ff",
+            445728,
+            "550B5D06BB9CAD52",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_wmd.ff",
+            121376,
+            "31EDEE746712D61B",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_wmd_sr71.ff",
+            129824,
+            "A4E5F9E8FE37FFB8",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_zombietron.ff",
+            66976,
+            "0CF652864C8535D2",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_zombie_coast.ff",
+            39360,
+            "69F287D5BA37DE47",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_zombie_cod5_asylum.ff",
+            1089344,
+            "E815D757AA4BBFC9",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_zombie_cod5_factory.ff",
+            5139360,
+            "0C5CE7EC7BA2C310",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_zombie_cod5_prototype.ff",
+            613856,
+            "B91D13C24E774AA9",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_zombie_cod5_sumpf.ff",
+            861376,
+            "95A41A53BC4D1C78",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_zombie_cosmodrome.ff",
+            30944,
+            "C39FE7DE93E1C0C9",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_zombie_moon.ff",
+            108800,
+            "9BA4FA5A8F239F13",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_zombie_pentagon.ff",
+            434656,
+            "2847F1EB3C62D2C8",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_zombie_temple.ff",
+            138304,
+            "7689DA97426CE72F",
+            "fr_base"
+        ],
+        [
+            "zone/French/fr_zombie_theater.ff",
+            226336,
+            "1E3BE37213D491CB",
+            "fr_base"
+        ],
+        [
+            "localization.txt",
+            2691,
+            "6BFD964CE72CA407",
+            "es_base"
+        ],
+        [
+            "main/localized_Spanish_iw00.iwd",
+            35689272,
+            "617116C9145E6EFC",
+            "es_base"
+        ],
+        [
+            "main/localized_Spanish_iw01.iwd",
+            168305718,
+            "1A2AD29D77254BDF",
+            "es_base"
+        ],
+        [
+            "main/localized_Spanish_iw02.iwd",
+            168147354,
+            "B2F8538B476EB272",
+            "es_base"
+        ],
+        [
+            "main/localized_Spanish_iw03.iwd",
+            168281062,
+            "D9EEE390DBF6DFC0",
+            "es_base"
+        ],
+        [
+            "main/localized_Spanish_iw04.iwd",
+            157326858,
+            "F568F294A145585B",
+            "es_base"
+        ],
+        [
+            "main/localized_Spanish_iw05.iwd",
+            21918,
+            "4E3A71B287251E9D",
+            "es_base"
+        ],
+        [
+            "main/localized_Spanish_iw06.iwd",
+            101808964,
+            "63B6DD2D5BCFDC28",
+            "es_base"
+        ],
+        [
+            "main/localized_Spanish_iw07.iwd",
+            132873170,
+            "7B7B31090947F2D6",
+            "es_base"
+        ],
+        [
+            "main/localized_Spanish_iw08.iwd",
+            155874154,
+            "BA9FAC5FA5F0A479",
+            "es_base"
+        ],
+        [
+            "main/localized_Spanish_iw09.iwd",
+            168218282,
+            "0DCD8B5EFBEA9119",
+            "es_base"
+        ],
+        [
+            "main/localized_Spanish_iw10.iwd",
+            168185110,
+            "B2108A83D555964F",
+            "es_base"
+        ],
+        [
+            "main/localized_Spanish_iw11.iwd",
+            41347216,
+            "62577893F88750B3",
+            "es_base"
+        ],
+        [
+            "main/localized_Spanish_iw12.iwd",
+            4373220,
+            "EA90E416C48ECC8C",
+            "es_base"
+        ],
+        [
+            "main/localized_Spanish_iw13.iwd",
+            168247086,
+            "77DAE69A731567A3",
+            "es_base"
+        ],
+        [
+            "main/localized_Spanish_iw14.iwd",
+            3759218,
+            "31BD4095860F9F79",
+            "es_base"
+        ],
+        [
+            "main/video/creek_1_load.bik",
+            39164552,
+            "B40C95DD24A8F6BC",
+            "es_base"
+        ],
+        [
+            "main/video/cuba_load.bik",
+            50899208,
+            "D411CB73DC915833",
+            "es_base"
+        ],
+        [
+            "main/video/flashpoint_load.bik",
+            34939000,
+            "2A20AA9FCDE9AA04",
+            "es_base"
+        ],
+        [
+            "main/video/fullahead_load.bik",
+            30073856,
+            "890E68F73DABDAA9",
+            "es_base"
+        ],
+        [
+            "main/video/hue_city_load.bik",
+            43391544,
+            "6297CECC230F12CD",
+            "es_base"
+        ],
+        [
+            "main/video/Int_escape_load.bik",
+            45582488,
+            "175DB51AF418FB4F",
+            "es_base"
+        ],
+        [
+            "main/video/khe_sanh_load.bik",
+            35862632,
+            "87E86EA3D96723E0",
+            "es_base"
+        ],
+        [
+            "main/video/kowloon_load.bik",
+            39148824,
+            "91625BC3A69CB745",
+            "es_base"
+        ],
+        [
+            "main/video/outro_load.bik",
+            74295392,
+            "5F196B738E1EFD3E",
+            "es_base"
+        ],
+        [
+            "main/video/pentagon_load.bik",
+            35937860,
+            "59FFE0A0543A8973",
+            "es_base"
+        ],
+        [
+            "main/video/pow_load.bik",
+            43031116,
+            "9D717A2CFEF5D67B",
+            "es_base"
+        ],
+        [
+            "main/video/rebirth_load.bik",
+            39182660,
+            "67BA0B4DCC9C55F0",
+            "es_base"
+        ],
+        [
+            "main/video/river_load.bik",
+            37591968,
+            "FB89E78B19BA5CEF",
+            "es_base"
+        ],
+        [
+            "main/video/so_narrative5_frontend_load.bik",
+            20480888,
+            "82234002A47D49F2",
+            "es_base"
+        ],
+        [
+            "main/video/underwaterbase_load.bik",
+            60214960,
+            "A4E9E037A6CE280F",
+            "es_base"
+        ],
+        [
+            "main/video/vorkuta_load.bik",
+            49111416,
+            "96F9D1E9173DB610",
+            "es_base"
+        ],
+        [
+            "main/video/wmd_load.bik",
+            16409704,
+            "FBAFEBB813171E21",
+            "es_base"
+        ],
+        [
+            "main/video/wmd_sr71_load.bik",
+            37674064,
+            "6514CABEABF48095",
+            "es_base"
+        ],
+        [
+            "main/video/zombie_coast_load.bik",
+            102237416,
+            "94000AAC08EB607C",
+            "es_base"
+        ],
+        [
+            "main/video/zombie_coast_outro.bik",
+            28811520,
+            "20C07A430B2D5852",
+            "es_base"
+        ],
+        [
+            "main/video/zombie_cosmodrome_load.bik",
+            6508636,
+            "42C85BA80C58660A",
+            "es_base"
+        ],
+        [
+            "main/video/zombie_pentagon_load.bik",
+            62314656,
+            "AD99B609EFD5D9C5",
+            "es_base"
+        ],
+        [
+            "main/video/zombie_theater_load.bik",
+            4496396,
+            "BAEED893775122AE",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_code_post_gfx.ff",
+            144160,
+            "0EF904F1BFB1BAB4",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_code_post_gfx_mp.ff",
+            164544,
+            "628D8C6C32B8AFE4",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_code_pre_gfx.ff",
+            960,
+            "0889DD827C61BF22",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_code_pre_gfx_mp.ff",
+            2112,
+            "5AE3DD84965C5E67",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_common.ff",
+            64,
+            "94039FB2F84B7BD3",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_common_mp.ff",
+            493984,
+            "3A1C6A76B31EBE9E",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_common_zombie.ff",
+            12736,
+            "1E6CE60EA72AB548",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_creek_1.ff",
+            179904,
+            "9AA2815F9585C627",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_cuba.ff",
+            865120,
+            "71EFB7AB09548F47",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_flashpoint.ff",
+            440608,
+            "1CB7A17BFD242614",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_frontend.ff",
+            412576,
+            "F78BC363D630252D",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_fullahead.ff",
+            1213856,
+            "861E5A9B42EACCB9",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_hue_city.ff",
+            691712,
+            "03397DDF143E0724",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_int_escape.ff",
+            3547136,
+            "B6D7807F937F10D1",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_khe_sanh.ff",
+            921344,
+            "6F4A992F8F657748",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_kowloon.ff",
+            136448,
+            "9C3CB279012BD657",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_mp_area51.ff",
+            13216,
+            "6B9136EBE76D3C4B",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_mp_array.ff",
+            13216,
+            "C4B0ACCE303CE106",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_mp_berlinwall2.ff",
+            11104,
+            "866EACC74F626468",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_mp_cairo.ff",
+            13248,
+            "2B22A6FF618DAFAB",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_mp_cosmodrome.ff",
+            13216,
+            "AF811A8D86BE5B59",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_mp_cracked.ff",
+            12736,
+            "D7610F8DEBA5E3E1",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_mp_crisis.ff",
+            13280,
+            "2F1722DCDE5AC33E",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_mp_discovery.ff",
+            13216,
+            "7A4C482367B6E3A0",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_mp_drivein.ff",
+            13216,
+            "7C608F7CA306A082",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_mp_duga.ff",
+            13216,
+            "A03A00B92E42E918",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_mp_firingrange.ff",
+            13664,
+            "3FDD3F1E95A44614",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_mp_golfcourse.ff",
+            13248,
+            "A71C018F037FC179",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_mp_gridlock.ff",
+            13216,
+            "7747863BA1F7316F",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_mp_hanoi.ff",
+            12736,
+            "71FCDE90C0EEFC55",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_mp_havoc.ff",
+            12736,
+            "BEE344A54C263A6C",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_mp_hotel.ff",
+            13280,
+            "4D05D29878D0F395",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_mp_kowloon.ff",
+            13216,
+            "CBE48C8D2B2E2A19",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_mp_mountain.ff",
+            13216,
+            "2F21B5FCB1B5367F",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_mp_nuked.ff",
+            13216,
+            "A317F3962B8F1065",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_mp_outskirts.ff",
+            13216,
+            "30CE448528479098",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_mp_radiation.ff",
+            13216,
+            "09990E9A4429FE56",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_mp_russianbase.ff",
+            13216,
+            "6D6BE7A66ED6830D",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_mp_silo.ff",
+            13216,
+            "DA39833AB38A3260",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_mp_stadium.ff",
+            13216,
+            "EBABEE70DBF38B3A",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_mp_villa.ff",
+            13280,
+            "C827FB3786B9C4DC",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_mp_zoo.ff",
+            13216,
+            "1AA3B608B3EBDD2F",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_outro.ff",
+            411872,
+            "7147E9F832B4BAC9",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_patch.ff",
+            12736,
+            "F8C95001C9EC7821",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_patch_mp.ff",
+            8352,
+            "E3FD443FE087A97A",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_pentagon.ff",
+            426496,
+            "A40FA7F45277A00B",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_pow.ff",
+            170336,
+            "907B79D9734C3465",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_rebirth.ff",
+            881216,
+            "E685C7DDB28D317D",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_river.ff",
+            265792,
+            "1E9691113A7773CF",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_so_narrative1_frontend.ff",
+            96,
+            "4BD5D49218873BF6",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_so_narrative2_frontend.ff",
+            96,
+            "0EDEAA66878D796D",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_so_narrative3_frontend.ff",
+            96,
+            "23FBA7D97562A6F4",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_so_narrative4_frontend.ff",
+            96,
+            "FE7B72CAECB43FA4",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_so_narrative5_frontend.ff",
+            96,
+            "D9E3F12EE7352229",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_so_narrative6_frontend.ff",
+            96,
+            "A538A7E410CC72C8",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_terminal.ff",
+            192,
+            "0C5A4B4381772D37",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_ui_mp.ff",
+            64,
+            "03FA053D495F41A5",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_underwaterbase.ff",
+            95328,
+            "49EF5381ADF5F537",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_vorkuta.ff",
+            449984,
+            "777A4EB2DBF53712",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_wmd.ff",
+            121280,
+            "4D5E7C2775907A2C",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_wmd_sr71.ff",
+            129600,
+            "6438B4FEE6760576",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_zombietron.ff",
+            66912,
+            "E0328022EFD46A65",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_zombie_coast.ff",
+            40000,
+            "BC21F162BEC582AE",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_zombie_cod5_asylum.ff",
+            1052448,
+            "CC704973460C4108",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_zombie_cod5_factory.ff",
+            5213408,
+            "F7F4F60C1817BA9C",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_zombie_cod5_prototype.ff",
+            576864,
+            "B14C7E2CB9E1EDEF",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_zombie_cod5_sumpf.ff",
+            800768,
+            "5D65ABDCA699620C",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_zombie_cosmodrome.ff",
+            30944,
+            "1BDE6DCC06FC0C08",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_zombie_moon.ff",
+            108896,
+            "EFF0AC0E404D37E8",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_zombie_pentagon.ff",
+            434496,
+            "122350CBE4971D47",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_zombie_temple.ff",
+            136640,
+            "819504A83AA2EF8C",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sp_zombie_theater.ff",
+            226464,
+            "580357B45196737B",
+            "es_base"
+        ],
+        [
+            "localization.txt",
+            2431,
+            "4DB43EC024EECBDD",
+            "ru_base"
+        ],
+        [
+            "main/localized_Russian_iw00.iwd",
+            35560795,
+            "8DEC0D6155214D81",
+            "ru_base"
+        ],
+        [
+            "main/localized_Russian_iw01.iwd",
+            168333972,
+            "690127E179C157D9",
+            "ru_base"
+        ],
+        [
+            "main/localized_Russian_iw02.iwd",
+            168300734,
+            "0CB62569EEABCB53",
+            "ru_base"
+        ],
+        [
+            "main/localized_Russian_iw03.iwd",
+            168320214,
+            "768FB2CD07D76ABF",
+            "ru_base"
+        ],
+        [
+            "main/localized_Russian_iw04.iwd",
+            98447686,
+            "AB489DDE9F5F9A3F",
+            "ru_base"
+        ],
+        [
+            "main/localized_Russian_iw05.iwd",
+            20644802,
+            "A807FCDF2B6B0A7A",
+            "ru_base"
+        ],
+        [
+            "main/localized_Russian_iw06.iwd",
+            27375,
+            "1213BA7CAA4FC7CD",
+            "ru_base"
+        ],
+        [
+            "main/localized_Russian_iw07.iwd",
+            115711994,
+            "0A27F034A5EF6F05",
+            "ru_base"
+        ],
+        [
+            "main/localized_Russian_iw08.iwd",
+            140940566,
+            "F5973561729A8C04",
+            "ru_base"
+        ],
+        [
+            "main/localized_Russian_iw09.iwd",
+            162520308,
+            "DED8C28E0B612869",
+            "ru_base"
+        ],
+        [
+            "main/localized_Russian_iw10.iwd",
+            168112578,
+            "26233556B39CEE56",
+            "ru_base"
+        ],
+        [
+            "main/localized_Russian_iw11.iwd",
+            168161766,
+            "B0FC87FE012B08C1",
+            "ru_base"
+        ],
+        [
+            "main/localized_Russian_iw12.iwd",
+            82510430,
+            "FC5612C435221672",
+            "ru_base"
+        ],
+        [
+            "main/localized_Russian_iw13.iwd",
+            4373220,
+            "9D9D1931B794D365",
+            "ru_base"
+        ],
+        [
+            "main/localized_Russian_iw14.iwd",
+            168227318,
+            "ED8B05AAE6CD325D",
+            "ru_base"
+        ],
+        [
+            "main/localized_Russian_iw15.iwd",
+            6761904,
+            "845121120D36E6E2",
+            "ru_base"
+        ],
+        [
+            "main/video/creek_1_load.bik",
+            39164168,
+            "943A1612ED6EC637",
+            "ru_base"
+        ],
+        [
+            "main/video/cuba_load.bik",
+            50907448,
+            "86D44B4EBADDD06E",
+            "ru_base"
+        ],
+        [
+            "main/video/flashpoint_load.bik",
+            34957804,
+            "5C73BE6B42856759",
+            "ru_base"
+        ],
+        [
+            "main/video/fullahead_load.bik",
+            30105196,
+            "B9537A086D152AF3",
+            "ru_base"
+        ],
+        [
+            "main/video/hue_city_load.bik",
+            43712100,
+            "068CBF031DA8828E",
+            "ru_base"
+        ],
+        [
+            "main/video/Int_escape_load.bik",
+            45588552,
+            "0511661EEC818DAC",
+            "ru_base"
+        ],
+        [
+            "main/video/khe_sanh_load.bik",
+            35873464,
+            "0813F507CD72F8C3",
+            "ru_base"
+        ],
+        [
+            "main/video/kowloon_load.bik",
+            39177804,
+            "B700872E00F8493B",
+            "ru_base"
+        ],
+        [
+            "main/video/outro_load.bik",
+            74295392,
+            "5F196B738E1EFD3E",
+            "ru_base"
+        ],
+        [
+            "main/video/pentagon_load.bik",
+            35927128,
+            "C6EF8C8BD7AD4835",
+            "ru_base"
+        ],
+        [
+            "main/video/pow_load.bik",
+            43054664,
+            "C88780F9C8CB2F39",
+            "ru_base"
+        ],
+        [
+            "main/video/rebirth_load.bik",
+            38917208,
+            "AAF8243E08839EBE",
+            "ru_base"
+        ],
+        [
+            "main/video/river_load.bik",
+            37607512,
+            "E7B99B66EF8D01C9",
+            "ru_base"
+        ],
+        [
+            "main/video/so_narrative5_frontend_load.bik",
+            20482968,
+            "0C1312CC0E980A5C",
+            "ru_base"
+        ],
+        [
+            "main/video/underwaterbase_load.bik",
+            60264484,
+            "E79CCCCC9BD7D961",
+            "ru_base"
+        ],
+        [
+            "main/video/vorkuta_load.bik",
+            49120584,
+            "D9CEB6A6805BB381",
+            "ru_base"
+        ],
+        [
+            "main/video/wmd_load.bik",
+            16414628,
+            "72D48437F1B66A9C",
+            "ru_base"
+        ],
+        [
+            "main/video/wmd_sr71_load.bik",
+            37709420,
+            "EC700460D33F45F7",
+            "ru_base"
+        ],
+        [
+            "main/video/zombie_coast_load.bik",
+            102234636,
+            "B264D39501F35B2A",
+            "ru_base"
+        ],
+        [
+            "main/video/zombie_coast_outro.bik",
+            28791396,
+            "68D0CD999956421D",
+            "ru_base"
+        ],
+        [
+            "main/video/zombie_cosmodrome_load.bik",
+            6508636,
+            "42C85BA80C58660A",
+            "ru_base"
+        ],
+        [
+            "main/video/zombie_pentagon_load.bik",
+            62485240,
+            "DEFD4B21B625D395",
+            "ru_base"
+        ],
+        [
+            "main/video/zombie_theater_load.bik",
+            4496396,
+            "BAEED893775122AE",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_code_post_gfx.ff",
+            141248,
+            "490EE34155A2D4A2",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_code_post_gfx_mp.ff",
+            169088,
+            "BFE622121F5E3D05",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_code_pre_gfx.ff",
+            960,
+            "F59829D69CD373C4",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_code_pre_gfx_mp.ff",
+            2208,
+            "E026316D0FDA6B81",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_common.ff",
+            64,
+            "94039FB2F84B7BD3",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_common_mp.ff",
+            494368,
+            "BD320D85B4BE34D2",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_common_zombie.ff",
+            13216,
+            "A9863B9FA56C89DE",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_creek_1.ff",
+            174656,
+            "4642E4497427E4ED",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_cuba.ff",
+            865152,
+            "CD9F94715494D112",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_flashpoint.ff",
+            439104,
+            "F51CE21EFDEE1C02",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_frontend.ff",
+            426336,
+            "D343C6AD38398272",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_fullahead.ff",
+            1281824,
+            "CD0B1E1FCCA802AE",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_hue_city.ff",
+            686432,
+            "D71294A831925B3B",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_int_escape.ff",
+            3530848,
+            "45C669546DAD176D",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_khe_sanh.ff",
+            916512,
+            "7DE3E76FC2A24808",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_kowloon.ff",
+            130048,
+            "EC0EC5BE02B8245B",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_mp_area51.ff",
+            13216,
+            "8397198EBF64462C",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_mp_array.ff",
+            13216,
+            "9130ACA8EA179DC6",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_mp_berlinwall2.ff",
+            11104,
+            "84021EF1C0070CE9",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_mp_cairo.ff",
+            13248,
+            "BD67C9FC3486DD27",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_mp_cosmodrome.ff",
+            13216,
+            "022D14A0D3FC76CE",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_mp_cracked.ff",
+            12736,
+            "C0775FF04343E4B0",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_mp_crisis.ff",
+            13280,
+            "7147B56EF29059E2",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_mp_discovery.ff",
+            13216,
+            "B2316996BC49F39F",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_mp_drivein.ff",
+            13216,
+            "CA017AA4F02CA0E6",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_mp_duga.ff",
+            13216,
+            "44B279CDFF8A46CA",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_mp_firingrange.ff",
+            13664,
+            "FFA797CE7A587D92",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_mp_golfcourse.ff",
+            13248,
+            "3077F0307B1CE4BE",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_mp_gridlock.ff",
+            13216,
+            "3834A9123093E29C",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_mp_hanoi.ff",
+            12736,
+            "0861F134EB7FEE8E",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_mp_havoc.ff",
+            12736,
+            "4600B25FF6408E98",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_mp_hotel.ff",
+            13248,
+            "4123C8D5F8B4E9A8",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_mp_kowloon.ff",
+            13216,
+            "1A1FDFCE6E3DB419",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_mp_mountain.ff",
+            13216,
+            "CE3ACF75F638A9E9",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_mp_nuked.ff",
+            13216,
+            "2B8136CFB28A71DE",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_mp_outskirts.ff",
+            13216,
+            "55C7C5E17F177BFC",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_mp_radiation.ff",
+            13216,
+            "76C2CD005416EC88",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_mp_russianbase.ff",
+            13216,
+            "5317DF4479E4E4D0",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_mp_silo.ff",
+            13216,
+            "40FA29C9EF541118",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_mp_stadium.ff",
+            13216,
+            "C699D23B6D87957B",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_mp_villa.ff",
+            13248,
+            "21FCAC22A401EAA1",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_mp_zoo.ff",
+            13216,
+            "C287912A9A12D256",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_outro.ff",
+            425664,
+            "5CE2928F53A3B707",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_patch.ff",
+            13248,
+            "A78BEC21BD590348",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_patch_mp.ff",
+            8768,
+            "D79797DA14D90440",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_pentagon.ff",
+            410560,
+            "5A73421198757192",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_pow.ff",
+            154912,
+            "BA6464678EDCB022",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_rebirth.ff",
+            877824,
+            "E85E4336ADC1DAA3",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_river.ff",
+            261056,
+            "4B212E4D538FAF83",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_so_narrative1_frontend.ff",
+            96,
+            "4BD5D49218873BF6",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_so_narrative2_frontend.ff",
+            96,
+            "0EDEAA66878D796D",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_so_narrative3_frontend.ff",
+            96,
+            "23FBA7D97562A6F4",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_so_narrative4_frontend.ff",
+            96,
+            "FE7B72CAECB43FA4",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_so_narrative5_frontend.ff",
+            96,
+            "D9E3F12EE7352229",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_so_narrative6_frontend.ff",
+            96,
+            "A538A7E410CC72C8",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_terminal.ff",
+            192,
+            "0C5A4B4381772D37",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_ui_mp.ff",
+            64,
+            "03FA053D495F41A5",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_underwaterbase.ff",
+            92480,
+            "4A2EBA30EAAFACB9",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_vorkuta.ff",
+            430976,
+            "FB5EC4453CAEBA98",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_wmd.ff",
+            118304,
+            "8E6A90105511FF3B",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_wmd_sr71.ff",
+            127968,
+            "1ADEE121E0012DD8",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_zombietron.ff",
+            67040,
+            "4DCA050BF445C29C",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_zombie_coast.ff",
+            39968,
+            "84E185BCD09AAD73",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_zombie_cod5_asylum.ff",
+            1028192,
+            "4F2A3D0B4322EADC",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_zombie_cod5_factory.ff",
+            5243840,
+            "CCFCEE964B62F56E",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_zombie_cod5_prototype.ff",
+            552928,
+            "FE17A75DA861E23F",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_zombie_cod5_sumpf.ff",
+            757760,
+            "EC99BB27CA6D6E4E",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_zombie_cosmodrome.ff",
+            30912,
+            "57649EF254A11097",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_zombie_moon.ff",
+            108928,
+            "4E3A8EB68F653AA8",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_zombie_pentagon.ff",
+            434368,
+            "196169F7C921554C",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_zombie_temple.ff",
+            127392,
+            "B04F58D54A836DFD",
+            "ru_base"
+        ],
+        [
+            "zone/Russian/ru_zombie_theater.ff",
+            226368,
+            "6CEE396102EF9788",
+            "ru_base"
         ]
     ]
 }

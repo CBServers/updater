@@ -1,19 +1,67 @@
 {
-    "ManifestHash": "C61FC2132E010FE200229294484EE354362F44C217BFA71718BB335F720E1267",
-    "components": {
-        "redist": {
-            "displayName": "redist",
-            "show": false,
-            "required": true,
-            "defaultEnabled": true,
-            "totalSize": 58682873
+    "version": 3,
+    "ManifestHash": "CABB7BBEC197EFEE56C32B7458D8EE3E09CED0ED7EEFB788D3C922B92BF52DA4",
+    "defaultLanguage": "en",
+    "languages": {
+        "en": {
+            "displayName": "English",
+            "folder": ""
         },
+        "fr": {
+            "displayName": "Français",
+            "folder": "lang/fr"
+        },
+        "es": {
+            "displayName": "Español",
+            "folder": "lang/es"
+        }
+    },
+    "components": {
         "base": {
             "displayName": "Full Game",
             "show": true,
             "required": true,
             "defaultEnabled": true,
-            "totalSize": 6928191806
+            "totalSize": 2475237305,
+            "hash": "CBEAA48180F1A3B49245B20229185485DB2BD90E7232FC1B8EC54277F585B7AE"
+        },
+        "redist": {
+            "displayName": "redist",
+            "show": false,
+            "required": true,
+            "defaultEnabled": true,
+            "totalSize": 58682873,
+            "hash": "E0183325FDB5EC32F57D7CAB0C7A695B07BF56A8CF0D132673E767382D0CAA8D"
+        },
+        "en_base": {
+            "displayName": "Full Game (English)",
+            "language": "en",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 4452954501,
+            "hash": "D69B744FE4E71502297ED727591E727DED608B175EA6B220EFFEF7BAD18064E7"
+        },
+        "fr_base": {
+            "displayName": "Full Game (Français)",
+            "language": "fr",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 4466513666,
+            "hash": "9009264224964845FEF62010B2B04F6D8D4B344A87025DDE179E718B7D676483"
+        },
+        "es_base": {
+            "displayName": "Full Game (Español)",
+            "language": "es",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 4602086895,
+            "hash": "0C6BF510D91ACD519F66D49CFFB3A3EFF969E00FE3FA39870EFBD98F918A48EE"
         }
     },
     "files": [
@@ -453,7 +501,7 @@
             "localization.txt",
             2482,
             "13E76AD7EC00193D",
-            "base"
+            "en_base"
         ],
         [
             "main/iw_00.iwd",
@@ -543,43 +591,43 @@
             "main/localized_english_iw00.iwd",
             168239387,
             "7646B62800ACED14",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw01.iwd",
             168314744,
             "5B300E252204EE03",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw02.iwd",
             168417931,
             "42AEBC81FF408502",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw03.iwd",
             168443199,
             "9BCF82F89D8BF858",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw04.iwd",
             168056737,
             "D587E6AAFA5E72C4",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw05.iwd",
             167906464,
             "BFF28B9818740749",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw06.iwd",
             773661,
             "E3FFE678A943B32B",
-            "base"
+            "en_base"
         ],
         [
             "main/video/ac130_fade.bik",
@@ -603,7 +651,7 @@
             "main/video/Aftermath_load.bik",
             56436240,
             "A65C05CFD35EFFCA",
-            "base"
+            "en_base"
         ],
         [
             "main/video/airlift_fade.bik",
@@ -615,13 +663,13 @@
             "main/video/Airlift_load.bik",
             43969700,
             "E1333364DD85D110",
-            "base"
+            "en_base"
         ],
         [
             "main/video/airplane_load.bik",
             16570804,
             "3071A1436779F972",
-            "base"
+            "en_base"
         ],
         [
             "main/video/ambush_fade.bik",
@@ -633,7 +681,7 @@
             "main/video/Ambush_load.bik",
             55007864,
             "865A19689542E11A",
-            "base"
+            "en_base"
         ],
         [
             "main/video/armada_fade.bik",
@@ -645,7 +693,7 @@
             "main/video/Armada_load.bik",
             42724476,
             "2EFD58D23FC6AC9D",
-            "base"
+            "en_base"
         ],
         [
             "main/video/asad_speech_180.bik",
@@ -681,7 +729,7 @@
             "main/video/Blackout_load.bik",
             47148740,
             "4FEE5637E9E40B49",
-            "base"
+            "en_base"
         ],
         [
             "main/video/bog_a_fade.bik",
@@ -693,7 +741,7 @@
             "main/video/bog_a_load.bik",
             45976436,
             "5ABAA085010AFCBE",
-            "base"
+            "en_base"
         ],
         [
             "main/video/bog_b_fade.bik",
@@ -705,7 +753,7 @@
             "main/video/bog_b_load.bik",
             57911212,
             "D528504A2ED12030",
-            "base"
+            "en_base"
         ],
         [
             "main/video/cargoship_fade.bik",
@@ -717,7 +765,7 @@
             "main/video/cargoship_load.bik",
             36508116,
             "3951F77FD4606043",
-            "base"
+            "en_base"
         ],
         [
             "main/video/cod_intro.bik",
@@ -735,7 +783,7 @@
             "main/video/coup_load.bik",
             50462932,
             "3CADA467C3341D6E",
-            "base"
+            "en_base"
         ],
         [
             "main/video/credits_load.bik",
@@ -765,7 +813,7 @@
             "main/video/hunted_load.bik",
             27678512,
             "9D512506EB0FA508",
-            "base"
+            "en_base"
         ],
         [
             "main/video/icbm_fade.bik",
@@ -777,7 +825,7 @@
             "main/video/icbm_load.bik",
             57606400,
             "594834EEF94B9F26",
-            "base"
+            "en_base"
         ],
         [
             "main/video/IW_logo.bik",
@@ -795,7 +843,7 @@
             "main/video/jeepride_load.bik",
             40104192,
             "100BC4CF8286407D",
-            "base"
+            "en_base"
         ],
         [
             "main/video/killhouse_fade.bik",
@@ -807,7 +855,7 @@
             "main/video/killhouse_load.bik",
             38162616,
             "19A27A767B4C0780",
-            "base"
+            "en_base"
         ],
         [
             "main/video/Killhouse_monitor1.bik",
@@ -825,7 +873,7 @@
             "main/video/launchfacility_a_load.bik",
             42176616,
             "BD64D5AF34DD76E9",
-            "base"
+            "en_base"
         ],
         [
             "main/video/launchfacility_b_fade.bik",
@@ -837,13 +885,13 @@
             "main/video/launchfacility_b_load.bik",
             51697572,
             "C977E84B9838A977",
-            "base"
+            "en_base"
         ],
         [
             "main/video/legal.bik",
             4241772,
             "27ADA86548832B21",
-            "base"
+            "en_base"
         ],
         [
             "main/video/scoutsniper_fade.bik",
@@ -855,7 +903,7 @@
             "main/video/scoutsniper_load.bik",
             54830176,
             "073CDB19E88A5F87",
-            "base"
+            "en_base"
         ],
         [
             "main/video/simplecredits_load.bik",
@@ -867,7 +915,7 @@
             "main/video/sniperescape_load.bik",
             30514056,
             "F1C9C69EBAEA78D5",
-            "base"
+            "en_base"
         ],
         [
             "main/video/village_assault_fade.bik",
@@ -879,7 +927,7 @@
             "main/video/village_assault_load.bik",
             42507480,
             "64DC0900610E59C5",
-            "base"
+            "en_base"
         ],
         [
             "main/video/village_defend_fade.bik",
@@ -891,7 +939,7 @@
             "main/video/village_defend_load.bik",
             40812360,
             "865AE69F67DEAA77",
-            "base"
+            "en_base"
         ],
         [
             "main/video/zakhaev_escape.bik",
@@ -999,433 +1047,1645 @@
             "zone/english/ac130.ff",
             47672613,
             "39AAF675C4840FE1",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/aftermath.ff",
             46429546,
             "8273A16175798ED7",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/airlift.ff",
             81437227,
             "B25693F14876BF47",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/airplane.ff",
             46494472,
             "BC9F39B857DEA5D8",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/ambush.ff",
             71915913,
             "E90BDB520162F1C2",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/armada.ff",
             88433088,
             "A6D12A730D2EF023",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/blackout.ff",
             76424169,
             "FEE6AF78F8C7C317",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/bog_a.ff",
             75753998,
             "D1BC9C9986B7BDCA",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/bog_b.ff",
             74396626,
             "CBC894F31ABB48B6",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/cargoship.ff",
             83449668,
             "98B7DA1743285308",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/code_post_gfx.ff",
             872586,
             "60E7B86A39022880",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/code_post_gfx_mp.ff",
             89196,
             "727BF2D9D4A8D032",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/common.ff",
             75656851,
             "6F22D21A1B5B6834",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/common_mp.ff",
             13517381,
             "B4B8176339A6EFAC",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/coup.ff",
             82680606,
             "B5C3ABC6028296DE",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/hunted.ff",
             78387035,
             "08056AB6A6902057",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/icbm.ff",
             79781091,
             "F83B34D5C299D377",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/jeepride.ff",
             96396693,
             "CCA55901F88EB911",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/killhouse.ff",
             70391800,
             "F2247A71E42EEC3F",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/launchfacility_a.ff",
             73729161,
             "D7FFB09F968B57C4",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/launchfacility_b.ff",
             68514743,
             "926F48EA5F41ED1F",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_code_post_gfx_mp.ff",
             832726,
             "9BACB408BFB664CA",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_common_mp.ff",
             57032972,
             "E66D4A2B12E45496",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_backlot.ff",
             39998207,
             "587B42A52B4C3FA7",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_backlot_load.ff",
             258,
             "CE13A63A835BE293",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_bloc.ff",
             36203917,
             "CD5A095FA6664956",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_bloc_load.ff",
             256,
             "215C46045674D5D8",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_bog.ff",
             32906520,
             "EA5E67750515DE9D",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_bog_load.ff",
             255,
             "500AD27E3EA9E89F",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_broadcast.ff",
             46904494,
             "7D7E22A8543CF298",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_broadcast_load.ff",
             318,
             "D7E40478D2F5322C",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_carentan.ff",
             54310200,
             "A0E47C7C5F3C5A16",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_carentan_load.ff",
             318,
             "60977CF363102AA2",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_cargoship.ff",
             36605592,
             "9F419B0B15CF4BE1",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_cargoship_load.ff",
             262,
             "32AFA8C94578DD9B",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_citystreets.ff",
             38598897,
             "2CF45607C0ADE852",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_citystreets_load.ff",
             262,
             "7D76E4F52BA867B5",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_convoy.ff",
             39166328,
             "9F72B1FF3002F328",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_convoy_load.ff",
             259,
             "238E148F3C789BEB",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_countdown.ff",
             38333299,
             "9B53C9A285452F13",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_countdown_load.ff",
             262,
             "934547E51B443ECA",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_crash.ff",
             35287381,
             "1779D2E9AACDDDF6",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_crash_load.ff",
             258,
             "C1106399BEA1BA6D",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_crash_snow.ff",
             43864387,
             "0974A4B2F8C261FE",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_crash_snow_load.ff",
             263,
             "115A994CFD36A0CE",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_creek.ff",
             53093502,
             "8F6AF6DD6DE97518",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_creek_load.ff",
             255,
             "75D5629E7BB95B97",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_crossfire.ff",
             36726189,
             "7DCE7AB73C72162D",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_crossfire_load.ff",
             262,
             "A6BBE4AA9F8D7872",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_farm.ff",
             41585378,
             "CA6548DBCFDDA753",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_farm_load.ff",
             256,
             "9E8E75D20087AD11",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_killhouse.ff",
             39319415,
             "C071A501CA64B0B3",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_killhouse_load.ff",
             262,
             "58B39101D10A2C92",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_overgrown.ff",
             37695425,
             "C3A4F014D68BB23E",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_overgrown_load.ff",
             262,
             "B336D654A508A47E",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_pipeline.ff",
             37423736,
             "461B8DE3FCAF4DDA",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_pipeline_load.ff",
             261,
             "36496C3C4A3A1B3F",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_shipment.ff",
             29040480,
             "432928BD5E164783",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_shipment_load.ff",
             261,
             "32C13EBC4E11FC31",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_showdown.ff",
             32436801,
             "70D1FFB4E82D444B",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_showdown_load.ff",
             261,
             "5449FBFE8C579D19",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_strike.ff",
             35859527,
             "61692FCB7436A206",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_strike_load.ff",
             259,
             "0561C87D6E560B33",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_vacant.ff",
             33369916,
             "0EEC53F0B9AAB132",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_vacant_load.ff",
             259,
             "8F788CD60A96CEAA",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/scoutsniper.ff",
             86264016,
             "D9198A2BC77A4D4D",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/simplecredits.ff",
             26205785,
             "ED68087F81067DA8",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/sniperescape.ff",
             79619695,
             "EDDBBE2F5B38014B",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/ui.ff",
             53174,
             "FE60524667D0772B",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/ui_mp.ff",
             420146,
             "80534445802DBA15",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/village_assault.ff",
             78462516,
             "F7B4BC9137191A9F",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/village_defend.ff",
             79700971,
             "2B595A3E75BE4E75",
-            "base"
+            "en_base"
+        ],
+        [
+            "localization.txt",
+            2857,
+            "ACF27EB1656EC0B7",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw00.iwd",
+            168238312,
+            "4494556848F5C6F3",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw01.iwd",
+            168302504,
+            "A4720CDE47A73881",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw02.iwd",
+            168368243,
+            "C7FABABAE1899974",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw03.iwd",
+            168432861,
+            "C1D2F2DC4A235979",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw04.iwd",
+            167939920,
+            "A1907E926BDEBCDF",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw05.iwd",
+            167975101,
+            "41A220CA5002B4A8",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw06.iwd",
+            15766051,
+            "AD6E743A371084C9",
+            "fr_base"
+        ],
+        [
+            "main/video/Aftermath_load.bik",
+            56622400,
+            "BD47DD1955D41384",
+            "fr_base"
+        ],
+        [
+            "main/video/Airlift_load.bik",
+            44011244,
+            "A688793A0A48D8B5",
+            "fr_base"
+        ],
+        [
+            "main/video/airplane_load.bik",
+            16515176,
+            "259B1C6B6699EDF1",
+            "fr_base"
+        ],
+        [
+            "main/video/Ambush_load.bik",
+            55020384,
+            "D8089DB6EBB933E4",
+            "fr_base"
+        ],
+        [
+            "main/video/Armada_load.bik",
+            42831244,
+            "385FF41D6A2C2D5B",
+            "fr_base"
+        ],
+        [
+            "main/video/Blackout_load.bik",
+            47103888,
+            "6A3D01E9871EF172",
+            "fr_base"
+        ],
+        [
+            "main/video/bog_a_load.bik",
+            46011904,
+            "4EE861B65C7BD708",
+            "fr_base"
+        ],
+        [
+            "main/video/bog_b_load.bik",
+            57916048,
+            "B1B42E5E315AD6E3",
+            "fr_base"
+        ],
+        [
+            "main/video/cargoship_load.bik",
+            37060148,
+            "C73DD44283F1DD98",
+            "fr_base"
+        ],
+        [
+            "main/video/coup_load.bik",
+            50583136,
+            "89972105B360A180",
+            "fr_base"
+        ],
+        [
+            "main/video/hunted_load.bik",
+            27737684,
+            "E3FE9748342E712F",
+            "fr_base"
+        ],
+        [
+            "main/video/icbm_load.bik",
+            57573952,
+            "FDBAF82FABE7819D",
+            "fr_base"
+        ],
+        [
+            "main/video/jeepride_load.bik",
+            40077376,
+            "D176F4262FEC95DC",
+            "fr_base"
+        ],
+        [
+            "main/video/killhouse_load.bik",
+            38110784,
+            "612665928CB2463C",
+            "fr_base"
+        ],
+        [
+            "main/video/launchfacility_a_load.bik",
+            42188568,
+            "C7119C4552B4225E",
+            "fr_base"
+        ],
+        [
+            "main/video/launchfacility_b_load.bik",
+            51750812,
+            "8B8828BECD105AAC",
+            "fr_base"
+        ],
+        [
+            "main/video/legal.bik",
+            2142596,
+            "AE5E017C78666C0B",
+            "fr_base"
+        ],
+        [
+            "main/video/scoutsniper_load.bik",
+            54770044,
+            "81644AC40F7F59F9",
+            "fr_base"
+        ],
+        [
+            "main/video/sniperescape_load.bik",
+            30528892,
+            "C27B90A6D74CFFA8",
+            "fr_base"
+        ],
+        [
+            "main/video/village_assault_load.bik",
+            42512300,
+            "ED36B3C4083F5635",
+            "fr_base"
+        ],
+        [
+            "main/video/village_defend_load.bik",
+            40765568,
+            "90DC959CC7185B67",
+            "fr_base"
+        ],
+        [
+            "zone/french/ac130.ff",
+            47672699,
+            "1C15FCB6D253B5A0",
+            "fr_base"
+        ],
+        [
+            "zone/french/aftermath.ff",
+            46429554,
+            "7F4CA5B0A09DCD83",
+            "fr_base"
+        ],
+        [
+            "zone/french/airlift.ff",
+            81437233,
+            "829E04EAAC239E73",
+            "fr_base"
+        ],
+        [
+            "zone/french/airplane.ff",
+            46494527,
+            "72EA451703ECF8F7",
+            "fr_base"
+        ],
+        [
+            "zone/french/ambush.ff",
+            71915949,
+            "93D8642CFB3B3EBD",
+            "fr_base"
+        ],
+        [
+            "zone/french/armada.ff",
+            88433125,
+            "8595567468D532F9",
+            "fr_base"
+        ],
+        [
+            "zone/french/blackout.ff",
+            76424242,
+            "DC181A399F6D3747",
+            "fr_base"
+        ],
+        [
+            "zone/french/bog_a.ff",
+            75754080,
+            "FA0140C20BBB9967",
+            "fr_base"
+        ],
+        [
+            "zone/french/bog_b.ff",
+            74396713,
+            "D6556E3EE6680898",
+            "fr_base"
+        ],
+        [
+            "zone/french/cargoship.ff",
+            83449801,
+            "AC900348B3CFD195",
+            "fr_base"
+        ],
+        [
+            "zone/french/code_post_gfx.ff",
+            874588,
+            "A8E406314C9F5ACF",
+            "fr_base"
+        ],
+        [
+            "zone/french/code_post_gfx_mp.ff",
+            89196,
+            "727BF2D9D4A8D032",
+            "fr_base"
+        ],
+        [
+            "zone/french/common.ff",
+            75664611,
+            "3B0585AF7B61C154",
+            "fr_base"
+        ],
+        [
+            "zone/french/common_mp.ff",
+            13517381,
+            "B4B8176339A6EFAC",
+            "fr_base"
+        ],
+        [
+            "zone/french/coup.ff",
+            82680678,
+            "6DFF5FC665092184",
+            "fr_base"
+        ],
+        [
+            "zone/french/hunted.ff",
+            78259131,
+            "8BAFD170AD335D43",
+            "fr_base"
+        ],
+        [
+            "zone/french/icbm.ff",
+            79781137,
+            "34D9EA400EF8A109",
+            "fr_base"
+        ],
+        [
+            "zone/french/jeepride.ff",
+            96396762,
+            "C129C4C4C77A19A7",
+            "fr_base"
+        ],
+        [
+            "zone/french/killhouse.ff",
+            70392001,
+            "9EB3267290B9E640",
+            "fr_base"
+        ],
+        [
+            "zone/french/launchfacility_a.ff",
+            73729246,
+            "E1016F8285474A45",
+            "fr_base"
+        ],
+        [
+            "zone/french/launchfacility_b.ff",
+            68514787,
+            "7C2F97FFD6C6C782",
+            "fr_base"
+        ],
+        [
+            "zone/french/localized_code_post_gfx_mp.ff",
+            835670,
+            "1A79260ECE62BE68",
+            "fr_base"
+        ],
+        [
+            "zone/french/localized_common_mp.ff",
+            57048912,
+            "919681B2A6E94FB2",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_backlot.ff",
+            39998207,
+            "587B42A52B4C3FA7",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_backlot_load.ff",
+            258,
+            "CE13A63A835BE293",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_bloc.ff",
+            36203917,
+            "CD5A095FA6664956",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_bloc_load.ff",
+            256,
+            "215C46045674D5D8",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_bog.ff",
+            32906520,
+            "EA5E67750515DE9D",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_bog_load.ff",
+            255,
+            "500AD27E3EA9E89F",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_broadcast.ff",
+            46904494,
+            "7D7E22A8543CF298",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_broadcast_load.ff",
+            318,
+            "D7E40478D2F5322C",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_carentan.ff",
+            54310200,
+            "A0E47C7C5F3C5A16",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_carentan_load.ff",
+            318,
+            "60977CF363102AA2",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_cargoship.ff",
+            36605592,
+            "9F419B0B15CF4BE1",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_cargoship_load.ff",
+            262,
+            "32AFA8C94578DD9B",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_citystreets.ff",
+            38598897,
+            "2CF45607C0ADE852",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_citystreets_load.ff",
+            262,
+            "7D76E4F52BA867B5",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_convoy.ff",
+            39166328,
+            "9F72B1FF3002F328",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_convoy_load.ff",
+            259,
+            "238E148F3C789BEB",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_countdown.ff",
+            38333299,
+            "9B53C9A285452F13",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_countdown_load.ff",
+            262,
+            "934547E51B443ECA",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_crash.ff",
+            35287381,
+            "1779D2E9AACDDDF6",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_crash_load.ff",
+            258,
+            "C1106399BEA1BA6D",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_crash_snow.ff",
+            43864387,
+            "0974A4B2F8C261FE",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_crash_snow_load.ff",
+            263,
+            "115A994CFD36A0CE",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_creek.ff",
+            53093502,
+            "8F6AF6DD6DE97518",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_creek_load.ff",
+            255,
+            "75D5629E7BB95B97",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_crossfire.ff",
+            36726189,
+            "7DCE7AB73C72162D",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_crossfire_load.ff",
+            262,
+            "A6BBE4AA9F8D7872",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_farm.ff",
+            41585378,
+            "CA6548DBCFDDA753",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_farm_load.ff",
+            256,
+            "9E8E75D20087AD11",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_killhouse.ff",
+            39319415,
+            "C071A501CA64B0B3",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_killhouse_load.ff",
+            262,
+            "58B39101D10A2C92",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_overgrown.ff",
+            37695425,
+            "C3A4F014D68BB23E",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_overgrown_load.ff",
+            262,
+            "B336D654A508A47E",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_pipeline.ff",
+            37423736,
+            "461B8DE3FCAF4DDA",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_pipeline_load.ff",
+            261,
+            "36496C3C4A3A1B3F",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_shipment.ff",
+            29040480,
+            "432928BD5E164783",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_shipment_load.ff",
+            261,
+            "32C13EBC4E11FC31",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_showdown.ff",
+            32436801,
+            "70D1FFB4E82D444B",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_showdown_load.ff",
+            261,
+            "5449FBFE8C579D19",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_strike.ff",
+            35859527,
+            "61692FCB7436A206",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_strike_load.ff",
+            259,
+            "0561C87D6E560B33",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_vacant.ff",
+            33369916,
+            "0EEC53F0B9AAB132",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_vacant_load.ff",
+            259,
+            "8F788CD60A96CEAA",
+            "fr_base"
+        ],
+        [
+            "zone/french/scoutsniper.ff",
+            86264042,
+            "29F9C6868D1BA7DF",
+            "fr_base"
+        ],
+        [
+            "zone/french/simplecredits.ff",
+            26205791,
+            "28ED26CF64D87FD7",
+            "fr_base"
+        ],
+        [
+            "zone/french/sniperescape.ff",
+            79619751,
+            "AC2BF8E0FEDCBD69",
+            "fr_base"
+        ],
+        [
+            "zone/french/ui.ff",
+            53174,
+            "FE60524667D0772B",
+            "fr_base"
+        ],
+        [
+            "zone/french/ui_mp.ff",
+            420146,
+            "80534445802DBA15",
+            "fr_base"
+        ],
+        [
+            "zone/french/village_assault.ff",
+            78462517,
+            "495790585B7A9765",
+            "fr_base"
+        ],
+        [
+            "zone/french/village_defend.ff",
+            79701065,
+            "AD7CAE9B0ADC0C33",
+            "fr_base"
+        ],
+        [
+            "localization.txt",
+            2612,
+            "BCF7FBB28431953E",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw00.iwd",
+            168238863,
+            "88D193942956CFEB",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw01.iwd",
+            168326412,
+            "76408319DF07881A",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw02.iwd",
+            168263689,
+            "E98F0E06BAAE2922",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw03.iwd",
+            168255430,
+            "30FF04D4B793E43C",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw04.iwd",
+            168143122,
+            "F535BF4799A888BB",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw05.iwd",
+            168008742,
+            "73BC29D846510432",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw06.iwd",
+            151520102,
+            "5104CBB859647340",
+            "es_base"
+        ],
+        [
+            "main/video/Aftermath_load.bik",
+            56484332,
+            "91B040E110C92156",
+            "es_base"
+        ],
+        [
+            "main/video/Airlift_load.bik",
+            44007952,
+            "65DCA7B07B27953B",
+            "es_base"
+        ],
+        [
+            "main/video/airplane_load.bik",
+            16572876,
+            "4BABF9172009375E",
+            "es_base"
+        ],
+        [
+            "main/video/Ambush_load.bik",
+            55004012,
+            "84BA4CADF53FF37C",
+            "es_base"
+        ],
+        [
+            "main/video/Armada_load.bik",
+            42753548,
+            "302E64A8562EA655",
+            "es_base"
+        ],
+        [
+            "main/video/Blackout_load.bik",
+            47122328,
+            "BBD73855042C4018",
+            "es_base"
+        ],
+        [
+            "main/video/bog_a_load.bik",
+            45980520,
+            "230CC255B9D780DA",
+            "es_base"
+        ],
+        [
+            "main/video/bog_b_load.bik",
+            57913332,
+            "AA7E7B5B85449AE1",
+            "es_base"
+        ],
+        [
+            "main/video/cargoship_load.bik",
+            37040180,
+            "6ECBEA6C2ED25263",
+            "es_base"
+        ],
+        [
+            "main/video/coup_load.bik",
+            50525192,
+            "DB86CC85D4EF09A7",
+            "es_base"
+        ],
+        [
+            "main/video/hunted_load.bik",
+            27716568,
+            "ACCBBCA15EC47BEF",
+            "es_base"
+        ],
+        [
+            "main/video/icbm_load.bik",
+            57544372,
+            "11FCD68533A9526D",
+            "es_base"
+        ],
+        [
+            "main/video/jeepride_load.bik",
+            40054028,
+            "C81E84B5F3792F86",
+            "es_base"
+        ],
+        [
+            "main/video/killhouse_load.bik",
+            38103784,
+            "69D81D589C0AF70D",
+            "es_base"
+        ],
+        [
+            "main/video/launchfacility_a_load.bik",
+            42188568,
+            "C7119C4552B4225E",
+            "es_base"
+        ],
+        [
+            "main/video/launchfacility_b_load.bik",
+            51750312,
+            "FAF8F5074D6B6518",
+            "es_base"
+        ],
+        [
+            "main/video/legal.bik",
+            2263612,
+            "8D8BCD2FEABB3932",
+            "es_base"
+        ],
+        [
+            "main/video/scoutsniper_load.bik",
+            54782216,
+            "6EC4F9D3D76CAA60",
+            "es_base"
+        ],
+        [
+            "main/video/sniperescape_load.bik",
+            30528892,
+            "C27B90A6D74CFFA8",
+            "es_base"
+        ],
+        [
+            "main/video/village_assault_load.bik",
+            42519984,
+            "C190E17875FF2C4F",
+            "es_base"
+        ],
+        [
+            "main/video/village_defend_load.bik",
+            40785056,
+            "873CB6FACE83A7A1",
+            "es_base"
+        ],
+        [
+            "zone/spanish/ac130.ff",
+            47672657,
+            "301B3214A3AA2124",
+            "es_base"
+        ],
+        [
+            "zone/spanish/aftermath.ff",
+            46429547,
+            "25CB4D0C134DD440",
+            "es_base"
+        ],
+        [
+            "zone/spanish/airlift.ff",
+            81437254,
+            "7BDF90148DE2FFD6",
+            "es_base"
+        ],
+        [
+            "zone/spanish/airplane.ff",
+            46494515,
+            "AD24C41437EAAB86",
+            "es_base"
+        ],
+        [
+            "zone/spanish/ambush.ff",
+            71915942,
+            "4CB1C47FB60DEE91",
+            "es_base"
+        ],
+        [
+            "zone/spanish/armada.ff",
+            88433135,
+            "34F6D9847900BD25",
+            "es_base"
+        ],
+        [
+            "zone/spanish/blackout.ff",
+            76424241,
+            "FB35EBED693341CB",
+            "es_base"
+        ],
+        [
+            "zone/spanish/bog_a.ff",
+            75754075,
+            "99BF6F7348765ABD",
+            "es_base"
+        ],
+        [
+            "zone/spanish/bog_b.ff",
+            74396721,
+            "AABE2C3802493C7F",
+            "es_base"
+        ],
+        [
+            "zone/spanish/cargoship.ff",
+            83449777,
+            "031D2BAF4D2FE08A",
+            "es_base"
+        ],
+        [
+            "zone/spanish/code_post_gfx.ff",
+            874448,
+            "F166BC8F8B498E66",
+            "es_base"
+        ],
+        [
+            "zone/spanish/code_post_gfx_mp.ff",
+            89196,
+            "727BF2D9D4A8D032",
+            "es_base"
+        ],
+        [
+            "zone/spanish/common.ff",
+            75655060,
+            "54BDD7D76153843A",
+            "es_base"
+        ],
+        [
+            "zone/spanish/common_mp.ff",
+            13517381,
+            "B4B8176339A6EFAC",
+            "es_base"
+        ],
+        [
+            "zone/spanish/coup.ff",
+            82680662,
+            "FEA87386981EE57D",
+            "es_base"
+        ],
+        [
+            "zone/spanish/hunted.ff",
+            78316664,
+            "76E13725DF5599B0",
+            "es_base"
+        ],
+        [
+            "zone/spanish/icbm.ff",
+            79781122,
+            "CA7E53BD603C8FAB",
+            "es_base"
+        ],
+        [
+            "zone/spanish/jeepride.ff",
+            96396745,
+            "BD2627393F93B998",
+            "es_base"
+        ],
+        [
+            "zone/spanish/killhouse.ff",
+            70392024,
+            "F1FBEEDD2B9D6DBE",
+            "es_base"
+        ],
+        [
+            "zone/spanish/launchfacility_a.ff",
+            73729219,
+            "59978F06F20BF2E1",
+            "es_base"
+        ],
+        [
+            "zone/spanish/launchfacility_b.ff",
+            68514762,
+            "00D2D5FA07AC3BDE",
+            "es_base"
+        ],
+        [
+            "zone/spanish/localized_code_post_gfx_mp.ff",
+            834970,
+            "0859DBEC19763F33",
+            "es_base"
+        ],
+        [
+            "zone/spanish/localized_common_mp.ff",
+            57034525,
+            "094BFCE512BFECF4",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_backlot.ff",
+            39998207,
+            "587B42A52B4C3FA7",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_backlot_load.ff",
+            258,
+            "CE13A63A835BE293",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_bloc.ff",
+            36203917,
+            "CD5A095FA6664956",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_bloc_load.ff",
+            256,
+            "215C46045674D5D8",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_bog.ff",
+            32906520,
+            "EA5E67750515DE9D",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_bog_load.ff",
+            255,
+            "500AD27E3EA9E89F",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_broadcast.ff",
+            46904494,
+            "7D7E22A8543CF298",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_broadcast_load.ff",
+            318,
+            "D7E40478D2F5322C",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_carentan.ff",
+            54310200,
+            "A0E47C7C5F3C5A16",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_carentan_load.ff",
+            318,
+            "60977CF363102AA2",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_cargoship.ff",
+            36605592,
+            "9F419B0B15CF4BE1",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_cargoship_load.ff",
+            262,
+            "32AFA8C94578DD9B",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_citystreets.ff",
+            38598897,
+            "2CF45607C0ADE852",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_citystreets_load.ff",
+            262,
+            "7D76E4F52BA867B5",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_convoy.ff",
+            39166328,
+            "9F72B1FF3002F328",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_convoy_load.ff",
+            259,
+            "238E148F3C789BEB",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_countdown.ff",
+            38333299,
+            "9B53C9A285452F13",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_countdown_load.ff",
+            262,
+            "934547E51B443ECA",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_crash.ff",
+            35287381,
+            "1779D2E9AACDDDF6",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_crash_load.ff",
+            258,
+            "C1106399BEA1BA6D",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_crash_snow.ff",
+            43864387,
+            "0974A4B2F8C261FE",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_crash_snow_load.ff",
+            263,
+            "115A994CFD36A0CE",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_creek.ff",
+            53093502,
+            "8F6AF6DD6DE97518",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_creek_load.ff",
+            255,
+            "75D5629E7BB95B97",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_crossfire.ff",
+            36726189,
+            "7DCE7AB73C72162D",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_crossfire_load.ff",
+            262,
+            "A6BBE4AA9F8D7872",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_farm.ff",
+            41585378,
+            "CA6548DBCFDDA753",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_farm_load.ff",
+            256,
+            "9E8E75D20087AD11",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_killhouse.ff",
+            39319415,
+            "C071A501CA64B0B3",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_killhouse_load.ff",
+            262,
+            "58B39101D10A2C92",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_overgrown.ff",
+            37695425,
+            "C3A4F014D68BB23E",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_overgrown_load.ff",
+            262,
+            "B336D654A508A47E",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_pipeline.ff",
+            37423736,
+            "461B8DE3FCAF4DDA",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_pipeline_load.ff",
+            261,
+            "36496C3C4A3A1B3F",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_shipment.ff",
+            29040480,
+            "432928BD5E164783",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_shipment_load.ff",
+            261,
+            "32C13EBC4E11FC31",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_showdown.ff",
+            32436801,
+            "70D1FFB4E82D444B",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_showdown_load.ff",
+            261,
+            "5449FBFE8C579D19",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_strike.ff",
+            35859527,
+            "61692FCB7436A206",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_strike_load.ff",
+            259,
+            "0561C87D6E560B33",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_vacant.ff",
+            33369916,
+            "0EEC53F0B9AAB132",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_vacant_load.ff",
+            259,
+            "8F788CD60A96CEAA",
+            "es_base"
+        ],
+        [
+            "zone/spanish/scoutsniper.ff",
+            86264052,
+            "9D47738A28272E26",
+            "es_base"
+        ],
+        [
+            "zone/spanish/simplecredits.ff",
+            26205802,
+            "CE28BDB26F6F40C6",
+            "es_base"
+        ],
+        [
+            "zone/spanish/sniperescape.ff",
+            79619731,
+            "1CBF8AE91864C516",
+            "es_base"
+        ],
+        [
+            "zone/spanish/ui.ff",
+            53174,
+            "FE60524667D0772B",
+            "es_base"
+        ],
+        [
+            "zone/spanish/ui_mp.ff",
+            420146,
+            "80534445802DBA15",
+            "es_base"
+        ],
+        [
+            "zone/spanish/village_assault.ff",
+            78462531,
+            "048E31FC90A01AC6",
+            "es_base"
+        ],
+        [
+            "zone/spanish/village_defend.ff",
+            79701021,
+            "339C88ED54C502CE",
+            "es_base"
         ]
     ]
 }

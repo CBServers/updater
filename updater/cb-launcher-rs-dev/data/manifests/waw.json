@@ -1,19 +1,67 @@
 {
-    "ManifestHash": "8148E77E8E9FCB07C6A78FC2403516288ADBAC3D0E8A35D0C603231CEEA0F167",
-    "components": {
-        "redist": {
-            "displayName": "redist",
-            "show": false,
-            "required": true,
-            "defaultEnabled": true,
-            "totalSize": 117079869
+    "version": 3,
+    "ManifestHash": "D6BF1A8FD8CFF329718B3888F87BB66E48912584B5C33AD06BC592157EA57261",
+    "defaultLanguage": "en",
+    "languages": {
+        "en": {
+            "displayName": "English",
+            "folder": ""
         },
+        "fr": {
+            "displayName": "Français",
+            "folder": "lang/fr"
+        },
+        "es": {
+            "displayName": "Español",
+            "folder": "lang/es"
+        }
+    },
+    "components": {
         "base": {
             "displayName": "Full Game",
             "show": true,
             "required": true,
             "defaultEnabled": true,
-            "totalSize": 8642657808
+            "totalSize": 4451260634,
+            "hash": "9F9D775B93BD1E925E7F1A8563DB57FF832FE57B80DD49E756CF86144DB4D718"
+        },
+        "redist": {
+            "displayName": "redist",
+            "show": false,
+            "required": true,
+            "defaultEnabled": true,
+            "totalSize": 117079869,
+            "hash": "7BF279E42CB5957BCFA8A74CD06EFF15CD8D5A3519D7F843BA94E7973C7C14CF"
+        },
+        "en_base": {
+            "displayName": "Full Game (English)",
+            "language": "en",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 4191397174,
+            "hash": "ED2B2CC6B50F056C18D7DD9865A04F2CE7BA3A0489C82EEA620D4F3FB88812AA"
+        },
+        "fr_base": {
+            "displayName": "Full Game (Français)",
+            "language": "fr",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 4150795806,
+            "hash": "2AAF51F9F59C63E3AEED6220C726553CAF2249AB7824BD47285EA966B6728525"
+        },
+        "es_base": {
+            "displayName": "Full Game (Español)",
+            "language": "es",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 4172691787,
+            "hash": "3010ED1FFC36E81A0219ABC9F8D3352C1F5A535CD9C7556B280C33B562C7CBC4"
         }
     },
     "files": [
@@ -51,7 +99,7 @@
             "localization.txt",
             2314,
             "21D81F846F51566D",
-            "base"
+            "en_base"
         ],
         [
             "main/iw_00.iwd",
@@ -225,67 +273,67 @@
             "main/localized_english_iw00.iwd",
             168816168,
             "0AFC21411155A169",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw01.iwd",
             168725670,
             "EED823DAAFB0ECA2",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw02.iwd",
             167310536,
             "F879418D4388A55B",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw03.iwd",
             6246608,
             "FB21D7C1D140FEF8",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw04.iwd",
             13699694,
             "402BB0FACDA79E1A",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw05.iwd",
             65251104,
             "26A933ADFA2CDD85",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw06.iwd",
             109016868,
             "78029F8ECA3297F5",
-            "base"
+            "en_base"
         ],
         [
             "main/video/ber1_load.bik",
             73416348,
             "9DD27D18F3CA3D6B",
-            "base"
+            "en_base"
         ],
         [
             "main/video/ber2_load.bik",
             75243064,
             "357C03714962BE84",
-            "base"
+            "en_base"
         ],
         [
             "main/video/ber3b_load.bik",
             72363448,
             "622E43DE3291E9D2",
-            "base"
+            "en_base"
         ],
         [
             "main/video/ber3_load.bik",
             99019908,
             "A4A4C42E59BAFADB",
-            "base"
+            "en_base"
         ],
         [
             "main/video/default.bik",
@@ -303,7 +351,7 @@
             "main/video/mak_load.bik",
             73636120,
             "AFB017D751BEB77E",
-            "base"
+            "en_base"
         ],
         [
             "main/video/nazi_zombie_asylum_load.bik",
@@ -333,13 +381,13 @@
             "main/video/oki2_load.bik",
             57971740,
             "FC7360BAD2F99F4B",
-            "base"
+            "en_base"
         ],
         [
             "main/video/oki3_load.bik",
             70069240,
             "A0C0D89D938F84AA",
-            "base"
+            "en_base"
         ],
         [
             "main/video/outro_load.bik",
@@ -351,49 +399,49 @@
             "main/video/pby_fly_load.bik",
             55250360,
             "F0C094B651CC05A5",
-            "base"
+            "en_base"
         ],
         [
             "main/video/pel1a_load.bik",
             60863484,
             "6CE87EC9277FCA83",
-            "base"
+            "en_base"
         ],
         [
             "main/video/pel1b_load.bik",
             68050088,
             "0ECB7C4DCC03DB12",
-            "base"
+            "en_base"
         ],
         [
             "main/video/pel1_load.bik",
             62545612,
             "5A1ACE1DC386FDB9",
-            "base"
+            "en_base"
         ],
         [
             "main/video/pel2_load.bik",
             66519028,
             "31C864E4C0AA8D8E",
-            "base"
+            "en_base"
         ],
         [
             "main/video/see1_load.bik",
             100766752,
             "0494517E5A462FE2",
-            "base"
+            "en_base"
         ],
         [
             "main/video/see2_load.bik",
             67595872,
             "6E3633ABE4A15E59",
-            "base"
+            "en_base"
         ],
         [
             "main/video/sniper_load.bik",
             72714396,
             "C1C8D521C0DD5D83",
-            "base"
+            "en_base"
         ],
         [
             "main/video/Treyarch.bik",
@@ -1023,775 +1071,2575 @@
             "zone/english/ber1.ff",
             73749696,
             "D013963EBCA2F66D",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/ber1_load.ff",
             288,
             "5590B035638CB2F3",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/ber2.ff",
             80289088,
             "4FBB868B2F95D4BC",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/ber2_load.ff",
             288,
             "408290FB49A23C7A",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/ber3.ff",
             69853824,
             "E187147A57D49349",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/ber3b.ff",
             75263360,
             "9772D6C3615055DB",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/ber3b_load.ff",
             288,
             "E813E1A78BC805CA",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/ber3_load.ff",
             288,
             "42D342018AE23102",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/code_post_gfx.ff",
             348928,
             "9C6541A73AB7F830",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/code_post_gfx_mp.ff",
             448672,
             "678EB27EBB7A137F",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/common.ff",
             29024448,
             "C91F53E7973FAC6D",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/common_ignore.ff",
             64,
             "B6E507ABA88B89A2",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/common_mp.ff",
             39357152,
             "19B83B6A77FE40D0",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/credits.ff",
             2845248,
             "435198AD9A59531F",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/default.ff",
             201280,
             "C699E53425603BBD",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/intro_pac.ff",
             258080,
             "7E7FCBA1AB1C0FD3",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_code_post_gfx_mp.ff",
             548128,
             "58049565683DC129",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_common_mp.ff",
             496896,
             "78F98FE480C93AFA",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_mp_airfield.ff",
             6889792,
             "98C29C5F2C476CA2",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_mp_asylum.ff",
             8432000,
             "FCE244AE788C7828",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_mp_bgate.ff",
             8412768,
             "B43B64215881E595",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_mp_castle.ff",
             6889568,
             "99DB519306088B87",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_mp_courtyard.ff",
             6889568,
             "B596B6775C98FCA0",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_mp_docks.ff",
             6892832,
             "C3D6CCA3C443FCCD",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_mp_dome.ff",
             8432000,
             "5A2DE378502B9273",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_mp_downfall.ff",
             8432000,
             "545522C78D1B1C0F",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_mp_drum.ff",
             10287488,
             "43E70BB0F3A8E063",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_mp_hangar.ff",
             6889792,
             "325A08586F1E6AEB",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_mp_kneedeep.ff",
             6880128,
             "2024990BD5247E42",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_mp_kwai.ff",
             6892992,
             "5E8F5B1C9A4CE78E",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_mp_makin.ff",
             6889568,
             "7AE0062025A54450",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_mp_makin_day.ff",
             6864896,
             "8A9352D44923B22D",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_mp_nachtfeuer.ff",
             8416384,
             "81D87C85CE059E5E",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_mp_outskirts.ff",
             8431968,
             "1C7A63C602B1DDA1",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_mp_roundhouse.ff",
             8432000,
             "E1DA8A55D2F3B46F",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_mp_seelow.ff",
             8432000,
             "607CF1A2AD0C30D2",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_mp_shrine.ff",
             6889568,
             "1587F8F1AA0D75A0",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_mp_stalingrad.ff",
             8412832,
             "68CDFC7618928449",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_mp_suburban.ff",
             8432000,
             "AABB58A0DD528C82",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_mp_subway.ff",
             8416384,
             "BA7DF79451B29765",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_mp_vodka.ff",
             8412832,
             "7AF4439935891491",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_nazi_zombie_asylum.ff",
             557408,
             "D0257461A13E78E6",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_nazi_zombie_factory.ff",
             14357888,
             "7E111B08A3AA7883",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_nazi_zombie_sumpf.ff",
             8019968,
             "DCD91AE2D9420015",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mak.ff",
             86096032,
             "2CEC3FD82E1AD199",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mak_load.ff",
             288,
             "A6864A7B2D0BC45D",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mod.ff",
             539136,
             "92BE7C0C695C00E3",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_airfield.ff",
             29310656,
             "4525D397F9C726C0",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_airfield_load.ff",
             224,
             "07644740EDD10FC6",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_asylum.ff",
             25225120,
             "3CB5B507C1DAE1EC",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_asylum_load.ff",
             224,
             "C9FF9256E094DAF7",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_bgate.ff",
             32572992,
             "A1C0EE97B3AEE820",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_bgate_load.ff",
             224,
             "21244FA1D6402FCA",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_castle.ff",
             27918656,
             "B87EC4F0EB92FB80",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_castle_load.ff",
             224,
             "D5DECBF0DC8873E3",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_courtyard.ff",
             24919904,
             "EAD0993F1D1BAE78",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_courtyard_load.ff",
             224,
             "447122808A9603A9",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_docks.ff",
             33498208,
             "BC84FF282AF72977",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_docks_load.ff",
             224,
             "D997475140E39644",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_dome.ff",
             23138656,
             "E0FFB4EEEB7B35A1",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_dome_load.ff",
             224,
             "CA2C14639FC9B28C",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_downfall.ff",
             34126464,
             "E51151C2A100A978",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_downfall_load.ff",
             224,
             "E18FDFF34DADE430",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_drum.ff",
             23872224,
             "C86AD44F12418F51",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_drum_load.ff",
             224,
             "5B93F143406012A8",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_hangar.ff",
             27139072,
             "5B2411DA8F7CDA52",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_hangar_load.ff",
             224,
             "C1E22572A1D0C0E4",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_kneedeep.ff",
             39669280,
             "9FAFCCB8C738431A",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_kneedeep_load.ff",
             224,
             "F2C6ADF3EE73AEB3",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_kwai.ff",
             35981952,
             "1A45179B2E70AA64",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_kwai_load.ff",
             224,
             "B2A56579B78356F4",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_makin.ff",
             32661536,
             "985DB902104F0748",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_makin_day.ff",
             35745952,
             "DF7420B454D9796B",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_makin_day_load.ff",
             6080,
             "BE095E16B5AEB8F6",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_makin_load.ff",
             5664,
             "396D74AD8E92D9E9",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_nachtfeuer.ff",
             30805376,
             "4B76911B0A3467CA",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_nachtfeuer_load.ff",
             256,
             "E9F223413993123E",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_outskirts.ff",
             32218176,
             "BDB2118DC35DEBCD",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_outskirts_load.ff",
             224,
             "B71D0A5770BB4482",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_roundhouse.ff",
             32661344,
             "4D227B7E95939391",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_roundhouse_load.ff",
             256,
             "35B6B876A1DF3EAA",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_seelow.ff",
             29146400,
             "869E64819465DA6C",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_seelow_load.ff",
             224,
             "87EA55EC41CE36F9",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_shrine.ff",
             21488928,
             "77301883550B54D9",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_shrine_load.ff",
             224,
             "586583B37E18FA4F",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_stalingrad.ff",
             27068576,
             "8F8A3E32102BCFE0",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_stalingrad_load.ff",
             224,
             "161469D72CD8B3DA",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_suburban.ff",
             28775040,
             "785943FC5F140BD8",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_suburban_load.ff",
             224,
             "DFA4E66D6ABB9DC7",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_subway.ff",
             31049920,
             "49862339BF521EFD",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_subway_load.ff",
             224,
             "FB9A4810276CACFF",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_vodka.ff",
             27921856,
             "EC02E607207CB632",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_vodka_load.ff",
             224,
             "0C5C33937FEACF01",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/nazi_zombie_asylum.ff",
             65259200,
             "45E7E5515A5C43F9",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/nazi_zombie_asylum_load.ff",
             288,
             "43F9C7598C8D7CC1",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/nazi_zombie_asylum_patch.ff",
             242048,
             "90AE47574130422B",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/nazi_zombie_factory.ff",
             74017600,
             "9174DC454421C5D8",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/nazi_zombie_factory_load.ff",
             288,
             "52178463D8C7508C",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/nazi_zombie_factory_patch.ff",
             348512,
             "A7854405A02548B6",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/nazi_zombie_prototype.ff",
             47293792,
             "4B36E5D322346908",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/nazi_zombie_prototype_load.ff",
             288,
             "C54E2ED9500C2E99",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/nazi_zombie_sumpf.ff",
             68491264,
             "C59608434619B7B5",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/nazi_zombie_sumpf_load.ff",
             288,
             "C004775FA44A0612",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/nazi_zombie_sumpf_patch.ff",
             349920,
             "B84AEC68818ECE90",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/oki2.ff",
             82325024,
             "CFDFAEE9B2AC76C4",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/oki2_load.ff",
             288,
             "13A14F93BDBC28F9",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/oki3.ff",
             76294080,
             "593F616F1B740D4B",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/oki3_load.ff",
             288,
             "09917CC0218DA701",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/outro.ff",
             258080,
             "D6F716BA77B91983",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch.ff",
             441824,
             "0221C0B87F7CD89C",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_mp.ff",
             114400,
             "27487544E2A23FC3",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/pby_fly.ff",
             49649824,
             "995FC71C1B69FA26",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/pby_fly_load.ff",
             224,
             "6275E664B65C3AEC",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/pel1.ff",
             91792672,
             "D305F56D9962F1FC",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/pel1a.ff",
             69871616,
             "DFB05803F8EF6A9B",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/pel1a_load.ff",
             288,
             "98C0A337F50A4CC4",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/pel1b.ff",
             80975808,
             "FEF61AEFD49700F9",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/pel1b_load.ff",
             224,
             "AF1F28145530229F",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/pel1_load.ff",
             288,
             "77FB63FB2DECCCB6",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/pel2.ff",
             83191648,
             "A142C3011B6E9706",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/pel2_load.ff",
             288,
             "FDBBC0F9D73ED242",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/see1.ff",
             82478784,
             "B75A2AD27F031778",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/see1_load.ff",
             288,
             "81A427DA30106EE3",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/see2.ff",
             69614208,
             "797F603C2CDC48C9",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/see2_load.ff",
             288,
             "5F7EBE87E964E753",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/sniper.ff",
             83871552,
             "D4D375287676826E",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/sniper_load.ff",
             288,
             "FF913F86BA93276E",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/ui.ff",
             39328320,
             "A46F9CB00CC305CF",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/ui_mp.ff",
             647776,
             "A8C6DCA2C55184AF",
-            "base"
+            "en_base"
+        ],
+        [
+            "localization.txt",
+            2700,
+            "3BE45394216497A4",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw00.iwd",
+            168922810,
+            "92BBC6AF18CE131B",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw01.iwd",
+            168734260,
+            "8259636D61115A2E",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw02.iwd",
+            138114008,
+            "1A24DA140C6ABA1D",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw03.iwd",
+            13577348,
+            "9CD38808A0445053",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw04.iwd",
+            69020980,
+            "740C4A725CE6D236",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw05.iwd",
+            101926364,
+            "B4DC9298BE6DB300",
+            "fr_base"
+        ],
+        [
+            "main/video/ber1_load.bik",
+            73452608,
+            "95E78621B91B0AAB",
+            "fr_base"
+        ],
+        [
+            "main/video/ber2_load.bik",
+            75257404,
+            "0EA1646046BF1F0D",
+            "fr_base"
+        ],
+        [
+            "main/video/ber3b_load.bik",
+            72382256,
+            "33C0CAD7A205ADF0",
+            "fr_base"
+        ],
+        [
+            "main/video/ber3_load.bik",
+            99056356,
+            "E69D59E6B459238A",
+            "fr_base"
+        ],
+        [
+            "main/video/mak_load.bik",
+            73612992,
+            "62A263A9B2FA9D7D",
+            "fr_base"
+        ],
+        [
+            "main/video/oki2_load.bik",
+            57975620,
+            "4272AC478A669EC3",
+            "fr_base"
+        ],
+        [
+            "main/video/oki3_load.bik",
+            70058652,
+            "013605C2241D9AC5",
+            "fr_base"
+        ],
+        [
+            "main/video/pby_fly_load.bik",
+            55233436,
+            "4935E8F0A34B75A4",
+            "fr_base"
+        ],
+        [
+            "main/video/pel1a_load.bik",
+            60875936,
+            "6EEB05BA5939C743",
+            "fr_base"
+        ],
+        [
+            "main/video/pel1b_load.bik",
+            68058104,
+            "B04A46DCD90F1158",
+            "fr_base"
+        ],
+        [
+            "main/video/pel1_load.bik",
+            62531332,
+            "36BEB0C184208040",
+            "fr_base"
+        ],
+        [
+            "main/video/pel2_load.bik",
+            66540576,
+            "9CB0EFA3D2B90491",
+            "fr_base"
+        ],
+        [
+            "main/video/see1_load.bik",
+            100802528,
+            "003E5BA698D8069C",
+            "fr_base"
+        ],
+        [
+            "main/video/see2_load.bik",
+            67614316,
+            "9050E119A5B6A103",
+            "fr_base"
+        ],
+        [
+            "main/video/sniper_load.bik",
+            72739012,
+            "C1E45FE0FFB5C91B",
+            "fr_base"
+        ],
+        [
+            "zone/French/ber1.ff",
+            73750496,
+            "F5BE71A7783D1A00",
+            "fr_base"
+        ],
+        [
+            "zone/French/ber1_load.ff",
+            288,
+            "5590B035638CB2F3",
+            "fr_base"
+        ],
+        [
+            "zone/French/ber2.ff",
+            80277280,
+            "C69F0388135CB3E8",
+            "fr_base"
+        ],
+        [
+            "zone/French/ber2_load.ff",
+            288,
+            "408290FB49A23C7A",
+            "fr_base"
+        ],
+        [
+            "zone/French/ber3.ff",
+            69852896,
+            "66E949BF32EAE438",
+            "fr_base"
+        ],
+        [
+            "zone/French/ber3b.ff",
+            75262496,
+            "292EBE19FFA8EDBE",
+            "fr_base"
+        ],
+        [
+            "zone/French/ber3b_load.ff",
+            288,
+            "E813E1A78BC805CA",
+            "fr_base"
+        ],
+        [
+            "zone/French/ber3_load.ff",
+            288,
+            "42D342018AE23102",
+            "fr_base"
+        ],
+        [
+            "zone/French/code_post_gfx.ff",
+            353344,
+            "F75F7A0B0EDD7205",
+            "fr_base"
+        ],
+        [
+            "zone/French/code_post_gfx_mp.ff",
+            448672,
+            "678EB27EBB7A137F",
+            "fr_base"
+        ],
+        [
+            "zone/French/common.ff",
+            29028512,
+            "FE1CB8CC58A5176E",
+            "fr_base"
+        ],
+        [
+            "zone/French/common_ignore.ff",
+            64,
+            "B6E507ABA88B89A2",
+            "fr_base"
+        ],
+        [
+            "zone/French/common_mp.ff",
+            39357152,
+            "19B83B6A77FE40D0",
+            "fr_base"
+        ],
+        [
+            "zone/French/credits.ff",
+            2845280,
+            "D09F76FA220B05C6",
+            "fr_base"
+        ],
+        [
+            "zone/French/default.ff",
+            201280,
+            "C699E53425603BBD",
+            "fr_base"
+        ],
+        [
+            "zone/French/intro_pac.ff",
+            258080,
+            "7E7FCBA1AB1C0FD3",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_code_post_gfx_mp.ff",
+            552544,
+            "289C8D908AF6F815",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_common_mp.ff",
+            499456,
+            "777CF717DCB463DD",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_mp_airfield.ff",
+            6889792,
+            "98C29C5F2C476CA2",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_mp_asylum.ff",
+            8432000,
+            "FCE244AE788C7828",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_mp_bgate.ff",
+            8412768,
+            "B43B64215881E595",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_mp_castle.ff",
+            6889568,
+            "99DB519306088B87",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_mp_courtyard.ff",
+            6889568,
+            "B596B6775C98FCA0",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_mp_docks.ff",
+            6892832,
+            "C3D6CCA3C443FCCD",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_mp_dome.ff",
+            8432000,
+            "5A2DE378502B9273",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_mp_downfall.ff",
+            8432000,
+            "545522C78D1B1C0F",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_mp_drum.ff",
+            10287488,
+            "43E70BB0F3A8E063",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_mp_hangar.ff",
+            6889792,
+            "325A08586F1E6AEB",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_mp_kneedeep.ff",
+            6880128,
+            "2024990BD5247E42",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_mp_kwai.ff",
+            6892992,
+            "5E8F5B1C9A4CE78E",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_mp_makin.ff",
+            6889568,
+            "7AE0062025A54450",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_mp_makin_day.ff",
+            6864896,
+            "8A9352D44923B22D",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_mp_nachtfeuer.ff",
+            8416384,
+            "81D87C85CE059E5E",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_mp_outskirts.ff",
+            8431968,
+            "1C7A63C602B1DDA1",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_mp_roundhouse.ff",
+            8432000,
+            "E1DA8A55D2F3B46F",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_mp_seelow.ff",
+            8432000,
+            "607CF1A2AD0C30D2",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_mp_shrine.ff",
+            6889568,
+            "1587F8F1AA0D75A0",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_mp_stalingrad.ff",
+            8412832,
+            "68CDFC7618928449",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_mp_suburban.ff",
+            8432000,
+            "AABB58A0DD528C82",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_mp_subway.ff",
+            8416384,
+            "BA7DF79451B29765",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_mp_vodka.ff",
+            8412832,
+            "7AF4439935891491",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_nazi_zombie_asylum.ff",
+            433696,
+            "AC2EEB3505F9A617",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_nazi_zombie_factory.ff",
+            14162336,
+            "D369F0EADC8C7181",
+            "fr_base"
+        ],
+        [
+            "zone/French/localized_nazi_zombie_sumpf.ff",
+            7895680,
+            "7996866651D02F26",
+            "fr_base"
+        ],
+        [
+            "zone/French/mak.ff",
+            85838336,
+            "6E48F8A24B17AAC3",
+            "fr_base"
+        ],
+        [
+            "zone/French/mak_load.ff",
+            288,
+            "A6864A7B2D0BC45D",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_airfield.ff",
+            29310656,
+            "4525D397F9C726C0",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_airfield_load.ff",
+            224,
+            "07644740EDD10FC6",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_asylum.ff",
+            25225120,
+            "3CB5B507C1DAE1EC",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_asylum_load.ff",
+            224,
+            "C9FF9256E094DAF7",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_bgate.ff",
+            32572992,
+            "A1C0EE97B3AEE820",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_bgate_load.ff",
+            224,
+            "21244FA1D6402FCA",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_castle.ff",
+            27918656,
+            "B87EC4F0EB92FB80",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_castle_load.ff",
+            224,
+            "D5DECBF0DC8873E3",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_courtyard.ff",
+            24919904,
+            "EAD0993F1D1BAE78",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_courtyard_load.ff",
+            224,
+            "447122808A9603A9",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_docks.ff",
+            33498208,
+            "BC84FF282AF72977",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_docks_load.ff",
+            224,
+            "D997475140E39644",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_dome.ff",
+            23138656,
+            "E0FFB4EEEB7B35A1",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_dome_load.ff",
+            224,
+            "CA2C14639FC9B28C",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_downfall.ff",
+            34126464,
+            "E51151C2A100A978",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_downfall_load.ff",
+            224,
+            "E18FDFF34DADE430",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_drum.ff",
+            23872224,
+            "C86AD44F12418F51",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_drum_load.ff",
+            224,
+            "5B93F143406012A8",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_hangar.ff",
+            27139072,
+            "5B2411DA8F7CDA52",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_hangar_load.ff",
+            224,
+            "C1E22572A1D0C0E4",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_kneedeep.ff",
+            39669280,
+            "9FAFCCB8C738431A",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_kneedeep_load.ff",
+            224,
+            "F2C6ADF3EE73AEB3",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_kwai.ff",
+            35981952,
+            "1A45179B2E70AA64",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_kwai_load.ff",
+            224,
+            "B2A56579B78356F4",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_makin.ff",
+            32661536,
+            "985DB902104F0748",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_makin_day.ff",
+            35745952,
+            "DF7420B454D9796B",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_makin_day_load.ff",
+            6080,
+            "BE095E16B5AEB8F6",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_makin_load.ff",
+            5664,
+            "396D74AD8E92D9E9",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_nachtfeuer.ff",
+            30805376,
+            "4B76911B0A3467CA",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_nachtfeuer_load.ff",
+            256,
+            "E9F223413993123E",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_outskirts.ff",
+            32218176,
+            "BDB2118DC35DEBCD",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_outskirts_load.ff",
+            224,
+            "B71D0A5770BB4482",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_roundhouse.ff",
+            32661344,
+            "4D227B7E95939391",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_roundhouse_load.ff",
+            256,
+            "35B6B876A1DF3EAA",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_seelow.ff",
+            29146400,
+            "869E64819465DA6C",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_seelow_load.ff",
+            224,
+            "87EA55EC41CE36F9",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_shrine.ff",
+            21488928,
+            "77301883550B54D9",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_shrine_load.ff",
+            224,
+            "586583B37E18FA4F",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_stalingrad.ff",
+            27068576,
+            "8F8A3E32102BCFE0",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_stalingrad_load.ff",
+            224,
+            "161469D72CD8B3DA",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_suburban.ff",
+            28775040,
+            "785943FC5F140BD8",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_suburban_load.ff",
+            224,
+            "DFA4E66D6ABB9DC7",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_subway.ff",
+            31049920,
+            "49862339BF521EFD",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_subway_load.ff",
+            224,
+            "FB9A4810276CACFF",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_vodka.ff",
+            27921856,
+            "EC02E607207CB632",
+            "fr_base"
+        ],
+        [
+            "zone/French/mp_vodka_load.ff",
+            224,
+            "0C5C33937FEACF01",
+            "fr_base"
+        ],
+        [
+            "zone/French/nazi_zombie_asylum.ff",
+            65259200,
+            "45E7E5515A5C43F9",
+            "fr_base"
+        ],
+        [
+            "zone/French/nazi_zombie_asylum_load.ff",
+            288,
+            "43F9C7598C8D7CC1",
+            "fr_base"
+        ],
+        [
+            "zone/French/nazi_zombie_asylum_patch.ff",
+            242048,
+            "90AE47574130422B",
+            "fr_base"
+        ],
+        [
+            "zone/French/nazi_zombie_factory.ff",
+            74017600,
+            "9174DC454421C5D8",
+            "fr_base"
+        ],
+        [
+            "zone/French/nazi_zombie_factory_load.ff",
+            288,
+            "52178463D8C7508C",
+            "fr_base"
+        ],
+        [
+            "zone/French/nazi_zombie_factory_patch.ff",
+            348512,
+            "A7854405A02548B6",
+            "fr_base"
+        ],
+        [
+            "zone/French/nazi_zombie_prototype.ff",
+            47294496,
+            "E467A51008161F81",
+            "fr_base"
+        ],
+        [
+            "zone/French/nazi_zombie_prototype_load.ff",
+            288,
+            "C54E2ED9500C2E99",
+            "fr_base"
+        ],
+        [
+            "zone/French/nazi_zombie_sumpf.ff",
+            68491264,
+            "C59608434619B7B5",
+            "fr_base"
+        ],
+        [
+            "zone/French/nazi_zombie_sumpf_load.ff",
+            288,
+            "C004775FA44A0612",
+            "fr_base"
+        ],
+        [
+            "zone/French/nazi_zombie_sumpf_patch.ff",
+            349920,
+            "B84AEC68818ECE90",
+            "fr_base"
+        ],
+        [
+            "zone/French/oki2.ff",
+            82326624,
+            "1F6378871CCD80FC",
+            "fr_base"
+        ],
+        [
+            "zone/French/oki2_load.ff",
+            288,
+            "13A14F93BDBC28F9",
+            "fr_base"
+        ],
+        [
+            "zone/French/oki3.ff",
+            76295520,
+            "719392F26804F9F2",
+            "fr_base"
+        ],
+        [
+            "zone/French/oki3_load.ff",
+            288,
+            "09917CC0218DA701",
+            "fr_base"
+        ],
+        [
+            "zone/French/outro.ff",
+            258080,
+            "D6F716BA77B91983",
+            "fr_base"
+        ],
+        [
+            "zone/French/patch.ff",
+            421344,
+            "BB72728F35092441",
+            "fr_base"
+        ],
+        [
+            "zone/French/patch_mp.ff",
+            114400,
+            "27487544E2A23FC3",
+            "fr_base"
+        ],
+        [
+            "zone/French/pby_fly.ff",
+            49650048,
+            "BE74C550DDE86286",
+            "fr_base"
+        ],
+        [
+            "zone/French/pby_fly_load.ff",
+            224,
+            "6275E664B65C3AEC",
+            "fr_base"
+        ],
+        [
+            "zone/French/pel1.ff",
+            91794144,
+            "66752FE36E25FCB8",
+            "fr_base"
+        ],
+        [
+            "zone/French/pel1a.ff",
+            69873408,
+            "67B959373BA91660",
+            "fr_base"
+        ],
+        [
+            "zone/French/pel1a_load.ff",
+            288,
+            "98C0A337F50A4CC4",
+            "fr_base"
+        ],
+        [
+            "zone/French/pel1b.ff",
+            80902112,
+            "C765DE9E7E10A475",
+            "fr_base"
+        ],
+        [
+            "zone/French/pel1b_load.ff",
+            224,
+            "AF1F28145530229F",
+            "fr_base"
+        ],
+        [
+            "zone/French/pel1_load.ff",
+            288,
+            "77FB63FB2DECCCB6",
+            "fr_base"
+        ],
+        [
+            "zone/French/pel2.ff",
+            83158496,
+            "B1D49FA4EDDA1524",
+            "fr_base"
+        ],
+        [
+            "zone/French/pel2_load.ff",
+            288,
+            "FDBBC0F9D73ED242",
+            "fr_base"
+        ],
+        [
+            "zone/French/see1.ff",
+            82467840,
+            "0480E4E553D51326",
+            "fr_base"
+        ],
+        [
+            "zone/French/see1_load.ff",
+            288,
+            "81A427DA30106EE3",
+            "fr_base"
+        ],
+        [
+            "zone/French/see2.ff",
+            69614176,
+            "90C8F2C438D3F6F2",
+            "fr_base"
+        ],
+        [
+            "zone/French/see2_load.ff",
+            288,
+            "5F7EBE87E964E753",
+            "fr_base"
+        ],
+        [
+            "zone/French/sniper.ff",
+            83239936,
+            "9E01A4B8C02F738D",
+            "fr_base"
+        ],
+        [
+            "zone/French/sniper_load.ff",
+            288,
+            "FF913F86BA93276E",
+            "fr_base"
+        ],
+        [
+            "zone/French/ui.ff",
+            39332160,
+            "182157B2FD1EC80E",
+            "fr_base"
+        ],
+        [
+            "zone/French/ui_mp.ff",
+            647776,
+            "A8C6DCA2C55184AF",
+            "fr_base"
+        ],
+        [
+            "localization.txt",
+            2566,
+            "E6D6A9E1A9718E0C",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw00.iwd",
+            168883300,
+            "8424A839CEE0322F",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw01.iwd",
+            168675144,
+            "69752584FD42B63A",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw02.iwd",
+            160288078,
+            "A93C7243D929CBDB",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw03.iwd",
+            12604299,
+            "5B0FE67EC7446115",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw04.iwd",
+            66090288,
+            "8AAAEC737B93A03C",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw05.iwd",
+            105213980,
+            "FB9314735D950295",
+            "es_base"
+        ],
+        [
+            "main/video/ber1_load.bik",
+            73435412,
+            "B40ED5496B94AC61",
+            "es_base"
+        ],
+        [
+            "main/video/ber2_load.bik",
+            75255344,
+            "13DC53895E641884",
+            "es_base"
+        ],
+        [
+            "main/video/ber3b_load.bik",
+            72357172,
+            "E2D89287D8FC96D7",
+            "es_base"
+        ],
+        [
+            "main/video/ber3_load.bik",
+            99028096,
+            "70DBD57E3D7F8680",
+            "es_base"
+        ],
+        [
+            "main/video/mak_load.bik",
+            73622736,
+            "858F06F2BC784C0F",
+            "es_base"
+        ],
+        [
+            "main/video/oki2_load.bik",
+            57974620,
+            "98F30525BCA9B5C5",
+            "es_base"
+        ],
+        [
+            "main/video/oki3_load.bik",
+            70057676,
+            "9546EE10F0B9DD28",
+            "es_base"
+        ],
+        [
+            "main/video/pby_fly_load.bik",
+            55230640,
+            "D114D8BF0BEC1B53",
+            "es_base"
+        ],
+        [
+            "main/video/pel1a_load.bik",
+            60867004,
+            "922E53962FB4DB86",
+            "es_base"
+        ],
+        [
+            "main/video/pel1b_load.bik",
+            68051048,
+            "5F0509EF355FBA78",
+            "es_base"
+        ],
+        [
+            "main/video/pel1_load.bik",
+            62522788,
+            "45E701157E699A66",
+            "es_base"
+        ],
+        [
+            "main/video/pel2_load.bik",
+            66523028,
+            "1066D6821C8FF991",
+            "es_base"
+        ],
+        [
+            "main/video/see1_load.bik",
+            100779928,
+            "E26993428FE41941",
+            "es_base"
+        ],
+        [
+            "main/video/see2_load.bik",
+            67590656,
+            "FE758326DD9477B4",
+            "es_base"
+        ],
+        [
+            "main/video/sniper_load.bik",
+            72715456,
+            "625D783000D2834B",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/ber1.ff",
+            73750944,
+            "65A15949CBF8EBC8",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/ber1_load.ff",
+            288,
+            "5590B035638CB2F3",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/ber2.ff",
+            80279232,
+            "20FF9904EBA81D06",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/ber2_load.ff",
+            288,
+            "408290FB49A23C7A",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/ber3.ff",
+            69853600,
+            "7D2BB3662528A463",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/ber3b.ff",
+            75263552,
+            "A05982AA6A66956D",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/ber3b_load.ff",
+            288,
+            "E813E1A78BC805CA",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/ber3_load.ff",
+            288,
+            "42D342018AE23102",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/code_post_gfx.ff",
+            352160,
+            "40753D3D8D739991",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/code_post_gfx_mp.ff",
+            448672,
+            "678EB27EBB7A137F",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/common.ff",
+            29027648,
+            "BDAF45A001FA8C0D",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/common_ignore.ff",
+            64,
+            "B6E507ABA88B89A2",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/common_mp.ff",
+            39357152,
+            "19B83B6A77FE40D0",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/credits.ff",
+            2845216,
+            "02971B042097A17A",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/default.ff",
+            201280,
+            "C699E53425603BBD",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/intro_pac.ff",
+            258080,
+            "7E7FCBA1AB1C0FD3",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_code_post_gfx_mp.ff",
+            550816,
+            "032E2FA65F7AB35E",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_common_mp.ff",
+            499200,
+            "B00D0F0F438319E0",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_mp_airfield.ff",
+            6889792,
+            "98C29C5F2C476CA2",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_mp_asylum.ff",
+            8432000,
+            "FCE244AE788C7828",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_mp_bgate.ff",
+            8412768,
+            "B43B64215881E595",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_mp_castle.ff",
+            6889568,
+            "99DB519306088B87",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_mp_courtyard.ff",
+            6889568,
+            "B596B6775C98FCA0",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_mp_docks.ff",
+            6892832,
+            "C3D6CCA3C443FCCD",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_mp_dome.ff",
+            8432000,
+            "5A2DE378502B9273",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_mp_downfall.ff",
+            8432000,
+            "545522C78D1B1C0F",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_mp_drum.ff",
+            10287488,
+            "43E70BB0F3A8E063",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_mp_hangar.ff",
+            6889792,
+            "325A08586F1E6AEB",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_mp_kneedeep.ff",
+            6880128,
+            "2024990BD5247E42",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_mp_kwai.ff",
+            6892992,
+            "5E8F5B1C9A4CE78E",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_mp_makin.ff",
+            6889568,
+            "7AE0062025A54450",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_mp_makin_day.ff",
+            6864896,
+            "8A9352D44923B22D",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_mp_nachtfeuer.ff",
+            8416384,
+            "81D87C85CE059E5E",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_mp_outskirts.ff",
+            8431968,
+            "1C7A63C602B1DDA1",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_mp_roundhouse.ff",
+            8432000,
+            "E1DA8A55D2F3B46F",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_mp_seelow.ff",
+            8432000,
+            "607CF1A2AD0C30D2",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_mp_shrine.ff",
+            6889568,
+            "1587F8F1AA0D75A0",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_mp_stalingrad.ff",
+            8412832,
+            "68CDFC7618928449",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_mp_suburban.ff",
+            8432000,
+            "AABB58A0DD528C82",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_mp_subway.ff",
+            8416384,
+            "BA7DF79451B29765",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_mp_vodka.ff",
+            8412832,
+            "7AF4439935891491",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_nazi_zombie_asylum.ff",
+            551776,
+            "CBD0F980E4391CC8",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_nazi_zombie_factory.ff",
+            14155360,
+            "3168F3F2B17A56DF",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/localized_nazi_zombie_sumpf.ff",
+            8012544,
+            "7BF7E7E27B80279E",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mak.ff",
+            85849728,
+            "F96440098F0C270E",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mak_load.ff",
+            288,
+            "A6864A7B2D0BC45D",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_airfield.ff",
+            29310656,
+            "4525D397F9C726C0",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_airfield_load.ff",
+            224,
+            "07644740EDD10FC6",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_asylum.ff",
+            25225120,
+            "3CB5B507C1DAE1EC",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_asylum_load.ff",
+            224,
+            "C9FF9256E094DAF7",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_bgate.ff",
+            32572992,
+            "A1C0EE97B3AEE820",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_bgate_load.ff",
+            224,
+            "21244FA1D6402FCA",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_castle.ff",
+            27918656,
+            "B87EC4F0EB92FB80",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_castle_load.ff",
+            224,
+            "D5DECBF0DC8873E3",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_courtyard.ff",
+            24919904,
+            "EAD0993F1D1BAE78",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_courtyard_load.ff",
+            224,
+            "447122808A9603A9",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_docks.ff",
+            33498208,
+            "BC84FF282AF72977",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_docks_load.ff",
+            224,
+            "D997475140E39644",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_dome.ff",
+            23138656,
+            "E0FFB4EEEB7B35A1",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_dome_load.ff",
+            224,
+            "CA2C14639FC9B28C",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_downfall.ff",
+            34126464,
+            "E51151C2A100A978",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_downfall_load.ff",
+            224,
+            "E18FDFF34DADE430",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_drum.ff",
+            23872224,
+            "C86AD44F12418F51",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_drum_load.ff",
+            224,
+            "5B93F143406012A8",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_hangar.ff",
+            27139072,
+            "5B2411DA8F7CDA52",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_hangar_load.ff",
+            224,
+            "C1E22572A1D0C0E4",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_kneedeep.ff",
+            39669280,
+            "9FAFCCB8C738431A",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_kneedeep_load.ff",
+            224,
+            "F2C6ADF3EE73AEB3",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_kwai.ff",
+            35981952,
+            "1A45179B2E70AA64",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_kwai_load.ff",
+            224,
+            "B2A56579B78356F4",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_makin.ff",
+            32661536,
+            "985DB902104F0748",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_makin_day.ff",
+            35745952,
+            "DF7420B454D9796B",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_makin_day_load.ff",
+            6080,
+            "BE095E16B5AEB8F6",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_makin_load.ff",
+            5664,
+            "396D74AD8E92D9E9",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_nachtfeuer.ff",
+            30805376,
+            "4B76911B0A3467CA",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_nachtfeuer_load.ff",
+            256,
+            "E9F223413993123E",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_outskirts.ff",
+            32218176,
+            "BDB2118DC35DEBCD",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_outskirts_load.ff",
+            224,
+            "B71D0A5770BB4482",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_roundhouse.ff",
+            32661344,
+            "4D227B7E95939391",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_roundhouse_load.ff",
+            256,
+            "35B6B876A1DF3EAA",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_seelow.ff",
+            29146400,
+            "869E64819465DA6C",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_seelow_load.ff",
+            224,
+            "87EA55EC41CE36F9",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_shrine.ff",
+            21488928,
+            "77301883550B54D9",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_shrine_load.ff",
+            224,
+            "586583B37E18FA4F",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_stalingrad.ff",
+            27068576,
+            "8F8A3E32102BCFE0",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_stalingrad_load.ff",
+            224,
+            "161469D72CD8B3DA",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_suburban.ff",
+            28775040,
+            "785943FC5F140BD8",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_suburban_load.ff",
+            224,
+            "DFA4E66D6ABB9DC7",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_subway.ff",
+            31049920,
+            "49862339BF521EFD",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_subway_load.ff",
+            224,
+            "FB9A4810276CACFF",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_vodka.ff",
+            27921856,
+            "EC02E607207CB632",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/mp_vodka_load.ff",
+            224,
+            "0C5C33937FEACF01",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/nazi_zombie_asylum.ff",
+            65259200,
+            "45E7E5515A5C43F9",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/nazi_zombie_asylum_load.ff",
+            288,
+            "43F9C7598C8D7CC1",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/nazi_zombie_asylum_patch.ff",
+            242048,
+            "90AE47574130422B",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/nazi_zombie_factory.ff",
+            74017600,
+            "9174DC454421C5D8",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/nazi_zombie_factory_load.ff",
+            288,
+            "52178463D8C7508C",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/nazi_zombie_factory_patch.ff",
+            348512,
+            "A7854405A02548B6",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/nazi_zombie_prototype.ff",
+            47295488,
+            "E5C421AC7582F496",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/nazi_zombie_prototype_load.ff",
+            288,
+            "C54E2ED9500C2E99",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/nazi_zombie_sumpf.ff",
+            68491264,
+            "C59608434619B7B5",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/nazi_zombie_sumpf_load.ff",
+            288,
+            "C004775FA44A0612",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/nazi_zombie_sumpf_patch.ff",
+            349920,
+            "B84AEC68818ECE90",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/oki2.ff",
+            82327232,
+            "D71DA8DC121C703B",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/oki2_load.ff",
+            288,
+            "13A14F93BDBC28F9",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/oki3.ff",
+            76296224,
+            "824A4E2ACA698A47",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/oki3_load.ff",
+            288,
+            "09917CC0218DA701",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/outro.ff",
+            258080,
+            "D6F716BA77B91983",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/patch.ff",
+            420768,
+            "99DA6221EC5B701D",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/patch_mp.ff",
+            114400,
+            "27487544E2A23FC3",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/pby_fly.ff",
+            49650048,
+            "DF64B15205DCC9FD",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/pby_fly_load.ff",
+            224,
+            "6275E664B65C3AEC",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/pel1.ff",
+            91794656,
+            "897EE945F90CC882",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/pel1a.ff",
+            69874112,
+            "D11BA841D1B76535",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/pel1a_load.ff",
+            288,
+            "98C0A337F50A4CC4",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/pel1b.ff",
+            80957632,
+            "BDC1BE91ED7B58AA",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/pel1b_load.ff",
+            224,
+            "AF1F28145530229F",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/pel1_load.ff",
+            288,
+            "77FB63FB2DECCCB6",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/pel2.ff",
+            83159360,
+            "1D6C1129EDFE2C62",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/pel2_load.ff",
+            288,
+            "FDBBC0F9D73ED242",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/see1.ff",
+            82476064,
+            "BF6945936FAD06A9",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/see1_load.ff",
+            288,
+            "81A427DA30106EE3",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/see2.ff",
+            69615104,
+            "FD403F0337D288B4",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/see2_load.ff",
+            288,
+            "5F7EBE87E964E753",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sniper.ff",
+            83549152,
+            "2F9C964F5D62CD78",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/sniper_load.ff",
+            288,
+            "FF913F86BA93276E",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/ui.ff",
+            39331360,
+            "2B1CD16E15537171",
+            "es_base"
+        ],
+        [
+            "zone/Spanish/ui_mp.ff",
+            647776,
+            "A8C6DCA2C55184AF",
+            "es_base"
         ]
     ]
 }

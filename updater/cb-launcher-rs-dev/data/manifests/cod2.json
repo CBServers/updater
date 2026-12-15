@@ -1,12 +1,59 @@
 {
-    "ManifestHash": "D32843F4B2B0DFDEEA9A09E1481B9C6D75B66CC49FE7F5C0F6F64AF5DF9E50F0",
+    "version": 3,
+    "ManifestHash": "E06A47090C1BC2356DDBA80BBD65EC6B83141685E1E1F13B0F2F2806780BA50B",
+    "defaultLanguage": "en",
+    "languages": {
+        "en": {
+            "displayName": "English",
+            "folder": ""
+        },
+        "fr": {
+            "displayName": "Français",
+            "folder": "lang/fr"
+        },
+        "es": {
+            "displayName": "Español",
+            "folder": "lang/es"
+        }
+    },
     "components": {
         "base": {
             "displayName": "Full Game (1.3)",
             "show": true,
             "required": true,
             "defaultEnabled": true,
-            "totalSize": 3701416426
+            "totalSize": 2173423819,
+            "hash": "DE924E7BBE6EE4397AD7A28182DF8135759B063822A5FF12697BE9FDD1DF8999"
+        },
+        "en_base": {
+            "displayName": "Full Game (1.3) (English)",
+            "language": "en",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 1527992607,
+            "hash": "930E717320978EA70DBCE5E07A5ADCE68BF8026FA062EEBA69B42F242FF2CAAD"
+        },
+        "fr_base": {
+            "displayName": "Full Game (1.3) (Français)",
+            "language": "fr",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 1504539457,
+            "hash": "1AB57B381F48C47304ED6BA592BC765300CCEA02534FE155424B548FDC776770"
+        },
+        "es_base": {
+            "displayName": "Full Game (1.3) (Español)",
+            "language": "es",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 1617044767,
+            "hash": "A75CE072DF978C217DF69D38169213667AEEB67A06D72AFC042123BFD3C3F44F"
         }
     },
     "files": [
@@ -68,7 +115,7 @@
             "localization.txt",
             2271,
             "8A7E5BF6598090AE",
-            "base"
+            "en_base"
         ],
         [
             "main/iw_00.iwd",
@@ -170,73 +217,73 @@
             "main/localized_english_iw00.iwd",
             168398774,
             "E07B072B4FFCE23E",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw01.iwd",
             168530302,
             "9A02F090B5D3392E",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw02.iwd",
             168661767,
             "51E200874EF8B433",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw03.iwd",
             168644916,
             "CD29922B228EE745",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw04.iwd",
             168613245,
             "69BD296BB37A26EC",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw05.iwd",
             168478961,
             "282C5C86B3D576D2",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw06.iwd",
             168106160,
             "4D650781712429CC",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw07.iwd",
             139489678,
             "8A66312F8A67180C",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw08.iwd",
             153153908,
             "EBE95D9F16C029A2",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw09.iwd",
             124935,
             "99EB3A62606544DD",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw10.iwd",
             55786984,
             "D43983F42C684593",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw11.iwd",
             706,
             "296C3C57F33237A3",
-            "base"
+            "en_base"
         ],
         [
             "main/players/active.txt",
@@ -393,6 +440,168 @@
             141,
             "29C4DB42331067E0",
             "base"
+        ],
+        [
+            "localization.txt",
+            2396,
+            "4B0682D6FF5E8971",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw00.iwd",
+            168408223,
+            "FE979C8D7D0F192A",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw01.iwd",
+            168499619,
+            "F44AEB9570C05AC0",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw02.iwd",
+            168617790,
+            "20B453DBE11A1B74",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw03.iwd",
+            168592818,
+            "1D5F83D069AE91FF",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw04.iwd",
+            168557745,
+            "113329EECB6E87F1",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw05.iwd",
+            168416436,
+            "BA4540435D8D47B7",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw06.iwd",
+            168137144,
+            "BC2F3969E6D34A96",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw07.iwd",
+            151660182,
+            "AD94640E8DC96023",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw08.iwd",
+            115113571,
+            "F1F5DE2EC82454E6",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw09.iwd",
+            188015,
+            "6DC684F72B7459D8",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw10.iwd",
+            58344521,
+            "D0DBA2CCCC457901",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw11.iwd",
+            997,
+            "3D2EFF9B62852A0A",
+            "fr_base"
+        ],
+        [
+            "localization.txt",
+            2394,
+            "6A272A7D54A53D37",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw00.iwd",
+            168355375,
+            "7C8DFA43262560D7",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw01.iwd",
+            168460462,
+            "68409799888E8D81",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw02.iwd",
+            168414829,
+            "2E273BDB02FB9D17",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw03.iwd",
+            168427650,
+            "5C6155056BB8270E",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw04.iwd",
+            168537182,
+            "BCA98C4D8BC9F360",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw05.iwd",
+            168479472,
+            "105DC11291D75CDB",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw06.iwd",
+            168251551,
+            "AD6E9667A00537C6",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw07.iwd",
+            162795365,
+            "C44687F386884C78",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw08.iwd",
+            130358276,
+            "FB54ACEB8F56D01C",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw09.iwd",
+            86407520,
+            "966786091F3C6656",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw10.iwd",
+            188601,
+            "0B70EFA210BD6286",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw11.iwd",
+            58365117,
+            "B5FF7D6A65F924E0",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw12.iwd",
+            973,
+            "3965C4455C2C3FDA",
+            "es_base"
         ]
     ]
 }

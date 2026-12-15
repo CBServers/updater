@@ -1,26 +1,89 @@
 {
-    "ManifestHash": "8474FF00F4AB2A3D5340C9AE34249BA0F1877CD42E56866A4D650BAD4014933D",
-    "components": {
-        "redist": {
-            "displayName": "redist",
-            "show": false,
-            "required": true,
-            "defaultEnabled": true,
-            "totalSize": 113782423
+    "version": 3,
+    "ManifestHash": "4C1FC8BF66A893B27A7EF856CFC80305073C6C6CFA6E530D5C01DF38AA1C54DE",
+    "defaultLanguage": "en",
+    "languages": {
+        "en": {
+            "displayName": "English",
+            "folder": ""
         },
+        "fr": {
+            "displayName": "Français",
+            "folder": "lang/fr"
+        },
+        "es": {
+            "displayName": "Español",
+            "folder": "lang/es"
+        },
+        "ru": {
+            "displayName": "Русский",
+            "folder": "lang/ru"
+        }
+    },
+    "components": {
         "base": {
             "displayName": "Base Game (SP/MP)",
             "show": true,
             "required": true,
             "defaultEnabled": true,
-            "totalSize": 12052740303
+            "totalSize": 4329599424,
+            "hash": "DBD84030045F11281FFEC5889A77B3A34A0BC39BE9230FD47A3A4A2EE6E55201"
         },
         "dlc": {
             "displayName": "MP DLC",
             "show": true,
             "required": false,
             "defaultEnabled": true,
-            "totalSize": 3910312857
+            "totalSize": 3910312857,
+            "hash": "3043397DC9B1DC0D77E3CDADDDBD4C303E6D36081AC04B449C5CBD6923447419"
+        },
+        "redist": {
+            "displayName": "redist",
+            "show": false,
+            "required": true,
+            "defaultEnabled": true,
+            "totalSize": 113782423,
+            "hash": "B7F7E776CEB8375FDA26F2A7A143D125E674FCD373641F44E33E5A1C54CB8AEA"
+        },
+        "en_base": {
+            "displayName": "Base Game (SP/MP) (English)",
+            "language": "en",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 7723140879,
+            "hash": "5126A9C4A36F6FD1B696A3A5237F923329E228FEA1FB6001A407F1F21A798A21"
+        },
+        "fr_base": {
+            "displayName": "Base Game (SP/MP) (Français)",
+            "language": "fr",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 7707597104,
+            "hash": "C68052CB28BF68A222CACF4CA78126FEE7ED6D78D87EFAE80EEF4827F88C422F"
+        },
+        "es_base": {
+            "displayName": "Base Game (SP/MP) (Español)",
+            "language": "es",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 7727353373,
+            "hash": "7C7288FC56A166EF3D1D6E97CD25B7C9C3C32C752E6231CFB9B43A6EF05A8798"
+        },
+        "ru_base": {
+            "displayName": "Base Game (SP/MP) (Русский)",
+            "language": "ru",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 7825589771,
+            "hash": "D92B5C776DB2ECBC603094C9F133964129848C7E7CEB089146F109640317D39A"
         }
     },
     "files": [
@@ -106,7 +169,7 @@
             "localization.txt",
             2516,
             "35764E0D9FFD8150",
-            "base"
+            "en_base"
         ],
         [
             "logo.bmp",
@@ -262,49 +325,49 @@
             "main/localized_english_iw00.iwd",
             168301865,
             "7E00C0D2533F4764",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw01.iwd",
             168178664,
             "E7ED05B0F7C05442",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw02.iwd",
             168266698,
             "9A596FF61158C040",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw03.iwd",
             168259790,
             "534618582A48974A",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw04.iwd",
             168142649,
             "4D967BCF461E2402",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw05.iwd",
             168023540,
             "68DAE260506E8C4D",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw06.iwd",
             167831913,
             "BCCBE588B23F5DED",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw07.iwd",
             103052343,
             "130161D3F0226841",
-            "base"
+            "en_base"
         ],
         [
             "main/video/afcaves_countdown_hires.bik",
@@ -316,25 +379,25 @@
             "main/video/af_caves_load.bik",
             100569028,
             "731F49A63F11E85E",
-            "base"
+            "en_base"
         ],
         [
             "main/video/af_chase_load.bik",
             67675212,
             "67BDBC0169A278B9",
-            "base"
+            "en_base"
         ],
         [
             "main/video/airport_load.bik",
             84214336,
             "1E1E85391AC6BA62",
-            "base"
+            "en_base"
         ],
         [
             "main/video/arcadia_load.bik",
             78014148,
             "D2EB6A4F30397CF8",
-            "base"
+            "en_base"
         ],
         [
             "main/video/attract.bik",
@@ -364,13 +427,13 @@
             "main/video/boneyard_load.bik",
             73073364,
             "4CC712B6DC51137B",
-            "base"
+            "en_base"
         ],
         [
             "main/video/cliffhanger_load.bik",
             79708260,
             "0C3FCEE44858798A",
-            "base"
+            "en_base"
         ],
         [
             "main/video/cod_intro.bik",
@@ -382,7 +445,7 @@
             "main/video/contingency_load.bik",
             99470708,
             "4D364254D0C55D3C",
-            "base"
+            "en_base"
         ],
         [
             "main/video/credits_load.bik",
@@ -400,7 +463,7 @@
             "main/video/dcemp_load.bik",
             93590300,
             "1CB2DADE0F1C7EC5",
-            "base"
+            "en_base"
         ],
         [
             "main/video/dc_whitehouse_load.bik",
@@ -430,25 +493,25 @@
             "main/video/estate_load.bik",
             92801008,
             "99BF2DA3AF7AFFD3",
-            "base"
+            "en_base"
         ],
         [
             "main/video/favela_escape_load.bik",
             112827444,
             "862424A5B8CEA99B",
-            "base"
+            "en_base"
         ],
         [
             "main/video/favela_load.bik",
             104948552,
             "11E6277678E01D3D",
-            "base"
+            "en_base"
         ],
         [
             "main/video/gulag_load.bik",
             74200024,
             "6EF9751E0F4D6EBB",
-            "base"
+            "en_base"
         ],
         [
             "main/video/gulag_securitycam.bik",
@@ -460,13 +523,13 @@
             "main/video/intro_credits_load.bik",
             272830760,
             "2C65C0E6AD9349D3",
-            "base"
+            "en_base"
         ],
         [
             "main/video/invasion_load.bik",
             114628940,
             "F8FB8ED91B8E1C43",
-            "base"
+            "en_base"
         ],
         [
             "main/video/IW_logo.bik",
@@ -478,19 +541,19 @@
             "main/video/legal.bik",
             2464884,
             "6F627B5B10A105A6",
-            "base"
+            "en_base"
         ],
         [
             "main/video/oilrig_load.bik",
             89014396,
             "8B258C05381CE47B",
-            "base"
+            "en_base"
         ],
         [
             "main/video/roadkill_load.bik",
             104050444,
             "E1F200AE318BEBB5",
-            "base"
+            "en_base"
         ],
         [
             "main/video/simplecredits_load.bik",
@@ -646,7 +709,7 @@
             "main/video/trainer_load.bik",
             103515916,
             "93FE07A1C19C3E8B",
-            "base"
+            "en_base"
         ],
         [
             "miles/milesEq.flt",
@@ -2116,577 +2179,2809 @@
             "zone/english/af_caves.ff",
             179522018,
             "CD02B51A4C1D43D8",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/af_chase.ff",
             157892215,
             "788640660311EA5B",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/airport.ff",
             156222060,
             "B839C6D1411D4E6E",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/arcadia.ff",
             148448840,
             "A7E7006D685CC182",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/boneyard.ff",
             140484041,
             "0D2C8FE167A50A76",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/cliffhanger.ff",
             172591534,
             "289DF8B0BE576A89",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/code_post_gfx.ff",
             1009057,
             "8594503924B1380B",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/code_post_gfx_mp.ff",
             172053,
             "DC88E5CE3D27BC54",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/code_pre_gfx.ff",
             3781,
             "C03F1A075F861BF0",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/code_pre_gfx_mp.ff",
             24597,
             "3F01FA44707509B8",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/common.ff",
             113158685,
             "EA0E9180884865F9",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/common_mp.ff",
             53223445,
             "BBDA62515B21C62C",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/contingency.ff",
             144804220,
             "5210F885EEB4E980",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/co_hunted.ff",
             82485837,
             "967129A367A425AD",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/dcburning.ff",
             173473213,
             "88BC9843A3332D7D",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/dcemp.ff",
             139209716,
             "540270C162983C0F",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/dc_whitehouse.ff",
             114378666,
             "7B564793CABBCA6A",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/dlc1_ui_mp.ff",
             24597,
             "1CEF599BA81D61AD",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/dlc2_ui_mp.ff",
             24597,
             "8986C357DC697478",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/ending.ff",
             155763392,
             "42CEAEC2BE0846D0",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/estate.ff",
             131821492,
             "9EA9878A7E1CB7A5",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/favela.ff",
             142759523,
             "9EB442DEE3927E61",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/favela_escape.ff",
             131297831,
             "22A842AB6B6A3542",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/gulag.ff",
             169682972,
             "29946AFB5346B9C0",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/invasion.ff",
             155673923,
             "26E7EE00BED92CF2",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/iw4_credits.ff",
             10338942,
             "43A7B43A19FD6ECF",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_code_post_gfx_mp.ff",
             1032213,
             "4C3C83BB8014629B",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_code_pre_gfx_mp.ff",
             24597,
             "B5E14A9A91D7DD5D",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_common_mp.ff",
             119709717,
             "5A911734BB2DE39B",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_ui_mp.ff",
             352277,
             "CCB179E0DAEE89C8",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_afghan.ff",
             72892437,
             "E997CDCA3302ABF7",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_afghan_load.ff",
             24597,
             "A413C62FD4A6BACA",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_boneyard.ff",
             62300181,
             "8C2A5C2437A5A5BA",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_boneyard_load.ff",
             24597,
             "BF8E3A1D5CA54CA7",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_brecourt.ff",
             53198869,
             "8EE4522DC46124D9",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_brecourt_load.ff",
             24597,
             "FB04060D0FDC85E2",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_checkpoint.ff",
             79495189,
             "916CAFE1A27F35FB",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_checkpoint_load.ff",
             24597,
             "CC16DB97E34094EE",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_derail.ff",
             75890709,
             "A1071D36EE973A1A",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_derail_load.ff",
             24597,
             "16FA21C14A09422D",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_estate.ff",
             84254741,
             "3EB67CB660A38427",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_estate_load.ff",
             24597,
             "BED9EA0B4E9D66D9",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_favela.ff",
             60940309,
             "6B7EE95F7F59F497",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_favela_load.ff",
             24597,
             "0D237A0FA30C2F5C",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_highrise.ff",
             74620949,
             "4189ECEB5EE5FC9D",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_highrise_load.ff",
             24597,
             "F11E465DC2B15B08",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_invasion.ff",
             74432533,
             "FC6CB30996569FA2",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_invasion_load.ff",
             24597,
             "B73A7A7786DDDD60",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_nightshift.ff",
             68870165,
             "DFD25D1B06CE8CBE",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_nightshift_load.ff",
             24597,
             "DA0119BC7A465579",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_quarry.ff",
             81723413,
             "58CC577EBF0E1FE5",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_quarry_load.ff",
             24597,
             "390EF89EF8CC95EF",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_rundown.ff",
             72007701,
             "EB5638E3B0995E0E",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_rundown_load.ff",
             24597,
             "83BD909E7ECFD56C",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_rust.ff",
             51011605,
             "6F33DBC6AD99D93C",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_rust_load.ff",
             24597,
             "9C55C2389588C823",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_subbase.ff",
             65544213,
             "4F4EFE2152AAEDB6",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_subbase_load.ff",
             24597,
             "12F4244E197CF94B",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_terminal.ff",
             70852629,
             "F010B8A44BCDC55F",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_terminal_load.ff",
             24597,
             "BCD35E8A03CE67E2",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_underpass.ff",
             85630997,
             "2975D15998B51398",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_underpass_load.ff",
             24597,
             "4C0FEC619C0B4A28",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/oilrig.ff",
             163634152,
             "CC6EE44F5A680EDF",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch.ff",
             16390,
             "C5EDE36994ABAE99",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_code_pre_gfx.ff",
             1248,
             "2E4736CEB33C027F",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_code_pre_gfx_mp.ff",
             24597,
             "248715F760EA2A09",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_mp.ff",
             229397,
             "DAE3BB9FFC89CEB1",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/roadkill.ff",
             167326476,
             "D970EB24D21A0F9B",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_ac130_co_hunted.ff",
             4977811,
             "5A29460E9B698618",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_assault_oilrig.ff",
             4381633,
             "305DE7D8201BE087",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_bridge.ff",
             116141058,
             "B6BB8963C98F2B40",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_chopper_invasion.ff",
             7368650,
             "E1CDB7B67CB85BAA",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_crossing_so_bridge.ff",
             1233640,
             "E969CB039619E17D",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_defense_invasion.ff",
             4496225,
             "55BC68213B5B4356",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_defuse_favela_escape.ff",
             5670817,
             "D5914CE31EBDA4EA",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_demo_so_bridge.ff",
             3059066,
             "894B5D9745D0FB00",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_download_arcadia.ff",
             4750209,
             "F4753244EF0F7242",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_escape_airport.ff",
             6010716,
             "66338E804E14D7B4",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_forest_contingency.ff",
             4387217,
             "0F15DF0A09A7B9AE",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_ghillies.ff",
             74843213,
             "FA9F5162593CB6B4",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_hidden_so_ghillies.ff",
             4194471,
             "850B1C71D70FF6DE",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_intel_boneyard.ff",
             7155949,
             "A37EC9EAF0DBD667",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_juggernauts_favela.ff",
             10546816,
             "008E88909D9A5D5E",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_killspree_favela.ff",
             5475640,
             "776C8C84DD3F12C2",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_killspree_invasion.ff",
             4975220,
             "D93DA5A075861163",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_killspree_trainer.ff",
             7232032,
             "AABA8DD8F2446257",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_rooftop_contingency.ff",
             5184704,
             "C88D49F581C55E27",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_sabotage_cliffhanger.ff",
             5281774,
             "44EC78FD537624AB",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_showers_gulag.ff",
             4603933,
             "57264E9D21346B72",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_snowrace1_cliffhanger.ff",
             5558652,
             "66F3C1B642466589",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_snowrace2_cliffhanger.ff",
             5584680,
             "5B7BAAB4C49ACB62",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_takeover_estate.ff",
             5273060,
             "EC97FE034D878A8D",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_takeover_oilrig.ff",
             9298928,
             "238160CB1953879E",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/trainer.ff",
             116796309,
             "F9DE1BB970235E7D",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/ui.ff",
             73654,
             "EF8715C8DA8097EC",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/ui_mp.ff",
             24597,
             "99A998A373B81F4E",
-            "base"
+            "en_base"
+        ],
+        [
+            "localization.txt",
+            2826,
+            "4B0D9B50E5C6BC14",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw00.iwd",
+            168200194,
+            "2696BC2BFBB29D08",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw01.iwd",
+            168177133,
+            "A7D5FE034F5F1708",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw02.iwd",
+            168138615,
+            "EAA2FCC8FB036B92",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw03.iwd",
+            168190535,
+            "763CF46049AB25E7",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw04.iwd",
+            168090323,
+            "816D85373B174499",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw05.iwd",
+            168149997,
+            "8FD7D223F5A793DB",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw06.iwd",
+            167870964,
+            "B8394AFDE65ECDCC",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw07.iwd",
+            167858462,
+            "31B5F5A58983C206",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw08.iwd",
+            45673879,
+            "2683F4EAB1806627",
+            "fr_base"
+        ],
+        [
+            "main/video/af_caves_load.bik",
+            99985112,
+            "6C6270D7E8462027",
+            "fr_base"
+        ],
+        [
+            "main/video/af_chase_load.bik",
+            67333768,
+            "187C9C303CC49028",
+            "fr_base"
+        ],
+        [
+            "main/video/airport_load.bik",
+            83715852,
+            "6992F926910044BF",
+            "fr_base"
+        ],
+        [
+            "main/video/arcadia_load.bik",
+            77524700,
+            "F85E330979B8F69E",
+            "fr_base"
+        ],
+        [
+            "main/video/boneyard_load.bik",
+            72634824,
+            "A8A267097EA0B3A1",
+            "fr_base"
+        ],
+        [
+            "main/video/cliffhanger_load.bik",
+            79205288,
+            "D61F1626112FFDE2",
+            "fr_base"
+        ],
+        [
+            "main/video/contingency_load.bik",
+            98884396,
+            "35046D2B1E0FB38D",
+            "fr_base"
+        ],
+        [
+            "main/video/dcemp_load.bik",
+            93050876,
+            "587BD8FAA3FB8C06",
+            "fr_base"
+        ],
+        [
+            "main/video/estate_load.bik",
+            92290272,
+            "F24E0DB7DE7656E1",
+            "fr_base"
+        ],
+        [
+            "main/video/favela_escape_load.bik",
+            112293136,
+            "CF041C85950AB582",
+            "fr_base"
+        ],
+        [
+            "main/video/favela_load.bik",
+            104474216,
+            "E19A4865DE6CC666",
+            "fr_base"
+        ],
+        [
+            "main/video/gulag_load.bik",
+            73790948,
+            "4F6C3D9A61434667",
+            "fr_base"
+        ],
+        [
+            "main/video/intro_credits_load.bik",
+            156025280,
+            "94B0C7AAFC60B346",
+            "fr_base"
+        ],
+        [
+            "main/video/invasion_load.bik",
+            113901728,
+            "9B8042CE23D92D74",
+            "fr_base"
+        ],
+        [
+            "main/video/legal.bik",
+            2465680,
+            "85C9AC2D7B426252",
+            "fr_base"
+        ],
+        [
+            "main/video/oilrig_load.bik",
+            88492764,
+            "8DA0E8064D7BC787",
+            "fr_base"
+        ],
+        [
+            "main/video/roadkill_load.bik",
+            103391932,
+            "0AE624187AB7D083",
+            "fr_base"
+        ],
+        [
+            "main/video/trainer_load.bik",
+            103029080,
+            "68C2E017D0BD8A4C",
+            "fr_base"
+        ],
+        [
+            "zone/french/af_caves.ff",
+            179522393,
+            "BA47BD92D0AB8BF7",
+            "fr_base"
+        ],
+        [
+            "zone/french/af_chase.ff",
+            157528654,
+            "713DE125EDB2D69C",
+            "fr_base"
+        ],
+        [
+            "zone/french/airport.ff",
+            156222374,
+            "8D8AD7C4D9F12522",
+            "fr_base"
+        ],
+        [
+            "zone/french/arcadia.ff",
+            148449640,
+            "E90EC53237569D46",
+            "fr_base"
+        ],
+        [
+            "zone/french/boneyard.ff",
+            140483958,
+            "E46C385B3FAADA93",
+            "fr_base"
+        ],
+        [
+            "zone/french/cliffhanger.ff",
+            172592224,
+            "0B2D575C015BF758",
+            "fr_base"
+        ],
+        [
+            "zone/french/code_post_gfx.ff",
+            1010945,
+            "E53718F97C955C1B",
+            "fr_base"
+        ],
+        [
+            "zone/french/code_post_gfx_mp.ff",
+            172053,
+            "DC88E5CE3D27BC54",
+            "fr_base"
+        ],
+        [
+            "zone/french/code_pre_gfx.ff",
+            3783,
+            "7033A4F40D6C6085",
+            "fr_base"
+        ],
+        [
+            "zone/french/code_pre_gfx_mp.ff",
+            24597,
+            "3F01FA44707509B8",
+            "fr_base"
+        ],
+        [
+            "zone/french/common.ff",
+            113160595,
+            "97F1E30D4DDD6F1C",
+            "fr_base"
+        ],
+        [
+            "zone/french/common_mp.ff",
+            53223445,
+            "BBDA62515B21C62C",
+            "fr_base"
+        ],
+        [
+            "zone/french/contingency.ff",
+            144804233,
+            "A4D5FB55D403EEDF",
+            "fr_base"
+        ],
+        [
+            "zone/french/co_hunted.ff",
+            82486108,
+            "EF79E60EEE27E87E",
+            "fr_base"
+        ],
+        [
+            "zone/french/dcburning.ff",
+            173474133,
+            "C428438A72E22248",
+            "fr_base"
+        ],
+        [
+            "zone/french/dcemp.ff",
+            139211217,
+            "C159AD4844A3D5C3",
+            "fr_base"
+        ],
+        [
+            "zone/french/dc_whitehouse.ff",
+            114412061,
+            "C1F3AE0DBD623261",
+            "fr_base"
+        ],
+        [
+            "zone/french/dlc1_ui_mp.ff",
+            24597,
+            "6714F4574195C121",
+            "fr_base"
+        ],
+        [
+            "zone/french/dlc2_ui_mp.ff",
+            24597,
+            "21B053BF6D69627B",
+            "fr_base"
+        ],
+        [
+            "zone/french/ending.ff",
+            155400867,
+            "9861FBAED51D5CDD",
+            "fr_base"
+        ],
+        [
+            "zone/french/estate.ff",
+            131822214,
+            "69325E39FCB4B033",
+            "fr_base"
+        ],
+        [
+            "zone/french/favela.ff",
+            142760478,
+            "3B0FA970CAA323B0",
+            "fr_base"
+        ],
+        [
+            "zone/french/favela_escape.ff",
+            131298153,
+            "97D9CBD0A42FC8DF",
+            "fr_base"
+        ],
+        [
+            "zone/french/gulag.ff",
+            169683390,
+            "159494FF6D06AF26",
+            "fr_base"
+        ],
+        [
+            "zone/french/invasion.ff",
+            155674282,
+            "2BCD2A24D10CB296",
+            "fr_base"
+        ],
+        [
+            "zone/french/iw4_credits.ff",
+            10339182,
+            "AD4AD022129A166E",
+            "fr_base"
+        ],
+        [
+            "zone/french/localized_code_post_gfx_mp.ff",
+            1040405,
+            "D55B54D724F91BCC",
+            "fr_base"
+        ],
+        [
+            "zone/french/localized_code_pre_gfx_mp.ff",
+            24597,
+            "CD67E6CE5885DABB",
+            "fr_base"
+        ],
+        [
+            "zone/french/localized_common_mp.ff",
+            119709717,
+            "7BE82F5F399D95FE",
+            "fr_base"
+        ],
+        [
+            "zone/french/localized_ui_mp.ff",
+            352277,
+            "B311F7AD84FB2215",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_afghan.ff",
+            72892437,
+            "E997CDCA3302ABF7",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_afghan_load.ff",
+            24597,
+            "A413C62FD4A6BACA",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_boneyard.ff",
+            62300181,
+            "8C2A5C2437A5A5BA",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_boneyard_load.ff",
+            24597,
+            "BF8E3A1D5CA54CA7",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_brecourt.ff",
+            53198869,
+            "8EE4522DC46124D9",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_brecourt_load.ff",
+            24597,
+            "FB04060D0FDC85E2",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_checkpoint.ff",
+            79495189,
+            "916CAFE1A27F35FB",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_checkpoint_load.ff",
+            24597,
+            "CC16DB97E34094EE",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_derail.ff",
+            75890709,
+            "A1071D36EE973A1A",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_derail_load.ff",
+            24597,
+            "16FA21C14A09422D",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_estate.ff",
+            84254741,
+            "3EB67CB660A38427",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_estate_load.ff",
+            24597,
+            "BED9EA0B4E9D66D9",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_favela.ff",
+            60940309,
+            "6B7EE95F7F59F497",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_favela_load.ff",
+            24597,
+            "0D237A0FA30C2F5C",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_highrise.ff",
+            74620949,
+            "4189ECEB5EE5FC9D",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_highrise_load.ff",
+            24597,
+            "F11E465DC2B15B08",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_invasion.ff",
+            74432533,
+            "FC6CB30996569FA2",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_invasion_load.ff",
+            24597,
+            "B73A7A7786DDDD60",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_nightshift.ff",
+            68870165,
+            "DFD25D1B06CE8CBE",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_nightshift_load.ff",
+            24597,
+            "DA0119BC7A465579",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_quarry.ff",
+            81723413,
+            "58CC577EBF0E1FE5",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_quarry_load.ff",
+            24597,
+            "390EF89EF8CC95EF",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_rundown.ff",
+            72007701,
+            "EB5638E3B0995E0E",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_rundown_load.ff",
+            24597,
+            "83BD909E7ECFD56C",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_rust.ff",
+            51011605,
+            "6F33DBC6AD99D93C",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_rust_load.ff",
+            24597,
+            "9C55C2389588C823",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_subbase.ff",
+            65544213,
+            "4F4EFE2152AAEDB6",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_subbase_load.ff",
+            24597,
+            "12F4244E197CF94B",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_terminal.ff",
+            70852629,
+            "F010B8A44BCDC55F",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_terminal_load.ff",
+            24597,
+            "BCD35E8A03CE67E2",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_underpass.ff",
+            85630997,
+            "2975D15998B51398",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_underpass_load.ff",
+            24597,
+            "4C0FEC619C0B4A28",
+            "fr_base"
+        ],
+        [
+            "zone/french/oilrig.ff",
+            163634432,
+            "8C32A2C9EFDBAEFA",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch.ff",
+            16718,
+            "29BF9C914C596055",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_code_pre_gfx.ff",
+            1248,
+            "B5C71576298D7361",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_code_pre_gfx_mp.ff",
+            24597,
+            "74076080592FA4A4",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_mp.ff",
+            229397,
+            "4813647FDCC5852C",
+            "fr_base"
+        ],
+        [
+            "zone/french/roadkill.ff",
+            167263791,
+            "4B99EDC352F78FA3",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_ac130_co_hunted.ff",
+            4978092,
+            "AEB4624EF2D2779D",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_assault_oilrig.ff",
+            4381705,
+            "1D395ABACBAD9362",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_bridge.ff",
+            116141389,
+            "D4215FC6BB76F133",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_chopper_invasion.ff",
+            7368869,
+            "E9631B6236367543",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_crossing_so_bridge.ff",
+            1233650,
+            "2ACEF46B721C17B2",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_defense_invasion.ff",
+            4496464,
+            "7D90FE3FE1071F65",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_defuse_favela_escape.ff",
+            5671063,
+            "238B09F91C55C46A",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_demo_so_bridge.ff",
+            3059103,
+            "D0E9278C7F102596",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_download_arcadia.ff",
+            4750258,
+            "290864CA791CBB6F",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_escape_airport.ff",
+            6010910,
+            "C40B6F4F5425F235",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_forest_contingency.ff",
+            4387213,
+            "0E4776EA0D7788AD",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_ghillies.ff",
+            74843576,
+            "A6545254174B3D36",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_hidden_so_ghillies.ff",
+            4194529,
+            "76ACC3EBD15E6A64",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_intel_boneyard.ff",
+            7156456,
+            "62290F86483DE368",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_juggernauts_favela.ff",
+            10547335,
+            "740B9796A5C2102A",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_killspree_favela.ff",
+            5476075,
+            "3B675341B0727FA3",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_killspree_invasion.ff",
+            4975368,
+            "4111CB7C22D422A7",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_killspree_trainer.ff",
+            7232366,
+            "3AAEE935D3FD7A51",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_rooftop_contingency.ff",
+            5184927,
+            "FDF1869F61A96AAE",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_sabotage_cliffhanger.ff",
+            5282313,
+            "F2935EDD40EBD180",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_showers_gulag.ff",
+            4603925,
+            "D4C580ECD7E7833A",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_snowrace1_cliffhanger.ff",
+            5558682,
+            "E99687AD751AF9BD",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_snowrace2_cliffhanger.ff",
+            5585105,
+            "89E0A16279C236D7",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_takeover_estate.ff",
+            5273585,
+            "A894D467D6E6B0E3",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_takeover_oilrig.ff",
+            9299192,
+            "9340948D9968D60B",
+            "fr_base"
+        ],
+        [
+            "zone/french/trainer.ff",
+            116796373,
+            "688C8F8A16FF3800",
+            "fr_base"
+        ],
+        [
+            "zone/french/ui.ff",
+            73660,
+            "0FD9F4C87D566949",
+            "fr_base"
+        ],
+        [
+            "zone/french/ui_mp.ff",
+            24597,
+            "99A998A373B81F4E",
+            "fr_base"
+        ],
+        [
+            "localization.txt",
+            2738,
+            "B002FF32CD70523F",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw00.iwd",
+            168227989,
+            "2197BE8B4B5E8117",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw01.iwd",
+            168191493,
+            "AB5642253E1454A8",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw02.iwd",
+            168110124,
+            "1F9CA97C941D3C2C",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw03.iwd",
+            168200392,
+            "65BF97CD491C903C",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw04.iwd",
+            168109510,
+            "5C17009F3824EDC8",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw05.iwd",
+            168065160,
+            "15D96730D5B8E48D",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw06.iwd",
+            167902047,
+            "5EC738CBBF6C75CD",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw07.iwd",
+            167676660,
+            "DEF3465CD3B0D9C1",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw08.iwd",
+            65612258,
+            "558971DA68E2D050",
+            "es_base"
+        ],
+        [
+            "main/video/af_caves_load.bik",
+            99984308,
+            "153ACA49AEEE0465",
+            "es_base"
+        ],
+        [
+            "main/video/af_chase_load.bik",
+            67335748,
+            "8C98CC8815EDBEF0",
+            "es_base"
+        ],
+        [
+            "main/video/airport_load.bik",
+            83794988,
+            "384B2F72B237542C",
+            "es_base"
+        ],
+        [
+            "main/video/arcadia_load.bik",
+            77504464,
+            "017D23FA3F46FBD2",
+            "es_base"
+        ],
+        [
+            "main/video/boneyard_load.bik",
+            72764400,
+            "E2351F9ADB119EAE",
+            "es_base"
+        ],
+        [
+            "main/video/cliffhanger_load.bik",
+            79316020,
+            "1C4A572B2A18B4DC",
+            "es_base"
+        ],
+        [
+            "main/video/contingency_load.bik",
+            99010372,
+            "D777322C6FA30FB1",
+            "es_base"
+        ],
+        [
+            "main/video/dcemp_load.bik",
+            93160020,
+            "EA5417F7DF0F5719",
+            "es_base"
+        ],
+        [
+            "main/video/estate_load.bik",
+            92274804,
+            "AEA4BBFAAFA39C2E",
+            "es_base"
+        ],
+        [
+            "main/video/favela_escape_load.bik",
+            112286772,
+            "A4DE74711103BF92",
+            "es_base"
+        ],
+        [
+            "main/video/favela_load.bik",
+            104464192,
+            "35F7EEAF77A3E75D",
+            "es_base"
+        ],
+        [
+            "main/video/gulag_load.bik",
+            73795564,
+            "3F81FB079526E57D",
+            "es_base"
+        ],
+        [
+            "main/video/intro_credits_load.bik",
+            156075204,
+            "BCCFF9BC3B188D65",
+            "es_base"
+        ],
+        [
+            "main/video/invasion_load.bik",
+            113840316,
+            "1006E2F1F4725809",
+            "es_base"
+        ],
+        [
+            "main/video/legal.bik",
+            2490624,
+            "13A2DB04344B8D2F",
+            "es_base"
+        ],
+        [
+            "main/video/oilrig_load.bik",
+            88420800,
+            "E55C9B46FACED37E",
+            "es_base"
+        ],
+        [
+            "main/video/roadkill_load.bik",
+            103315328,
+            "037EB80B18152662",
+            "es_base"
+        ],
+        [
+            "main/video/trainer_load.bik",
+            102971108,
+            "99CEBA7A7ED0900C",
+            "es_base"
+        ],
+        [
+            "zone/spanish/af_caves.ff",
+            179521638,
+            "FBCDCB3624B8BDCA",
+            "es_base"
+        ],
+        [
+            "zone/spanish/af_chase.ff",
+            157528537,
+            "CF19C69EE1F771BC",
+            "es_base"
+        ],
+        [
+            "zone/spanish/airport.ff",
+            156222331,
+            "DD6061AFF1573262",
+            "es_base"
+        ],
+        [
+            "zone/spanish/arcadia.ff",
+            148449363,
+            "5248BC8D5CB92B78",
+            "es_base"
+        ],
+        [
+            "zone/spanish/boneyard.ff",
+            140484041,
+            "DD9D7B861AB1C03F",
+            "es_base"
+        ],
+        [
+            "zone/spanish/cliffhanger.ff",
+            172591893,
+            "2C5214C8A8E3F5EC",
+            "es_base"
+        ],
+        [
+            "zone/spanish/code_post_gfx.ff",
+            1010570,
+            "E711353F97B383CD",
+            "es_base"
+        ],
+        [
+            "zone/spanish/code_post_gfx_mp.ff",
+            172053,
+            "DC88E5CE3D27BC54",
+            "es_base"
+        ],
+        [
+            "zone/spanish/code_pre_gfx.ff",
+            3781,
+            "509542E59E625E3D",
+            "es_base"
+        ],
+        [
+            "zone/spanish/code_pre_gfx_mp.ff",
+            24597,
+            "3F01FA44707509B8",
+            "es_base"
+        ],
+        [
+            "zone/spanish/common.ff",
+            113157272,
+            "429BBEBF86C5F5C2",
+            "es_base"
+        ],
+        [
+            "zone/spanish/common_mp.ff",
+            53223445,
+            "BBDA62515B21C62C",
+            "es_base"
+        ],
+        [
+            "zone/spanish/contingency.ff",
+            144804308,
+            "2B84BF5C6ACBBFE7",
+            "es_base"
+        ],
+        [
+            "zone/spanish/co_hunted.ff",
+            82485925,
+            "D7AEE40067DA8DD5",
+            "es_base"
+        ],
+        [
+            "zone/spanish/dcburning.ff",
+            173474420,
+            "A14C5706E678D4AD",
+            "es_base"
+        ],
+        [
+            "zone/spanish/dcemp.ff",
+            139211014,
+            "0B1704D46052C33D",
+            "es_base"
+        ],
+        [
+            "zone/spanish/dc_whitehouse.ff",
+            114684586,
+            "0B10115B63169ACA",
+            "es_base"
+        ],
+        [
+            "zone/spanish/dlc1_ui_mp.ff",
+            24597,
+            "BC11212A9BD2DD5D",
+            "es_base"
+        ],
+        [
+            "zone/spanish/dlc2_ui_mp.ff",
+            24597,
+            "24352A41FBA80CAA",
+            "es_base"
+        ],
+        [
+            "zone/spanish/ending.ff",
+            155400903,
+            "66DAE50CD5D1CCEA",
+            "es_base"
+        ],
+        [
+            "zone/spanish/estate.ff",
+            131822291,
+            "CDF6678F8BA2DBD3",
+            "es_base"
+        ],
+        [
+            "zone/spanish/favela.ff",
+            142760391,
+            "C5D4B36FE0F950AE",
+            "es_base"
+        ],
+        [
+            "zone/spanish/favela_escape.ff",
+            131298065,
+            "F439C8038F3871AF",
+            "es_base"
+        ],
+        [
+            "zone/spanish/gulag.ff",
+            169683501,
+            "A7481485665B56FA",
+            "es_base"
+        ],
+        [
+            "zone/spanish/invasion.ff",
+            155674121,
+            "F174F227C2027F7A",
+            "es_base"
+        ],
+        [
+            "zone/spanish/iw4_credits.ff",
+            10338942,
+            "97B8D5BFE76E74DA",
+            "es_base"
+        ],
+        [
+            "zone/spanish/localized_code_post_gfx_mp.ff",
+            1040405,
+            "FE1F83D0F51716A1",
+            "es_base"
+        ],
+        [
+            "zone/spanish/localized_code_pre_gfx_mp.ff",
+            24597,
+            "CADF170B94F91F63",
+            "es_base"
+        ],
+        [
+            "zone/spanish/localized_common_mp.ff",
+            119709717,
+            "0BF88B0EBE38B616",
+            "es_base"
+        ],
+        [
+            "zone/spanish/localized_ui_mp.ff",
+            352277,
+            "0CFE6D628E8B8276",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_afghan.ff",
+            72892437,
+            "E997CDCA3302ABF7",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_afghan_load.ff",
+            24597,
+            "A413C62FD4A6BACA",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_boneyard.ff",
+            62300181,
+            "8C2A5C2437A5A5BA",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_boneyard_load.ff",
+            24597,
+            "BF8E3A1D5CA54CA7",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_brecourt.ff",
+            53198869,
+            "8EE4522DC46124D9",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_brecourt_load.ff",
+            24597,
+            "FB04060D0FDC85E2",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_checkpoint.ff",
+            79495189,
+            "916CAFE1A27F35FB",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_checkpoint_load.ff",
+            24597,
+            "CC16DB97E34094EE",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_derail.ff",
+            75890709,
+            "A1071D36EE973A1A",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_derail_load.ff",
+            24597,
+            "16FA21C14A09422D",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_estate.ff",
+            84254741,
+            "3EB67CB660A38427",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_estate_load.ff",
+            24597,
+            "BED9EA0B4E9D66D9",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_favela.ff",
+            60940309,
+            "6B7EE95F7F59F497",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_favela_load.ff",
+            24597,
+            "0D237A0FA30C2F5C",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_highrise.ff",
+            74620949,
+            "4189ECEB5EE5FC9D",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_highrise_load.ff",
+            24597,
+            "F11E465DC2B15B08",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_invasion.ff",
+            74432533,
+            "FC6CB30996569FA2",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_invasion_load.ff",
+            24597,
+            "B73A7A7786DDDD60",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_nightshift.ff",
+            68870165,
+            "DFD25D1B06CE8CBE",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_nightshift_load.ff",
+            24597,
+            "DA0119BC7A465579",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_quarry.ff",
+            81723413,
+            "58CC577EBF0E1FE5",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_quarry_load.ff",
+            24597,
+            "390EF89EF8CC95EF",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_rundown.ff",
+            72007701,
+            "EB5638E3B0995E0E",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_rundown_load.ff",
+            24597,
+            "83BD909E7ECFD56C",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_rust.ff",
+            51011605,
+            "6F33DBC6AD99D93C",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_rust_load.ff",
+            24597,
+            "9C55C2389588C823",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_subbase.ff",
+            65544213,
+            "4F4EFE2152AAEDB6",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_subbase_load.ff",
+            24597,
+            "12F4244E197CF94B",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_terminal.ff",
+            70852629,
+            "F010B8A44BCDC55F",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_terminal_load.ff",
+            24597,
+            "BCD35E8A03CE67E2",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_underpass.ff",
+            85630997,
+            "2975D15998B51398",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_underpass_load.ff",
+            24597,
+            "4C0FEC619C0B4A28",
+            "es_base"
+        ],
+        [
+            "zone/spanish/oilrig.ff",
+            163634629,
+            "22379D35624D0FC9",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch.ff",
+            17041,
+            "B4ADB61B6F80612E",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_code_pre_gfx.ff",
+            1248,
+            "6691D5A7AED3E290",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_code_pre_gfx_mp.ff",
+            24597,
+            "E0EDE8060F912D88",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_mp.ff",
+            229397,
+            "ABE69BAE53BAB02F",
+            "es_base"
+        ],
+        [
+            "zone/spanish/roadkill.ff",
+            166692852,
+            "49186A81ACC228EF",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_ac130_co_hunted.ff",
+            4978066,
+            "819A193D6BD84A51",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_assault_oilrig.ff",
+            4381692,
+            "158604DCB100EB17",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_bridge.ff",
+            116141246,
+            "E13DC85A380ADF6B",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_chopper_invasion.ff",
+            7368858,
+            "5BBCB5B8D076FD12",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_crossing_so_bridge.ff",
+            1233659,
+            "988294DB14987FC3",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_defense_invasion.ff",
+            4496454,
+            "06171EE0DE3E9446",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_defuse_favela_escape.ff",
+            5671015,
+            "2166685CA5370D97",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_demo_so_bridge.ff",
+            3059091,
+            "850738932D3F650E",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_download_arcadia.ff",
+            4750485,
+            "61B1E87E903C2F22",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_escape_airport.ff",
+            6010908,
+            "8A034338428277AC",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_forest_contingency.ff",
+            4387192,
+            "2E9DB01E1DC0D929",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_ghillies.ff",
+            74843524,
+            "0CDC4890767031DA",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_hidden_so_ghillies.ff",
+            4194525,
+            "D90C6C4F4AE3DDB2",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_intel_boneyard.ff",
+            7156346,
+            "4A8977D1DDCE0C41",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_juggernauts_favela.ff",
+            10547243,
+            "7D59E840A52E3A2C",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_killspree_favela.ff",
+            5475837,
+            "659692580438B57F",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_killspree_invasion.ff",
+            4975386,
+            "C6AC83308FC36A60",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_killspree_trainer.ff",
+            7232005,
+            "2DE71B41805552FC",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_rooftop_contingency.ff",
+            5185054,
+            "155BE7BF397BEEE7",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_sabotage_cliffhanger.ff",
+            5282172,
+            "46A88DEBC92E3848",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_showers_gulag.ff",
+            4603908,
+            "2771FFADA1408760",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_snowrace1_cliffhanger.ff",
+            5558638,
+            "9F7E21C22D069BD5",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_snowrace2_cliffhanger.ff",
+            5585293,
+            "E8344440B2AC9E73",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_takeover_estate.ff",
+            5273386,
+            "84225EB747F258EB",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_takeover_oilrig.ff",
+            9299287,
+            "B23E764B2F5EA908",
+            "es_base"
+        ],
+        [
+            "zone/spanish/trainer.ff",
+            116796309,
+            "AF880B534FDCA927",
+            "es_base"
+        ],
+        [
+            "zone/spanish/ui.ff",
+            73660,
+            "92CB97482DAB6B57",
+            "es_base"
+        ],
+        [
+            "zone/spanish/ui_mp.ff",
+            24597,
+            "99A998A373B81F4E",
+            "es_base"
+        ],
+        [
+            "localization.txt",
+            2617,
+            "B8DECAA49FD11B36",
+            "ru_base"
+        ],
+        [
+            "main/localized_russian_iw00.iwd",
+            168105458,
+            "1714895E90BD61BE",
+            "ru_base"
+        ],
+        [
+            "main/localized_russian_iw01.iwd",
+            168076374,
+            "E4542805D1B3EA09",
+            "ru_base"
+        ],
+        [
+            "main/localized_russian_iw02.iwd",
+            168142433,
+            "253D4F6A41EF26B0",
+            "ru_base"
+        ],
+        [
+            "main/localized_russian_iw03.iwd",
+            168141768,
+            "A1DDFD77336EEE24",
+            "ru_base"
+        ],
+        [
+            "main/localized_russian_iw04.iwd",
+            168258474,
+            "0AA73F7B806EE578",
+            "ru_base"
+        ],
+        [
+            "main/localized_russian_iw05.iwd",
+            168038210,
+            "3D5CC8E1F64E4CFF",
+            "ru_base"
+        ],
+        [
+            "main/localized_russian_iw06.iwd",
+            167957307,
+            "D04E09C9D58B379A",
+            "ru_base"
+        ],
+        [
+            "main/localized_russian_iw07.iwd",
+            167863945,
+            "8901E795E8B0C6EA",
+            "ru_base"
+        ],
+        [
+            "main/localized_russian_iw08.iwd",
+            167787583,
+            "ACEF32A129556F4B",
+            "ru_base"
+        ],
+        [
+            "main/video/af_caves_load.bik",
+            99823364,
+            "069C997A43F2D47D",
+            "ru_base"
+        ],
+        [
+            "main/video/af_chase_load.bik",
+            67204908,
+            "C849E8A62D9C505D",
+            "ru_base"
+        ],
+        [
+            "main/video/airport_load.bik",
+            83650612,
+            "4368799EFDECC1DE",
+            "ru_base"
+        ],
+        [
+            "main/video/arcadia_load.bik",
+            77510352,
+            "6CEFD03867952D66",
+            "ru_base"
+        ],
+        [
+            "main/video/boneyard_load.bik",
+            72611328,
+            "87ED6C10255AC1DC",
+            "ru_base"
+        ],
+        [
+            "main/video/cliffhanger_load.bik",
+            79136648,
+            "63BB5AF22927741A",
+            "ru_base"
+        ],
+        [
+            "main/video/contingency_load.bik",
+            98773348,
+            "47A4BC832A09206A",
+            "ru_base"
+        ],
+        [
+            "main/video/dcemp_load.bik",
+            92992036,
+            "75DDFD3AC8D0D464",
+            "ru_base"
+        ],
+        [
+            "main/video/estate_load.bik",
+            92197340,
+            "A155EF077AA6E3BF",
+            "ru_base"
+        ],
+        [
+            "main/video/favela_escape_load.bik",
+            112283408,
+            "CE09DF2341AFACC7",
+            "ru_base"
+        ],
+        [
+            "main/video/favela_load.bik",
+            104425100,
+            "E9AD8F94F1097CE5",
+            "ru_base"
+        ],
+        [
+            "main/video/gulag_load.bik",
+            73785556,
+            "79D6AB15A9B1B26C",
+            "ru_base"
+        ],
+        [
+            "main/video/intro_credits_load.bik",
+            156070272,
+            "1AF83C9ECB11EFDA",
+            "ru_base"
+        ],
+        [
+            "main/video/invasion_load.bik",
+            113819068,
+            "A7333365A8A73257",
+            "ru_base"
+        ],
+        [
+            "main/video/legal.bik",
+            2477064,
+            "325900D24EE4E6BA",
+            "ru_base"
+        ],
+        [
+            "main/video/oilrig_load.bik",
+            88436064,
+            "F0D8947A6A780B8A",
+            "ru_base"
+        ],
+        [
+            "main/video/roadkill_load.bik",
+            103249312,
+            "2B6F24771C886793",
+            "ru_base"
+        ],
+        [
+            "main/video/trainer_load.bik",
+            102924772,
+            "EB7C56E5B763F962",
+            "ru_base"
+        ],
+        [
+            "zone/russian/af_caves.ff",
+            179521844,
+            "FFBB8624B055AEF4",
+            "ru_base"
+        ],
+        [
+            "zone/russian/af_chase.ff",
+            157528585,
+            "9A3579BC97665266",
+            "ru_base"
+        ],
+        [
+            "zone/russian/airport.ff",
+            154222012,
+            "A5CBE7CCEAD1C3C5",
+            "ru_base"
+        ],
+        [
+            "zone/russian/arcadia.ff",
+            148449987,
+            "723E15B242401801",
+            "ru_base"
+        ],
+        [
+            "zone/russian/boneyard.ff",
+            140484613,
+            "07E25D6D89B35FAD",
+            "ru_base"
+        ],
+        [
+            "zone/russian/cliffhanger.ff",
+            172592164,
+            "619B075ACF86E84D",
+            "ru_base"
+        ],
+        [
+            "zone/russian/code_post_gfx.ff",
+            1010395,
+            "B70CE054A4D7C688",
+            "ru_base"
+        ],
+        [
+            "zone/russian/code_post_gfx_mp.ff",
+            172053,
+            "DC88E5CE3D27BC54",
+            "ru_base"
+        ],
+        [
+            "zone/russian/code_pre_gfx.ff",
+            3781,
+            "C1890489BF64F1E9",
+            "ru_base"
+        ],
+        [
+            "zone/russian/code_pre_gfx_mp.ff",
+            24597,
+            "3F01FA44707509B8",
+            "ru_base"
+        ],
+        [
+            "zone/russian/common.ff",
+            113155973,
+            "03FBCFCEA1515AAD",
+            "ru_base"
+        ],
+        [
+            "zone/russian/common_mp.ff",
+            53223445,
+            "BBDA62515B21C62C",
+            "ru_base"
+        ],
+        [
+            "zone/russian/contingency.ff",
+            144804579,
+            "74162FE6E25DCD29",
+            "ru_base"
+        ],
+        [
+            "zone/russian/co_hunted.ff",
+            82486382,
+            "FA6DF5A5B76C7CF2",
+            "ru_base"
+        ],
+        [
+            "zone/russian/dcburning.ff",
+            173474840,
+            "37F9C9F3E57AE56D",
+            "ru_base"
+        ],
+        [
+            "zone/russian/dcemp.ff",
+            139211120,
+            "46F1354CD554F0DD",
+            "ru_base"
+        ],
+        [
+            "zone/russian/dc_whitehouse.ff",
+            114322003,
+            "00B3358E319E389D",
+            "ru_base"
+        ],
+        [
+            "zone/russian/dlc1_ui_mp.ff",
+            24597,
+            "67616B8BEED113B0",
+            "ru_base"
+        ],
+        [
+            "zone/russian/dlc2_ui_mp.ff",
+            24597,
+            "0074C47987B94B4A",
+            "ru_base"
+        ],
+        [
+            "zone/russian/ending.ff",
+            155401257,
+            "37607EDD9DAD39F5",
+            "ru_base"
+        ],
+        [
+            "zone/russian/estate.ff",
+            131822264,
+            "CF421895E3DDC4E2",
+            "ru_base"
+        ],
+        [
+            "zone/russian/favela.ff",
+            142759828,
+            "4A765D99F0A2C5C0",
+            "ru_base"
+        ],
+        [
+            "zone/russian/favela_escape.ff",
+            131297986,
+            "54FA8FE4197936CD",
+            "ru_base"
+        ],
+        [
+            "zone/russian/gulag.ff",
+            169683397,
+            "154C36EDB6484487",
+            "ru_base"
+        ],
+        [
+            "zone/russian/invasion.ff",
+            155674603,
+            "32E56ECA9536F732",
+            "ru_base"
+        ],
+        [
+            "zone/russian/iw4_credits.ff",
+            10339050,
+            "3F572328D34C947F",
+            "ru_base"
+        ],
+        [
+            "zone/russian/localized_code_post_gfx_mp.ff",
+            1040405,
+            "9F6729BAE7406FB0",
+            "ru_base"
+        ],
+        [
+            "zone/russian/localized_code_pre_gfx_mp.ff",
+            24597,
+            "B9C774D23A64FAD2",
+            "ru_base"
+        ],
+        [
+            "zone/russian/localized_common_mp.ff",
+            119709717,
+            "4D417CA6F273BC2F",
+            "ru_base"
+        ],
+        [
+            "zone/russian/localized_ui_mp.ff",
+            352277,
+            "0A006C412668A2D1",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_afghan.ff",
+            72892437,
+            "E997CDCA3302ABF7",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_afghan_load.ff",
+            24597,
+            "A413C62FD4A6BACA",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_boneyard.ff",
+            62300181,
+            "8C2A5C2437A5A5BA",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_boneyard_load.ff",
+            24597,
+            "BF8E3A1D5CA54CA7",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_brecourt.ff",
+            53198869,
+            "8EE4522DC46124D9",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_brecourt_load.ff",
+            24597,
+            "FB04060D0FDC85E2",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_checkpoint.ff",
+            79495189,
+            "916CAFE1A27F35FB",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_checkpoint_load.ff",
+            24597,
+            "CC16DB97E34094EE",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_derail.ff",
+            75890709,
+            "A1071D36EE973A1A",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_derail_load.ff",
+            24597,
+            "16FA21C14A09422D",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_estate.ff",
+            84254741,
+            "3EB67CB660A38427",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_estate_load.ff",
+            24597,
+            "BED9EA0B4E9D66D9",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_favela.ff",
+            60940309,
+            "6B7EE95F7F59F497",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_favela_load.ff",
+            24597,
+            "0D237A0FA30C2F5C",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_highrise.ff",
+            74620949,
+            "4189ECEB5EE5FC9D",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_highrise_load.ff",
+            24597,
+            "F11E465DC2B15B08",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_invasion.ff",
+            74432533,
+            "FC6CB30996569FA2",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_invasion_load.ff",
+            24597,
+            "B73A7A7786DDDD60",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_nightshift.ff",
+            68870165,
+            "DFD25D1B06CE8CBE",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_nightshift_load.ff",
+            24597,
+            "DA0119BC7A465579",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_quarry.ff",
+            81723413,
+            "58CC577EBF0E1FE5",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_quarry_load.ff",
+            24597,
+            "390EF89EF8CC95EF",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_rundown.ff",
+            72007701,
+            "EB5638E3B0995E0E",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_rundown_load.ff",
+            24597,
+            "83BD909E7ECFD56C",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_rust.ff",
+            51011605,
+            "6F33DBC6AD99D93C",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_rust_load.ff",
+            24597,
+            "9C55C2389588C823",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_subbase.ff",
+            65544213,
+            "4F4EFE2152AAEDB6",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_subbase_load.ff",
+            24597,
+            "12F4244E197CF94B",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_terminal.ff",
+            70852629,
+            "F010B8A44BCDC55F",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_terminal_load.ff",
+            24597,
+            "BCD35E8A03CE67E2",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_underpass.ff",
+            85630997,
+            "2975D15998B51398",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_underpass_load.ff",
+            24597,
+            "4C0FEC619C0B4A28",
+            "ru_base"
+        ],
+        [
+            "zone/russian/oilrig.ff",
+            163634538,
+            "C0E6637EF548E0E2",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch.ff",
+            30315,
+            "F8924D7D61B75F26",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_code_pre_gfx.ff",
+            1248,
+            "47B5AE76637F22AE",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_code_pre_gfx_mp.ff",
+            24597,
+            "53239A677ECE1374",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_mp.ff",
+            229397,
+            "BC53FC6590F38F68",
+            "ru_base"
+        ],
+        [
+            "zone/russian/roadkill.ff",
+            166436183,
+            "4DB99589B8F9CBD7",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_ac130_co_hunted.ff",
+            4978033,
+            "1CD1B071B8FDFAA2",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_assault_oilrig.ff",
+            4381743,
+            "69C34EEC67B8748C",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_bridge.ff",
+            116141410,
+            "0FEB9A26B38DCBD2",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_chopper_invasion.ff",
+            7368970,
+            "9B8F6CCAFDA1B20C",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_crossing_so_bridge.ff",
+            1233662,
+            "02EE10DD675A81CB",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_defense_invasion.ff",
+            4496498,
+            "DD7B4E649AAC0EA0",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_defuse_favela_escape.ff",
+            5671070,
+            "DC14B874934C015C",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_demo_so_bridge.ff",
+            3059180,
+            "86B62967A5807C9D",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_download_arcadia.ff",
+            4750524,
+            "1FB62A752F863BCE",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_escape_airport.ff",
+            6010911,
+            "E62D49AD809612D4",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_forest_contingency.ff",
+            4387233,
+            "84BD5D6F1F170F17",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_ghillies.ff",
+            74843576,
+            "5E5B9E61FD5E30C5",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_hidden_so_ghillies.ff",
+            4194558,
+            "3FA072405C2FA74D",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_intel_boneyard.ff",
+            7156495,
+            "337365EECD422AA1",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_juggernauts_favela.ff",
+            10547395,
+            "F3B190331663D5DF",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_killspree_favela.ff",
+            5475881,
+            "DC18D12FA79B738B",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_killspree_invasion.ff",
+            4975422,
+            "5E178042B762FD63",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_killspree_trainer.ff",
+            7232351,
+            "8CB0C1D2520BEB61",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_rooftop_contingency.ff",
+            5184969,
+            "248B4580DCD19F79",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_sabotage_cliffhanger.ff",
+            5282317,
+            "A583EB03D6BA2B05",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_showers_gulag.ff",
+            4603941,
+            "024D87E464A3860A",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_snowrace1_cliffhanger.ff",
+            5558735,
+            "F36EE75325D640EE",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_snowrace2_cliffhanger.ff",
+            5585156,
+            "42B3FB8C556014D2",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_takeover_estate.ff",
+            5273562,
+            "5091DCEB0F6B03E6",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_takeover_oilrig.ff",
+            9299239,
+            "A4C22F11ECD2EEF6",
+            "ru_base"
+        ],
+        [
+            "zone/russian/trainer.ff",
+            116795855,
+            "0AF37C07119E991B",
+            "ru_base"
+        ],
+        [
+            "zone/russian/ui.ff",
+            72349,
+            "7CFBF0D98F479DBC",
+            "ru_base"
+        ],
+        [
+            "zone/russian/ui_mp.ff",
+            24597,
+            "99A998A373B81F4E",
+            "ru_base"
         ]
     ]
 }

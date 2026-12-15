@@ -376,8 +376,8 @@
     ],
     [
         "data/manifests/bo1.json",
-        60839,
-        "DDDC73CAE98BF6870B467338E79DBAD95A11B3F8"
+        110414,
+        "82D92D15C4B14E6F37692D6261CA95FDBA5A64E2"
     ],
     [
         "data/manifests/bo2.json",
@@ -396,23 +396,23 @@
     ],
     [
         "data/manifests/cod1.json",
-        3934,
-        "F66B9A27C150E79AB9DF92BD4441EA093A1E90E2"
+        5438,
+        "3977F193927E3BADF629809FE2A149934171B48C"
     ],
     [
         "data/manifests/cod2.json",
-        8488,
-        "C146545B63589C449D529C2D848F6375FD454BBC"
+        13920,
+        "15F2E10BCF0EF18A76A215E10F21EAD9F7F374DE"
     ],
     [
         "data/manifests/cod4.json",
-        32325,
-        "355548C9DF60462433D79D3A6AF69EF0EE76A561"
+        62389,
+        "E2ED716CD84C5ACE5A7620E0C0EF7AA0F8D0EAFA"
     ],
     [
         "data/manifests/coduo.json",
-        9709,
-        "77B3258CE86FCD0882CFF59FF71E23A8BA7C8521"
+        12230,
+        "CED9BEA23C50B150D47C0E4FA13517C7A9C02878"
     ],
     [
         "data/manifests/ghosts.json",
@@ -431,8 +431,8 @@
     ],
     [
         "data/manifests/mw2.json",
-        62398,
-        "6EDFB8BEC7E2C844C490A56500570E14F7A03624"
+        117534,
+        "5BC771E7782CE01E0C6F0CFFC928B49BD607D089"
     ],
     [
         "data/manifests/mw2r.json",
@@ -441,8 +441,8 @@
     ],
     [
         "data/manifests/mw3.json",
-        79042,
-        "E318F4A610BA0D76D5A6CC87C658811E796D6FEF"
+        152719,
+        "D0A87BF118591FE77C0DC9CCE7CFF6A21D3AE529"
     ],
     [
         "data/manifests/mwr.json",
@@ -451,8 +451,8 @@
     ],
     [
         "data/manifests/waw.json",
-        41650,
-        "90EDE720345D076198A71C0CB557AFA5CAF3036B"
+        85613,
+        "CFEC022AD51676275CE9DD2733048332DBEA19D2"
     ],
     [
         "data/manifests/ww2.json",
@@ -475,6 +475,6 @@
         "9183043800FA74835568F0FC8F9CE2F5CF748DED"
     ],
     {
-        "ManifestHash": "8B89025AE16A8AA3393A54C3302892C1354863DA18167F70BDB16BFA4054C320"
+        "ManifestHash": "B6BA9BAA5908AD7030D8FC2D1FA0FC0F578157049F6AA65A02B8BBB19F7BC1D9"
     }
 ]

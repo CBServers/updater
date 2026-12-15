@@ -1,26 +1,109 @@
 {
-    "ManifestHash": "F7E5544ED4C8A74444E552403A279E884198F5D3B0FC48E5110F9A102DB55265",
-    "components": {
-        "redist": {
-            "displayName": "redist",
-            "show": false,
-            "required": true,
-            "defaultEnabled": true,
-            "totalSize": 100751363
+    "version": 3,
+    "ManifestHash": "55D8620954CBB79DDB4276635C3438FDA5D81BA71019FDE952D3B7249FD7D364",
+    "defaultLanguage": "en",
+    "languages": {
+        "en": {
+            "displayName": "English",
+            "folder": ""
         },
+        "fr": {
+            "displayName": "Français",
+            "folder": "lang/fr"
+        },
+        "es": {
+            "displayName": "Español",
+            "folder": "lang/es"
+        },
+        "ru": {
+            "displayName": "Русский",
+            "folder": "lang/ru"
+        }
+    },
+    "components": {
         "base": {
             "displayName": "Base Game (SP/MP)",
             "show": true,
             "required": true,
             "defaultEnabled": true,
-            "totalSize": 15008589732
+            "totalSize": 7284053169,
+            "hash": "67856C958CE253822D6B97739D21B92AE38A6174841D85A9A2D2B6FB7FF2EAD1"
         },
         "dlc": {
             "displayName": "MP DLC",
             "show": true,
             "required": false,
             "defaultEnabled": true,
-            "totalSize": 3388633758
+            "totalSize": 3336792034,
+            "hash": "07A663CF1E8B4435E183F4102A41572034C0C73724327967B3477ED373DD4B4B"
+        },
+        "redist": {
+            "displayName": "redist",
+            "show": false,
+            "required": true,
+            "defaultEnabled": true,
+            "totalSize": 100751363,
+            "hash": "1C447E3971C1745FB46A5996D2F71C0F60678D670BC0DDA885E51D84BC5392FA"
+        },
+        "en_base": {
+            "displayName": "Base Game (SP/MP) (English)",
+            "language": "en",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 7724536563,
+            "hash": "17EE6AEE37F88652AD75256614982442DFF0A0871F2F2E6D60EDC82E1B770859"
+        },
+        "en_dlc": {
+            "displayName": "MP DLC (English)",
+            "language": "en",
+            "parent": "dlc",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 51841724,
+            "hash": "D3AF16284226CE1CB66E234E06411AB12114686E54FE2BF3976291E80A0D5DCB"
+        },
+        "fr_base": {
+            "displayName": "Base Game (SP/MP) (Français)",
+            "language": "fr",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 7819909282,
+            "hash": "E03C5CB53BDABC7CB2C567A8013CF46B48F664B02DBE1C3D897CC334A7447318"
+        },
+        "es_base": {
+            "displayName": "Base Game (SP/MP) (Español)",
+            "language": "es",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 7798329082,
+            "hash": "DE3922DF2569A26130D680883CC64C7E7BF6DE43E82800ECA8308B8C17F3748C"
+        },
+        "ru_base": {
+            "displayName": "Base Game (SP/MP) (Русский)",
+            "language": "ru",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 7944616974,
+            "hash": "27A6C2D8E473B9CDF21288846F1ECBF8B920BD90E4E062666904C8F4AD18017B"
+        },
+        "ru_dlc": {
+            "displayName": "MP DLC (Русский)",
+            "language": "ru",
+            "parent": "dlc",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 20366239,
+            "hash": "AC20088A58F3B7CCA68D3D558DEB773256D3578420E99409FF09CCFC7FA7C065"
         }
     },
     "files": [
@@ -52,7 +135,7 @@
             "localization.txt",
             2516,
             "81C58A3522F55BE6",
-            "base"
+            "en_base"
         ],
         [
             "logo.bmp",
@@ -304,73 +387,73 @@
             "main/localized_english_iw00.iwd",
             315688048,
             "8400BF45602F4B9D",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw01.iwd",
             315471498,
             "DE2C2541CF2A8347",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw02.iwd",
             315358803,
             "E17AF31D7FD78F48",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw03.iwd",
             231687523,
             "981C9570575EC32C",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw04.iwd",
             22,
             "39B016449C615C45",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw05.iwd",
             19616194,
             "40348B5358053D16",
-            "base"
+            "en_base"
         ],
         [
             "main/localized_english_iw06.iwd",
             22,
             "39B016449C615C45",
-            "dlc"
+            "en_dlc"
         ],
         [
             "main/localized_english_iw07.iwd",
             31549,
             "0E8487D48DCEBE1D",
-            "dlc"
+            "en_dlc"
         ],
         [
             "main/localized_english_iw08.iwd",
             22,
             "39B016449C615C45",
-            "dlc"
+            "en_dlc"
         ],
         [
             "main/localized_english_iw09.iwd",
             19853450,
             "C3FC3939791490FE",
-            "dlc"
+            "en_dlc"
         ],
         [
             "main/localized_english_iw10.iwd",
             22,
             "39B016449C615C45",
-            "dlc"
+            "en_dlc"
         ],
         [
             "main/localized_english_iw11.iwd",
             27718710,
             "CB6ABDE8C8D8B507",
-            "dlc"
+            "en_dlc"
         ],
         [
             "main/localized_german_iw06.iwd",
@@ -406,7 +489,7 @@
             "main/video/castle_load.bik",
             154525060,
             "499EA242446D05BA",
-            "base"
+            "en_base"
         ],
         [
             "main/video/castle_securitycam.bik",
@@ -460,13 +543,13 @@
             "main/video/hamburg_load.bik",
             72772548,
             "597B6213AA58CC78",
-            "base"
+            "en_base"
         ],
         [
             "main/video/hijack_load.bik",
             69537360,
             "ED1990C6EF25B70B",
-            "base"
+            "en_base"
         ],
         [
             "main/video/hijack_map_black.bik",
@@ -520,7 +603,7 @@
             "main/video/london_load.bik",
             74452192,
             "ACBB7265F9B00DA3",
-            "base"
+            "en_base"
         ],
         [
             "main/video/london_posters.bik",
@@ -544,7 +627,7 @@
             "main/video/paris_ac130_load.bik",
             52171264,
             "E37ACCD4EE42CF98",
-            "base"
+            "en_base"
         ],
         [
             "main/video/payback_fade.bik",
@@ -556,19 +639,19 @@
             "main/video/prague_escape_load.bik",
             65617160,
             "03824736AF67BAD2",
-            "base"
+            "en_base"
         ],
         [
             "main/video/prologue_select_load.bik",
             75495476,
             "2AC589FC2ED8EFDF",
-            "base"
+            "en_base"
         ],
         [
             "main/video/rescue_2_load.bik",
             45000308,
             "7DE061A2D142ED0B",
-            "base"
+            "en_base"
         ],
         [
             "main/video/so_assassin_payback_load.bik",
@@ -898,67 +981,67 @@
             "main/video/sp_berlin_load.bik",
             67289236,
             "DD3393F3A21F3604",
-            "base"
+            "en_base"
         ],
         [
             "main/video/sp_dubai_load.bik",
             73428712,
             "75200D8AB4DA8E47",
-            "base"
+            "en_base"
         ],
         [
             "main/video/sp_intro_load.bik",
             65778732,
             "3F26046715999015",
-            "base"
+            "en_base"
         ],
         [
             "main/video/sp_ny_harbor_load.bik",
             79214272,
             "86BF43196F0C89DF",
-            "base"
+            "en_base"
         ],
         [
             "main/video/sp_ny_manhattan_load.bik",
             68230056,
             "921E71C5CF352F8C",
-            "base"
+            "en_base"
         ],
         [
             "main/video/sp_paris_a_load.bik",
             59333416,
             "9000D048F848BDE6",
-            "base"
+            "en_base"
         ],
         [
             "main/video/sp_paris_b_load.bik",
             21925888,
             "09A34E1E76E9BB19",
-            "base"
+            "en_base"
         ],
         [
             "main/video/sp_payback_load.bik",
             73437928,
             "B9F31D3FE8DA8C0E",
-            "base"
+            "en_base"
         ],
         [
             "main/video/sp_prague_load.bik",
             61924420,
             "0D14B2DD0B1E7E15",
-            "base"
+            "en_base"
         ],
         [
             "main/video/sp_warlord_load.bik",
             77388968,
             "1C27BAA71B0B9166",
-            "base"
+            "en_base"
         ],
         [
             "main/video/startup.bik",
             155274888,
             "3540778591F94E39",
-            "base"
+            "en_base"
         ],
         [
             "main/video/uav_fadeIn.bik",
@@ -2032,49 +2115,49 @@
             "zone/dlc/english_so_coop_vlad_ep01.ff",
             6673,
             "FB0D595DDA5FD228",
-            "dlc"
+            "en_dlc"
         ],
         [
             "zone/dlc/english_so_demolition_slava_hunt.ff",
             3986,
             "49B7A794CC743D18",
-            "dlc"
+            "en_dlc"
         ],
         [
             "zone/dlc/english_so_escape_hamburg.ff",
             4714,
             "F666E980BBC29EBC",
-            "dlc"
+            "en_dlc"
         ],
         [
             "zone/dlc/english_so_escape_rescue_2_so.ff",
             1919,
             "BB468A9B140E1C57",
-            "dlc"
+            "en_dlc"
         ],
         [
             "zone/dlc/english_so_infiltrate_intro.ff",
             628,
             "D7D0BBF4755A7ED0",
-            "dlc"
+            "en_dlc"
         ],
         [
             "zone/dlc/english_so_rooftop_dubai_specops.ff",
             3732,
             "6B99A5E34A84FC61",
-            "dlc"
+            "en_dlc"
         ],
         [
             "zone/dlc/english_so_spotlight_castle.ff",
             4506,
             "6E8BCE9530C16F04",
-            "dlc"
+            "en_dlc"
         ],
         [
             "zone/dlc/english_so_support_dam_specops.ff",
             4211791,
             "1B21FBF974EBCFA8",
-            "dlc"
+            "en_dlc"
         ],
         [
             "zone/dlc/mp_aground_ss.ff",
@@ -2464,913 +2547,3883 @@
             "zone/english/berlin.ff",
             99223088,
             "211401FD5FA088E1",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/castle.ff",
             160255330,
             "3F4B612E71651044",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/code_post_gfx.ff",
             1350963,
             "AA8D2EF86DE681EF",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/code_post_gfx_mp.ff",
             237589,
             "16AA77C0104F4942",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/code_pre_gfx.ff",
             4019,
             "A400AB010F53CE22",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/code_pre_gfx_mp.ff",
             24597,
             "6F51BE2362EC86EF",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/common.ff",
             137863180,
             "27B8E7BEC7F7BDEF",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/common_mp.ff",
             49291285,
             "A61798A543E3A85B",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/common_specialops.ff",
             6737577,
             "6B7C146EE86D09EA",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/common_survival.ff",
             67566140,
             "2F48A33B7ADC4931",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/dubai.ff",
             177324493,
             "08024E95D9D0AA27",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/hamburg.ff",
             164816391,
             "46077436165B7CD9",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/hijack.ff",
             199357684,
             "591E9E7776680C8F",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/innocent.ff",
             127551292,
             "1327AC2DB5741D07",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/intro.ff",
             204993393,
             "8C3E4FABD7117225",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_code_post_gfx_mp.ff",
             1261589,
             "8BEC6ACF25AF9174",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_code_pre_gfx_mp.ff",
             24597,
             "4FD338E791D83284",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_common_mp.ff",
             144842773,
             "4E8AFD7014121296",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/localized_ui_mp.ff",
             1884181,
             "E5CD6E9D1A99B02A",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/london.ff",
             155385278,
             "5B3CCAED8E44F33B",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_alpha.ff",
             61972501,
             "A999403EE809E735",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_alpha_load.ff",
             24597,
             "64A38C61023BFB13",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_bootleg.ff",
             69705749,
             "5899F9C93BE8448A",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_bootleg_load.ff",
             24597,
             "0F02C812E4F5DAA5",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_bravo.ff",
             82894869,
             "882E43A0E6392CDD",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_bravo_load.ff",
             24597,
             "3CF0C43B05FA3BBF",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_carbon.ff",
             79765525,
             "2B8E2EE29C25AE2C",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_carbon_load.ff",
             24597,
             "FF0BC3C00D12A67C",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_dome.ff",
             60383253,
             "3B69409460FC4F51",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_dome_load.ff",
             24597,
             "AFF30B28C56D6DF8",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_exchange.ff",
             76619797,
             "50C88FCBB6110FB0",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_exchange_load.ff",
             24597,
             "684A1D7F3C3677BE",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_hardhat.ff",
             63807509,
             "1053F78465692963",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_hardhat_load.ff",
             24597,
             "CB1B557B457DB187",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_interchange.ff",
             102572053,
             "F383174BE09D478C",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_interchange_load.ff",
             24597,
             "4ADFC57209837DEC",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_lambeth.ff",
             62881813,
             "2328367222F5E10F",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_lambeth_load.ff",
             24597,
             "8514BF91A27C254C",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_mogadishu.ff",
             87187477,
             "50C162B83CC52A68",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_mogadishu_load.ff",
             24597,
             "DB09E4365185AD98",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_paris.ff",
             67534869,
             "301119BDC7264983",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_paris_load.ff",
             24597,
             "99107C2EE20ACD89",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_plaza2.ff",
             95928341,
             "760419EA05B75BB3",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_plaza2_load.ff",
             24597,
             "57624E4BA7672FB3",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_radar.ff",
             79872021,
             "A46E65735F3EF5A3",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_radar_load.ff",
             24597,
             "17B3490FE8B77724",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_seatown.ff",
             72417301,
             "79737D047D4BB0DF",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_seatown_load.ff",
             24597,
             "7C3748CE8FA68923",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_underground.ff",
             77463573,
             "254412C6A8433BF2",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_underground_load.ff",
             24597,
             "318C70D360270F79",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_village.ff",
             101990421,
             "75EF67B738B975EC",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/mp_village_load.ff",
             24597,
             "577392DEB7C60BE5",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/ny_harbor.ff",
             194828122,
             "681EBA03D2434E8C",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/ny_manhattan.ff",
             130319406,
             "B67B7889BF1D6E7E",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/paris_a.ff",
             163429519,
             "E86D4FC142E3420B",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/paris_ac130.ff",
             201058485,
             "1E4D43822019D604",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/paris_b.ff",
             194637896,
             "D26CA76773C03638",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch.ff",
             95117,
             "5296D6A2DF43AAE8",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_hamburg.ff",
             2846,
             "3C11EE20640A0E19",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_hijack.ff",
             3573,
             "FB0509132E2FB499",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_innocent.ff",
             2965,
             "6B262E0F94295A5B",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_london.ff",
             25186,
             "FE349130C94F3A22",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_mp.ff",
             737301,
             "9C45E1C1762F1FAF",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_mp_aground_ss.ff",
             24597,
             "03DD4AF1EF239EB4",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_mp_burn_ss.ff",
             24597,
             "1A38814ECE41439A",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_mp_cement.ff",
             24597,
             "EC84E8F728DC345B",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_mp_courtyard_ss.ff",
             24597,
             "6BFB5CDEA3FC986D",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_mp_crosswalk_ss.ff",
             24597,
             "7B557D3DB42AFED3",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_mp_dome.ff",
             24597,
             "AFB618AAB5E13EF5",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_mp_exchange.ff",
             24597,
             "27816F108AFD5E1C",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_mp_hillside_ss.ff",
             24597,
             "BC47CEB435710DDD",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_mp_lambeth.ff",
             24597,
             "F54FE768B7B49E00",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_mp_morningwood.ff",
             24597,
             "ADB9F35F8B78554B",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_mp_paris.ff",
             24597,
             "519D5361C4ACEA5E",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_mp_park.ff",
             24597,
             "6D9B197F16E87D2B",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_mp_qadeem.ff",
             24597,
             "9B52C9B33715C39C",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_mp_radar.ff",
             24597,
             "4232D00558A2C27D",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_mp_restrepo_ss.ff",
             24597,
             "9CDC7DEB174504DE",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_mp_six_ss.ff",
             24597,
             "ECF0B5F7B8634D3F",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_mp_underground.ff",
             24597,
             "4B63F86C5EB9446C",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_mp_village.ff",
             24597,
             "6A4C5429735B8951",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_paris_ac130.ff",
             57468,
             "B3DAFC8FC5563BE6",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_prague_escape.ff",
             7415,
             "D401E56884A60C67",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_rescue_2.ff",
             39,
             "35D86C25DF218FE0",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_so_assassin_payback.ff",
             39,
             "705452BA1F763C77",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_so_escape_hamburg.ff",
             167,
             "F7670731D35C54DA",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_so_ied_berlin.ff",
             39,
             "6F7BE7D4CC86885F",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_so_littlebird_payback.ff",
             132,
             "DA694CACB595BD71",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_so_survival_mp_bootleg.ff",
             838,
             "EE1172BF61997D9B",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_so_survival_mp_cement.ff",
             590,
             "82DDFCE8476C41FA",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_so_survival_mp_dome.ff",
             595,
             "A7F05543D0F94A45",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_so_survival_mp_morningwood.ff",
             626,
             "0031C3BA80A7CCBF",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_so_survival_mp_park.ff",
             737,
             "084A16EB174722D1",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_so_survival_mp_village.ff",
             322,
             "C9BABB961659465D",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_so_zodiac2_ny_harbor.ff",
             834,
             "20A41A4328277E1A",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_specialops.ff",
             119215,
             "51E171391AA3E949",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_sp_berlin.ff",
             288,
             "ADD811037D559FF8",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_sp_intro.ff",
             1187,
             "4BB2716DC05195FF",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_sp_ny_harbor.ff",
             1200,
             "ED50EB9B13F4CA33",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_sp_ny_manhattan.ff",
             410,
             "BAD1A623D0E659E7",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_sp_payback.ff",
             39,
             "5F7298B5F949F3D2",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_sp_warlord.ff",
             139235,
             "3666A60F9A490937",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/patch_survival.ff",
             2122234,
             "D2C825E44ACD8F8D",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/payback.ff",
             173551680,
             "17757CC571541B16",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/prague.ff",
             170413220,
             "547B7B1DD5BEC418",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/prague_escape.ff",
             149825774,
             "621B40E3191FF5ED",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/rescue_2.ff",
             187943730,
             "8D0F3D8119A77C5B",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_assassin_payback.ff",
             11536089,
             "EE946A94BEC1C971",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_assault_rescue_2.ff",
             1308892,
             "E2A46566090FA0A4",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_deltacamp.ff",
             46777345,
             "D3D31CB060DD29BB",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_heliswitch_berlin.ff",
             12490581,
             "3634D1A189470F05",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_ied_berlin.ff",
             22578115,
             "8EDB07ACB7F8C1CD",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_jeep_paris_b.ff",
             9587831,
             "483BB68BB54F713D",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_killspree_paris_a.ff",
             5774639,
             "2D8EAA30F799B685",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_littlebird_payback.ff",
             9299099,
             "F79C7F740D3548C6",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_milehigh_hijack.ff",
             2638893,
             "75F8BDEDFF4CA812",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_nyse_ny_manhattan.ff",
             20043451,
             "14369EAAC881FE1E",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_rescue_hijack.ff",
             15733093,
             "D6F9438FF092C4F8",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_stealth_prague.ff",
             656352,
             "0B36D102E5666BC2",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_stealth_warlord.ff",
             16463053,
             "626A24F58428B6B5",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_survival_mp_alpha.ff",
             765885,
             "F96E7B4D77E62426",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_survival_mp_bootleg.ff",
             798273,
             "558B075D0C238BF7",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_survival_mp_bravo.ff",
             761121,
             "BCB38FD2849E4BAA",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_survival_mp_carbon.ff",
             759024,
             "B0036FBBBDBAB6FE",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_survival_mp_dome.ff",
             759407,
             "95C49F34A510DD10",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_survival_mp_exchange.ff",
             779826,
             "E8F2299CD935751F",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_survival_mp_hardhat.ff",
             772319,
             "CA22A9961A223B24",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_survival_mp_interchange.ff",
             817841,
             "DE391EC7F0294C77",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_survival_mp_lambeth.ff",
             798820,
             "745434269D4A7FF3",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_survival_mp_mogadishu.ff",
             841080,
             "BFF7BA6C2A194436",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_survival_mp_paris.ff",
             777083,
             "B7C9CA325AB55270",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_survival_mp_plaza2.ff",
             772466,
             "B5FA439FE01C18C2",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_survival_mp_radar.ff",
             774618,
             "DBAE08F56DA6A292",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_survival_mp_seatown.ff",
             788765,
             "4F8683877D94E47D",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_survival_mp_underground.ff",
             789894,
             "3338D22268DEC0ED",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_survival_mp_village.ff",
             757539,
             "90247EDE1EFEA571",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_timetrial_london.ff",
             6952124,
             "A965F67A00CCCCEF",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_trainer2_so_deltacamp.ff",
             1610,
             "512A9A675B2D325B",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/so_zodiac2_ny_harbor.ff",
             7200876,
             "5256804D036F5149",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/sp_berlin.ff",
             105617380,
             "0094FB0D5CC71597",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/sp_dubai.ff",
             12498532,
             "99911032361A4AB5",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/sp_intro.ff",
             300,
             "A768E371CBDD5034",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/sp_ny_harbor.ff",
             8562934,
             "0C3A04EA6DC2D711",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/sp_ny_manhattan.ff",
             53419191,
             "E3A5E4501A0717D1",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/sp_paris_a.ff",
             13754741,
             "F63AE9E77E3A25BC",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/sp_paris_b.ff",
             7168173,
             "5270FABA4B8978FD",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/sp_payback.ff",
             20889952,
             "2BC9A3C013F97ED8",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/sp_prague.ff",
             202,
             "04E25A7C7E0655F6",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/sp_warlord.ff",
             58946192,
             "D1AB0AA1419581F5",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/ui.ff",
             351504,
             "D8203DC4631E1C8C",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/ui_mp.ff",
             24597,
             "7D2B33BB8548F406",
-            "base"
+            "en_base"
         ],
         [
             "zone/english/warlord.ff",
             117967095,
             "1BCFB74A107A0AA4",
-            "base"
+            "en_base"
+        ],
+        [
+            "localization.txt",
+            2890,
+            "FE44C8FB75FB3B24",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw00.iwd",
+            315609182,
+            "8145DFF188BF86F3",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw01.iwd",
+            315389459,
+            "90E428092FB24834",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw02.iwd",
+            315374707,
+            "F7D61F9356D17F64",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw03.iwd",
+            315042557,
+            "D5986D5673FD7526",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw04.iwd",
+            43812596,
+            "D3F2FD84364ADD7D",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_iw05.iwd",
+            4636385,
+            "3D7C6C52504D01C3",
+            "fr_base"
+        ],
+        [
+            "main/video/castle_load.bik",
+            153201296,
+            "E02EF8E657F72632",
+            "fr_base"
+        ],
+        [
+            "main/video/hamburg_load.bik",
+            71966352,
+            "2F7A92A590FE14AE",
+            "fr_base"
+        ],
+        [
+            "main/video/hijack_load.bik",
+            68723068,
+            "DF803115C9365D62",
+            "fr_base"
+        ],
+        [
+            "main/video/london_load.bik",
+            73550748,
+            "237C35B1921BCACF",
+            "fr_base"
+        ],
+        [
+            "main/video/paris_ac130_load.bik",
+            51573164,
+            "3F952FAA714675E3",
+            "fr_base"
+        ],
+        [
+            "main/video/prague_escape_load.bik",
+            64898040,
+            "0313AF76958E3E2B",
+            "fr_base"
+        ],
+        [
+            "main/video/prologue_select_load.bik",
+            74999196,
+            "C430D50F6FB6C7A2",
+            "fr_base"
+        ],
+        [
+            "main/video/rescue_2_load.bik",
+            44561488,
+            "C8350F8813B7F8CD",
+            "fr_base"
+        ],
+        [
+            "main/video/sp_berlin_load.bik",
+            66523212,
+            "24511730A0257BE4",
+            "fr_base"
+        ],
+        [
+            "main/video/sp_dubai_load.bik",
+            72554496,
+            "2D025953E76441FE",
+            "fr_base"
+        ],
+        [
+            "main/video/sp_intro_load.bik",
+            65057760,
+            "0DC2D22519B40111",
+            "fr_base"
+        ],
+        [
+            "main/video/sp_ny_harbor_load.bik",
+            78271764,
+            "D0943F874CD65032",
+            "fr_base"
+        ],
+        [
+            "main/video/sp_ny_manhattan_load.bik",
+            67464040,
+            "0236634A6C4D38FF",
+            "fr_base"
+        ],
+        [
+            "main/video/sp_paris_a_load.bik",
+            58678772,
+            "7192CF5B2B5D25F3",
+            "fr_base"
+        ],
+        [
+            "main/video/sp_paris_b_load.bik",
+            20956756,
+            "159D85C9D7EAFC58",
+            "fr_base"
+        ],
+        [
+            "main/video/sp_payback_load.bik",
+            72643792,
+            "8D1302F2D61A0D98",
+            "fr_base"
+        ],
+        [
+            "main/video/sp_prague_load.bik",
+            61204444,
+            "22112656E25E356A",
+            "fr_base"
+        ],
+        [
+            "main/video/sp_warlord_load.bik",
+            76590224,
+            "49311ECFBEE375D0",
+            "fr_base"
+        ],
+        [
+            "main/video/startup.bik",
+            155304704,
+            "D7139A2B1B3849D9",
+            "fr_base"
+        ],
+        [
+            "zone/french/berlin.ff",
+            99223409,
+            "02CDFC462800F819",
+            "fr_base"
+        ],
+        [
+            "zone/french/castle.ff",
+            160248423,
+            "B491777ECF105799",
+            "fr_base"
+        ],
+        [
+            "zone/french/code_post_gfx.ff",
+            1353158,
+            "7D83F7DDDC24CD90",
+            "fr_base"
+        ],
+        [
+            "zone/french/code_post_gfx_mp.ff",
+            237589,
+            "F4C0BC63B028CB92",
+            "fr_base"
+        ],
+        [
+            "zone/french/code_pre_gfx.ff",
+            4012,
+            "07186D643571E394",
+            "fr_base"
+        ],
+        [
+            "zone/french/code_pre_gfx_mp.ff",
+            24597,
+            "0B1455FAB18BAC49",
+            "fr_base"
+        ],
+        [
+            "zone/french/common.ff",
+            137866862,
+            "E00AF56DA08D40B8",
+            "fr_base"
+        ],
+        [
+            "zone/french/common_mp.ff",
+            49291285,
+            "A61798A543E3A85B",
+            "fr_base"
+        ],
+        [
+            "zone/french/common_specialops.ff",
+            6738522,
+            "5730F4051238495D",
+            "fr_base"
+        ],
+        [
+            "zone/french/common_survival.ff",
+            67566637,
+            "B43C5A3407631F6F",
+            "fr_base"
+        ],
+        [
+            "zone/french/dubai.ff",
+            177326433,
+            "0489EB8E231A74F1",
+            "fr_base"
+        ],
+        [
+            "zone/french/hamburg.ff",
+            164816770,
+            "C728DFA44881671D",
+            "fr_base"
+        ],
+        [
+            "zone/french/hijack.ff",
+            199310291,
+            "2F0C62C0533EE270",
+            "fr_base"
+        ],
+        [
+            "zone/french/innocent.ff",
+            127551571,
+            "083856638E49D998",
+            "fr_base"
+        ],
+        [
+            "zone/french/intro.ff",
+            204985016,
+            "A3500815846356C5",
+            "fr_base"
+        ],
+        [
+            "zone/french/localized_code_post_gfx_mp.ff",
+            1261589,
+            "E6FBDE52E84B786C",
+            "fr_base"
+        ],
+        [
+            "zone/french/localized_code_pre_gfx_mp.ff",
+            24597,
+            "9927DDB731F5A77D",
+            "fr_base"
+        ],
+        [
+            "zone/french/localized_common_mp.ff",
+            144842773,
+            "535815515A81A2C2",
+            "fr_base"
+        ],
+        [
+            "zone/french/localized_ui_mp.ff",
+            1859605,
+            "C3A9DB1E50D5C31A",
+            "fr_base"
+        ],
+        [
+            "zone/french/london.ff",
+            155338578,
+            "8BE208FB5B453786",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_alpha.ff",
+            61972501,
+            "A999403EE809E735",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_alpha_load.ff",
+            24597,
+            "64A38C61023BFB13",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_bootleg.ff",
+            69705749,
+            "5899F9C93BE8448A",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_bootleg_load.ff",
+            24597,
+            "0F02C812E4F5DAA5",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_bravo.ff",
+            82894869,
+            "882E43A0E6392CDD",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_bravo_load.ff",
+            24597,
+            "3CF0C43B05FA3BBF",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_carbon.ff",
+            79765525,
+            "2B8E2EE29C25AE2C",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_carbon_load.ff",
+            24597,
+            "FF0BC3C00D12A67C",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_dome.ff",
+            60383253,
+            "3B69409460FC4F51",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_dome_load.ff",
+            24597,
+            "AFF30B28C56D6DF8",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_exchange.ff",
+            76619797,
+            "50C88FCBB6110FB0",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_exchange_load.ff",
+            24597,
+            "684A1D7F3C3677BE",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_hardhat.ff",
+            63807509,
+            "1053F78465692963",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_hardhat_load.ff",
+            24597,
+            "CB1B557B457DB187",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_interchange.ff",
+            102572053,
+            "F383174BE09D478C",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_interchange_load.ff",
+            24597,
+            "4ADFC57209837DEC",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_lambeth.ff",
+            62881813,
+            "2328367222F5E10F",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_lambeth_load.ff",
+            24597,
+            "8514BF91A27C254C",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_mogadishu.ff",
+            87187477,
+            "50C162B83CC52A68",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_mogadishu_load.ff",
+            24597,
+            "DB09E4365185AD98",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_paris.ff",
+            67534869,
+            "301119BDC7264983",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_paris_load.ff",
+            24597,
+            "99107C2EE20ACD89",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_plaza2.ff",
+            95928341,
+            "760419EA05B75BB3",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_plaza2_load.ff",
+            24597,
+            "57624E4BA7672FB3",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_radar.ff",
+            79872021,
+            "A46E65735F3EF5A3",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_radar_load.ff",
+            24597,
+            "17B3490FE8B77724",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_seatown.ff",
+            72417301,
+            "79737D047D4BB0DF",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_seatown_load.ff",
+            24597,
+            "7C3748CE8FA68923",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_underground.ff",
+            77463573,
+            "254412C6A8433BF2",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_underground_load.ff",
+            24597,
+            "318C70D360270F79",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_village.ff",
+            101990421,
+            "75EF67B738B975EC",
+            "fr_base"
+        ],
+        [
+            "zone/french/mp_village_load.ff",
+            24597,
+            "577392DEB7C60BE5",
+            "fr_base"
+        ],
+        [
+            "zone/french/ny_harbor.ff",
+            194786364,
+            "5BB67FE9205A1617",
+            "fr_base"
+        ],
+        [
+            "zone/french/ny_manhattan.ff",
+            130296361,
+            "F00F74F2B3F992C1",
+            "fr_base"
+        ],
+        [
+            "zone/french/paris_a.ff",
+            163423166,
+            "1CB386887D08A195",
+            "fr_base"
+        ],
+        [
+            "zone/french/paris_ac130.ff",
+            201059262,
+            "FC0EB70BD6A9354E",
+            "fr_base"
+        ],
+        [
+            "zone/french/paris_b.ff",
+            194637228,
+            "141ADDF17CAC8E5C",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch.ff",
+            88763,
+            "15BFDB663ED3230B",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_hamburg.ff",
+            2846,
+            "4B063912606403C6",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_hijack.ff",
+            3573,
+            "3BD301334D5603B3",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_innocent.ff",
+            2965,
+            "232B2A0416AF15D8",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_london.ff",
+            25183,
+            "57890D320693F670",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_mp.ff",
+            548885,
+            "4013DD475FB6B3E7",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_mp_dome.ff",
+            24597,
+            "89D7C9DFDFD44130",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_mp_exchange.ff",
+            24597,
+            "855001A844752992",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_mp_lambeth.ff",
+            24597,
+            "DA3DB319C1FCAD0C",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_mp_paris.ff",
+            24597,
+            "031DBF4F0B9F16F9",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_mp_radar.ff",
+            24597,
+            "86F2BCC770F7EACE",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_mp_underground.ff",
+            24597,
+            "D011C0A181574589",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_mp_village.ff",
+            24597,
+            "2E5B1BE805996FD8",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_paris_ac130.ff",
+            57456,
+            "B81AD0FA5CFBFAF6",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_prague_escape.ff",
+            7407,
+            "18E934CD3832530C",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_so_ied_berlin.ff",
+            7441,
+            "54822BE8B592DC78",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_so_littlebird_payback.ff",
+            145,
+            "CA05E3F6BFD12878",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_so_survival_mp_village.ff",
+            322,
+            "0924A076C347FA79",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_so_zodiac2_ny_harbor.ff",
+            910,
+            "19AE0B086096D29F",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_specialops.ff",
+            84169,
+            "8DDCFF8E2BD31535",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_sp_berlin.ff",
+            288,
+            "2585020F5FF904FD",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_sp_intro.ff",
+            1231,
+            "0FE72905E8E4557E",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_sp_ny_harbor.ff",
+            1276,
+            "2AE068EE98F1AF18",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_sp_ny_manhattan.ff",
+            410,
+            "7BFBC5DDC0A9F39F",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_sp_warlord.ff",
+            139235,
+            "F584C4D791B842E1",
+            "fr_base"
+        ],
+        [
+            "zone/french/patch_survival.ff",
+            256204,
+            "C1266D4AB311D248",
+            "fr_base"
+        ],
+        [
+            "zone/french/payback.ff",
+            173551748,
+            "5BA45DACEFC8211C",
+            "fr_base"
+        ],
+        [
+            "zone/french/prague.ff",
+            170413393,
+            "5272767E95BE9530",
+            "fr_base"
+        ],
+        [
+            "zone/french/prague_escape.ff",
+            149827068,
+            "2180F0856549A48C",
+            "fr_base"
+        ],
+        [
+            "zone/french/rescue_2.ff",
+            187945299,
+            "2740B9950AB77C55",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_assassin_payback.ff",
+            11536075,
+            "90A6CF8F87653A02",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_assault_rescue_2.ff",
+            1309474,
+            "5B9E9536E4BA22C1",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_deltacamp.ff",
+            46778405,
+            "629AF08F3F8BD75B",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_heliswitch_berlin.ff",
+            12462615,
+            "0AF9B73A6FC1A6BC",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_ied_berlin.ff",
+            22578323,
+            "12700F1CEE8A3FAE",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_jeep_paris_b.ff",
+            9587879,
+            "479EDD79DDC2B459",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_killspree_paris_a.ff",
+            5774677,
+            "C9D7C23E4912B8BC",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_littlebird_payback.ff",
+            9299330,
+            "D40269709E9DB11C",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_milehigh_hijack.ff",
+            2639090,
+            "EDB9F97B944D6B4B",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_nyse_ny_manhattan.ff",
+            20043551,
+            "AFA50B72605ED99B",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_rescue_hijack.ff",
+            15733184,
+            "49F624596343481F",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_stealth_prague.ff",
+            656498,
+            "14F3B09A765B6D8D",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_stealth_warlord.ff",
+            16463092,
+            "5D7E1CB4E5A5A57D",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_survival_mp_alpha.ff",
+            765880,
+            "6F4A3692689D7270",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_survival_mp_bootleg.ff",
+            798823,
+            "4FB832BE7AA9602A",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_survival_mp_bravo.ff",
+            761110,
+            "F8AC5E3C8EB3804F",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_survival_mp_carbon.ff",
+            759024,
+            "9A0B0AD77B805C6D",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_survival_mp_dome.ff",
+            759409,
+            "3BC0D06EB4831CED",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_survival_mp_exchange.ff",
+            779820,
+            "FF42EB1CF9FF4A89",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_survival_mp_hardhat.ff",
+            772315,
+            "A5B0D7A92AC59C70",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_survival_mp_interchange.ff",
+            817836,
+            "98BC8AF5A70AE22C",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_survival_mp_lambeth.ff",
+            798818,
+            "F70B8B426920E550",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_survival_mp_mogadishu.ff",
+            841078,
+            "C7BD82E9B603C009",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_survival_mp_paris.ff",
+            777078,
+            "0DA58910361EECD2",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_survival_mp_plaza2.ff",
+            772463,
+            "F63DC3140A6015D4",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_survival_mp_radar.ff",
+            774924,
+            "8323B50DCE1B8C0A",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_survival_mp_seatown.ff",
+            788762,
+            "AD8E87CA71383B4C",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_survival_mp_underground.ff",
+            789888,
+            "5EBB0EC055585C87",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_survival_mp_village.ff",
+            757566,
+            "AA565004F460D19F",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_timetrial_london.ff",
+            6952203,
+            "6E7E00015844EA1C",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_trainer2_so_deltacamp.ff",
+            1711,
+            "ACE8A7F3483884B7",
+            "fr_base"
+        ],
+        [
+            "zone/french/so_zodiac2_ny_harbor.ff",
+            7201054,
+            "AE0C671C4F25E8D4",
+            "fr_base"
+        ],
+        [
+            "zone/french/sp_berlin.ff",
+            105616931,
+            "C18922054E749F88",
+            "fr_base"
+        ],
+        [
+            "zone/french/sp_dubai.ff",
+            12498533,
+            "512828C421EA2E72",
+            "fr_base"
+        ],
+        [
+            "zone/french/sp_intro.ff",
+            300,
+            "2ACC0044B59894C9",
+            "fr_base"
+        ],
+        [
+            "zone/french/sp_ny_harbor.ff",
+            8562934,
+            "52C4857E8B26A96D",
+            "fr_base"
+        ],
+        [
+            "zone/french/sp_ny_manhattan.ff",
+            53419235,
+            "B1258A82328F6E36",
+            "fr_base"
+        ],
+        [
+            "zone/french/sp_paris_a.ff",
+            13754983,
+            "957EDE1689D337D7",
+            "fr_base"
+        ],
+        [
+            "zone/french/sp_paris_b.ff",
+            7168173,
+            "8E40C4B90E1589C0",
+            "fr_base"
+        ],
+        [
+            "zone/french/sp_payback.ff",
+            20889923,
+            "800B99A37CC0BDDF",
+            "fr_base"
+        ],
+        [
+            "zone/french/sp_prague.ff",
+            202,
+            "BC1F82304429B68F",
+            "fr_base"
+        ],
+        [
+            "zone/french/sp_warlord.ff",
+            58958066,
+            "AFEB6CCF066F13F1",
+            "fr_base"
+        ],
+        [
+            "zone/french/ui.ff",
+            321707,
+            "CC9EFCDADB6B7076",
+            "fr_base"
+        ],
+        [
+            "zone/french/ui_mp.ff",
+            24597,
+            "570F7ADBC9FD2F4E",
+            "fr_base"
+        ],
+        [
+            "zone/french/warlord.ff",
+            117967533,
+            "75E69CDA97728B44",
+            "fr_base"
+        ],
+        [
+            "localization.txt",
+            2752,
+            "3AFBC1ED728D4873",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw00.iwd",
+            315568325,
+            "F713E03C21734EB2",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw01.iwd",
+            315445515,
+            "20E179ACFBF3A7D2",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw02.iwd",
+            315336468,
+            "F4484AD2BF93C31A",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw03.iwd",
+            315021280,
+            "F3FA4125F4895A2E",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw04.iwd",
+            23704687,
+            "16ED05B9738E97A5",
+            "es_base"
+        ],
+        [
+            "main/localized_spanish_iw05.iwd",
+            4695178,
+            "E7A0870996FADF0B",
+            "es_base"
+        ],
+        [
+            "main/video/castle_load.bik",
+            153327964,
+            "FC06FB78ABE38D33",
+            "es_base"
+        ],
+        [
+            "main/video/hamburg_load.bik",
+            71968424,
+            "7EF95BB044F691E0",
+            "es_base"
+        ],
+        [
+            "main/video/hijack_load.bik",
+            68704508,
+            "3E896713F2B3B00B",
+            "es_base"
+        ],
+        [
+            "main/video/london_load.bik",
+            73496264,
+            "0DA8BF6A3E7AB554",
+            "es_base"
+        ],
+        [
+            "main/video/paris_ac130_load.bik",
+            51535724,
+            "CE84952DB97B0D5F",
+            "es_base"
+        ],
+        [
+            "main/video/prague_escape_load.bik",
+            64879048,
+            "E62EF3E20FBC7FD9",
+            "es_base"
+        ],
+        [
+            "main/video/prologue_select_load.bik",
+            74964728,
+            "B7009A132C095F2D",
+            "es_base"
+        ],
+        [
+            "main/video/rescue_2_load.bik",
+            44537308,
+            "1FAC5C5D16B2BF82",
+            "es_base"
+        ],
+        [
+            "main/video/sp_berlin_load.bik",
+            66536000,
+            "971B8FFE9CD4A148",
+            "es_base"
+        ],
+        [
+            "main/video/sp_dubai_load.bik",
+            72646836,
+            "643E754852B6E1E3",
+            "es_base"
+        ],
+        [
+            "main/video/sp_intro_load.bik",
+            65019960,
+            "6839A5B6F5CA3409",
+            "es_base"
+        ],
+        [
+            "main/video/sp_ny_harbor_load.bik",
+            78188688,
+            "27C3D91052B5B135",
+            "es_base"
+        ],
+        [
+            "main/video/sp_ny_manhattan_load.bik",
+            67402936,
+            "078AC6F69EE5D8CB",
+            "es_base"
+        ],
+        [
+            "main/video/sp_paris_a_load.bik",
+            58671120,
+            "07BFBCA45B5EEB49",
+            "es_base"
+        ],
+        [
+            "main/video/sp_paris_b_load.bik",
+            20991640,
+            "0863ECEF11180360",
+            "es_base"
+        ],
+        [
+            "main/video/sp_payback_load.bik",
+            72602724,
+            "2C5DC3DF1BD99BDB",
+            "es_base"
+        ],
+        [
+            "main/video/sp_prague_load.bik",
+            61200356,
+            "685398D515907775",
+            "es_base"
+        ],
+        [
+            "main/video/sp_warlord_load.bik",
+            76600664,
+            "97663BA9A3271FD1",
+            "es_base"
+        ],
+        [
+            "main/video/startup.bik",
+            155258652,
+            "EEFE6351A28DDB02",
+            "es_base"
+        ],
+        [
+            "zone/spanish/berlin.ff",
+            99223278,
+            "0D48057809330B77",
+            "es_base"
+        ],
+        [
+            "zone/spanish/castle.ff",
+            160226652,
+            "A0619801649C906A",
+            "es_base"
+        ],
+        [
+            "zone/spanish/code_post_gfx.ff",
+            1352259,
+            "38A64BFF452E4690",
+            "es_base"
+        ],
+        [
+            "zone/spanish/code_post_gfx_mp.ff",
+            237589,
+            "F4C0BC63B028CB92",
+            "es_base"
+        ],
+        [
+            "zone/spanish/code_pre_gfx.ff",
+            4015,
+            "EB6E80E764623731",
+            "es_base"
+        ],
+        [
+            "zone/spanish/code_pre_gfx_mp.ff",
+            24597,
+            "0B1455FAB18BAC49",
+            "es_base"
+        ],
+        [
+            "zone/spanish/common.ff",
+            137801086,
+            "EE1918782C253F68",
+            "es_base"
+        ],
+        [
+            "zone/spanish/common_mp.ff",
+            49291285,
+            "A61798A543E3A85B",
+            "es_base"
+        ],
+        [
+            "zone/spanish/common_specialops.ff",
+            6738389,
+            "52B0ED0B6D690942",
+            "es_base"
+        ],
+        [
+            "zone/spanish/common_survival.ff",
+            67566365,
+            "AD1753FBF398213D",
+            "es_base"
+        ],
+        [
+            "zone/spanish/dubai.ff",
+            177335863,
+            "7BF3CA2758ACDEC5",
+            "es_base"
+        ],
+        [
+            "zone/spanish/hamburg.ff",
+            164816390,
+            "FD4CE6A3510FC0AD",
+            "es_base"
+        ],
+        [
+            "zone/spanish/hijack.ff",
+            198294059,
+            "EC0769D16E9BFA90",
+            "es_base"
+        ],
+        [
+            "zone/spanish/innocent.ff",
+            127551219,
+            "FB2DEDD45A5CE52B",
+            "es_base"
+        ],
+        [
+            "zone/spanish/intro.ff",
+            204954610,
+            "2D4407AEA1870B2C",
+            "es_base"
+        ],
+        [
+            "zone/spanish/localized_code_post_gfx_mp.ff",
+            1261589,
+            "E0965DECF7E5C52F",
+            "es_base"
+        ],
+        [
+            "zone/spanish/localized_code_pre_gfx_mp.ff",
+            24597,
+            "C7503D9EDC88B74B",
+            "es_base"
+        ],
+        [
+            "zone/spanish/localized_common_mp.ff",
+            144785429,
+            "15B37B12A871E187",
+            "es_base"
+        ],
+        [
+            "zone/spanish/localized_ui_mp.ff",
+            1859605,
+            "2716F58B94C8EA5C",
+            "es_base"
+        ],
+        [
+            "zone/spanish/london.ff",
+            155345635,
+            "DF2C7E4253F99086",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_alpha.ff",
+            61972501,
+            "A999403EE809E735",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_alpha_load.ff",
+            24597,
+            "64A38C61023BFB13",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_bootleg.ff",
+            69705749,
+            "5899F9C93BE8448A",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_bootleg_load.ff",
+            24597,
+            "0F02C812E4F5DAA5",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_bravo.ff",
+            82894869,
+            "882E43A0E6392CDD",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_bravo_load.ff",
+            24597,
+            "3CF0C43B05FA3BBF",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_carbon.ff",
+            79765525,
+            "2B8E2EE29C25AE2C",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_carbon_load.ff",
+            24597,
+            "FF0BC3C00D12A67C",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_dome.ff",
+            60383253,
+            "3B69409460FC4F51",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_dome_load.ff",
+            24597,
+            "AFF30B28C56D6DF8",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_exchange.ff",
+            76619797,
+            "50C88FCBB6110FB0",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_exchange_load.ff",
+            24597,
+            "684A1D7F3C3677BE",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_hardhat.ff",
+            63807509,
+            "1053F78465692963",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_hardhat_load.ff",
+            24597,
+            "CB1B557B457DB187",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_interchange.ff",
+            102572053,
+            "F383174BE09D478C",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_interchange_load.ff",
+            24597,
+            "4ADFC57209837DEC",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_lambeth.ff",
+            62881813,
+            "2328367222F5E10F",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_lambeth_load.ff",
+            24597,
+            "8514BF91A27C254C",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_mogadishu.ff",
+            87187477,
+            "50C162B83CC52A68",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_mogadishu_load.ff",
+            24597,
+            "DB09E4365185AD98",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_paris.ff",
+            67534869,
+            "301119BDC7264983",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_paris_load.ff",
+            24597,
+            "99107C2EE20ACD89",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_plaza2.ff",
+            95928341,
+            "760419EA05B75BB3",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_plaza2_load.ff",
+            24597,
+            "57624E4BA7672FB3",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_radar.ff",
+            79872021,
+            "A46E65735F3EF5A3",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_radar_load.ff",
+            24597,
+            "17B3490FE8B77724",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_seatown.ff",
+            72417301,
+            "79737D047D4BB0DF",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_seatown_load.ff",
+            24597,
+            "7C3748CE8FA68923",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_underground.ff",
+            77463573,
+            "254412C6A8433BF2",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_underground_load.ff",
+            24597,
+            "318C70D360270F79",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_village.ff",
+            101990421,
+            "75EF67B738B975EC",
+            "es_base"
+        ],
+        [
+            "zone/spanish/mp_village_load.ff",
+            24597,
+            "577392DEB7C60BE5",
+            "es_base"
+        ],
+        [
+            "zone/spanish/ny_harbor.ff",
+            194767969,
+            "6818DB299751FAF5",
+            "es_base"
+        ],
+        [
+            "zone/spanish/ny_manhattan.ff",
+            130260927,
+            "6ED9FC06279572B8",
+            "es_base"
+        ],
+        [
+            "zone/spanish/paris_a.ff",
+            163424326,
+            "AF0A374B08DE3461",
+            "es_base"
+        ],
+        [
+            "zone/spanish/paris_ac130.ff",
+            201058607,
+            "4E67CA7F4FD44860",
+            "es_base"
+        ],
+        [
+            "zone/spanish/paris_b.ff",
+            194633646,
+            "87D4F4A97CEEE17A",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch.ff",
+            88653,
+            "640EC308EB05D55B",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_hamburg.ff",
+            2846,
+            "FA3CE662FFC14ADF",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_hijack.ff",
+            3573,
+            "3BD301334D5603B3",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_innocent.ff",
+            2965,
+            "46E7D0A4D21783BE",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_london.ff",
+            25183,
+            "95662CB0CC57DF6D",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_mp.ff",
+            548885,
+            "CAF292E3F5C039E3",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_mp_dome.ff",
+            24597,
+            "7704780B97FC8D4A",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_mp_exchange.ff",
+            24597,
+            "C4D479F06F146BBC",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_mp_lambeth.ff",
+            24597,
+            "5E59FCF1B7CB0B49",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_mp_paris.ff",
+            24597,
+            "6B1F4FFAD9294121",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_mp_radar.ff",
+            24597,
+            "B4AB3BD007A38728",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_mp_underground.ff",
+            24597,
+            "6A4BA9DEEA290406",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_mp_village.ff",
+            24597,
+            "EB5BEC7DD20CF977",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_paris_ac130.ff",
+            57456,
+            "84561A0334B277BB",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_prague_escape.ff",
+            7404,
+            "E8CC6CF7BD60AF02",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_so_ied_berlin.ff",
+            7441,
+            "72BE08BE20EECF8F",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_so_littlebird_payback.ff",
+            140,
+            "97064E48FDE023E8",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_so_survival_mp_village.ff",
+            322,
+            "5CD969A8A54D9291",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_so_zodiac2_ny_harbor.ff",
+            876,
+            "E515EAF09700870D",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_specialops.ff",
+            84171,
+            "41E9AB28CC16F49A",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_sp_berlin.ff",
+            288,
+            "2585020F5FF904FD",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_sp_intro.ff",
+            1226,
+            "6244D76D3D0ECA8D",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_sp_ny_harbor.ff",
+            1239,
+            "C95927C3444E310C",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_sp_ny_manhattan.ff",
+            410,
+            "7BFBC5DDC0A9F39F",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_sp_warlord.ff",
+            139235,
+            "F584C4D791B842E1",
+            "es_base"
+        ],
+        [
+            "zone/spanish/patch_survival.ff",
+            256152,
+            "FFCCD5ADB42D5A9D",
+            "es_base"
+        ],
+        [
+            "zone/spanish/payback.ff",
+            173551698,
+            "1B43A47E9ABCCC7A",
+            "es_base"
+        ],
+        [
+            "zone/spanish/prague.ff",
+            170413416,
+            "22B10B0167685543",
+            "es_base"
+        ],
+        [
+            "zone/spanish/prague_escape.ff",
+            149826011,
+            "C79C118CB3D05DE6",
+            "es_base"
+        ],
+        [
+            "zone/spanish/rescue_2.ff",
+            187944194,
+            "B19DD93612A7B48F",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_assassin_payback.ff",
+            11536030,
+            "433A93809BF478B3",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_assault_rescue_2.ff",
+            1309333,
+            "D8BB99915F013385",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_deltacamp.ff",
+            46778291,
+            "1BDD1088A1F7E98A",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_heliswitch_berlin.ff",
+            12435828,
+            "73F1101B5628A8C8",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_ied_berlin.ff",
+            22578289,
+            "5C2971BB69006AC4",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_jeep_paris_b.ff",
+            9587857,
+            "EA71ECA96EFBE600",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_killspree_paris_a.ff",
+            5774681,
+            "ABF04DD97C876CAF",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_littlebird_payback.ff",
+            9299248,
+            "C384CFB64C414887",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_milehigh_hijack.ff",
+            2638953,
+            "17A220CC733541C0",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_nyse_ny_manhattan.ff",
+            20043500,
+            "97CE7F141E277D0B",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_rescue_hijack.ff",
+            15733205,
+            "9333AFA91D016327",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_stealth_prague.ff",
+            656509,
+            "99F2C6E4B0080B21",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_stealth_warlord.ff",
+            16463051,
+            "A409BADB587473E8",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_survival_mp_alpha.ff",
+            765880,
+            "6F4A3692689D7270",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_survival_mp_bootleg.ff",
+            798823,
+            "EAAE208696FE8BA6",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_survival_mp_bravo.ff",
+            761110,
+            "F8AC5E3C8EB3804F",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_survival_mp_carbon.ff",
+            759024,
+            "9A0B0AD77B805C6D",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_survival_mp_dome.ff",
+            759409,
+            "2D8B5B90574E3477",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_survival_mp_exchange.ff",
+            779820,
+            "21DBB0FED9904143",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_survival_mp_hardhat.ff",
+            772315,
+            "A5B0D7A92AC59C70",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_survival_mp_interchange.ff",
+            817836,
+            "98BC8AF5A70AE22C",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_survival_mp_lambeth.ff",
+            798818,
+            "59EAFB7D8AA58A39",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_survival_mp_mogadishu.ff",
+            841078,
+            "8F28483015AD36C8",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_survival_mp_paris.ff",
+            777078,
+            "BCD455C38531B7DE",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_survival_mp_plaza2.ff",
+            772463,
+            "2824C9F7785CBF43",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_survival_mp_radar.ff",
+            774924,
+            "C15B90C7CF27D592",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_survival_mp_seatown.ff",
+            788762,
+            "CA61BC020186A667",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_survival_mp_underground.ff",
+            789888,
+            "5EBB0EC055585C87",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_survival_mp_village.ff",
+            757566,
+            "BA97D511751CA661",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_timetrial_london.ff",
+            6952191,
+            "8019A9488BE2E453",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_trainer2_so_deltacamp.ff",
+            1613,
+            "635189917F15AE58",
+            "es_base"
+        ],
+        [
+            "zone/spanish/so_zodiac2_ny_harbor.ff",
+            7200985,
+            "D44F94BADD8F23E8",
+            "es_base"
+        ],
+        [
+            "zone/spanish/sp_berlin.ff",
+            105621657,
+            "AAF580C3245A1A83",
+            "es_base"
+        ],
+        [
+            "zone/spanish/sp_dubai.ff",
+            12498532,
+            "E8F424A2AFC6DBB4",
+            "es_base"
+        ],
+        [
+            "zone/spanish/sp_intro.ff",
+            300,
+            "371FF65B876C3C3C",
+            "es_base"
+        ],
+        [
+            "zone/spanish/sp_ny_harbor.ff",
+            8562934,
+            "8D4B2E7CE13998E2",
+            "es_base"
+        ],
+        [
+            "zone/spanish/sp_ny_manhattan.ff",
+            53419232,
+            "6179237FC34D73B6",
+            "es_base"
+        ],
+        [
+            "zone/spanish/sp_paris_a.ff",
+            13754955,
+            "C8532F7E3267A62B",
+            "es_base"
+        ],
+        [
+            "zone/spanish/sp_paris_b.ff",
+            7168173,
+            "5B2059A564220A75",
+            "es_base"
+        ],
+        [
+            "zone/spanish/sp_payback.ff",
+            20889932,
+            "A842E8BDCC89E507",
+            "es_base"
+        ],
+        [
+            "zone/spanish/sp_prague.ff",
+            202,
+            "7402EE7797E8590B",
+            "es_base"
+        ],
+        [
+            "zone/spanish/sp_warlord.ff",
+            58920571,
+            "57EFB3FF078BD440",
+            "es_base"
+        ],
+        [
+            "zone/spanish/ui.ff",
+            321533,
+            "42BFFC811A3B64F3",
+            "es_base"
+        ],
+        [
+            "zone/spanish/ui_mp.ff",
+            24597,
+            "570F7ADBC9FD2F4E",
+            "es_base"
+        ],
+        [
+            "zone/spanish/warlord.ff",
+            117967784,
+            "A8AB3CEC16A9FB61",
+            "es_base"
+        ],
+        [
+            "localization.txt",
+            2770,
+            "FD74DE03B63E01E1",
+            "ru_base"
+        ],
+        [
+            "main/localized_russian_iw00.iwd",
+            315419196,
+            "D802C014FD0DA2A6",
+            "ru_base"
+        ],
+        [
+            "main/localized_russian_iw01.iwd",
+            315285358,
+            "3EF47F76FE06550A",
+            "ru_base"
+        ],
+        [
+            "main/localized_russian_iw02.iwd",
+            315149452,
+            "3511C6165DA3D222",
+            "ru_base"
+        ],
+        [
+            "main/localized_russian_iw03.iwd",
+            315111845,
+            "5EA71FD28D21E826",
+            "ru_base"
+        ],
+        [
+            "main/localized_russian_iw04.iwd",
+            169242187,
+            "127D69E3E7E821C1",
+            "ru_base"
+        ],
+        [
+            "main/localized_russian_iw05.iwd",
+            795,
+            "6FD6515D7D7D190E",
+            "ru_base"
+        ],
+        [
+            "main/localized_russian_iw06.iwd",
+            20366239,
+            "257E6FAEF689CAD5",
+            "ru_dlc"
+        ],
+        [
+            "main/video/castle_load.bik",
+            153410812,
+            "8CCD0FB1E9439EB9",
+            "ru_base"
+        ],
+        [
+            "main/video/hamburg_load.bik",
+            72048752,
+            "22451514B1BB2ED7",
+            "ru_base"
+        ],
+        [
+            "main/video/hijack_load.bik",
+            68775480,
+            "892B84D084F98FF0",
+            "ru_base"
+        ],
+        [
+            "main/video/london_load.bik",
+            73610204,
+            "A2EF1B6E25C85706",
+            "ru_base"
+        ],
+        [
+            "main/video/paris_ac130_load.bik",
+            51565492,
+            "886F9C02B6F582BB",
+            "ru_base"
+        ],
+        [
+            "main/video/prague_escape_load.bik",
+            64947160,
+            "C688CE1E401AEBBD",
+            "ru_base"
+        ],
+        [
+            "main/video/prologue_select_load.bik",
+            74976804,
+            "74A1B040E6D4E2FA",
+            "ru_base"
+        ],
+        [
+            "main/video/rescue_2_load.bik",
+            44556276,
+            "5F23069DAD1B609C",
+            "ru_base"
+        ],
+        [
+            "main/video/sp_berlin_load.bik",
+            66613952,
+            "394F400C49ACD54D",
+            "ru_base"
+        ],
+        [
+            "main/video/sp_dubai_load.bik",
+            72762072,
+            "7ECA42937519AEA6",
+            "ru_base"
+        ],
+        [
+            "main/video/sp_intro_load.bik",
+            65092516,
+            "27280BCF7B23B69E",
+            "ru_base"
+        ],
+        [
+            "main/video/sp_ny_harbor_load.bik",
+            78244920,
+            "BD80504DD0DF428B",
+            "ru_base"
+        ],
+        [
+            "main/video/sp_ny_manhattan_load.bik",
+            67518320,
+            "C8EFDB94160E3A49",
+            "ru_base"
+        ],
+        [
+            "main/video/sp_paris_a_load.bik",
+            58740040,
+            "8F82C293C6593A5B",
+            "ru_base"
+        ],
+        [
+            "main/video/sp_paris_b_load.bik",
+            22354784,
+            "0E9531271E024BDF",
+            "ru_base"
+        ],
+        [
+            "main/video/sp_payback_load.bik",
+            72699184,
+            "29B282B63C15E187",
+            "ru_base"
+        ],
+        [
+            "main/video/sp_prague_load.bik",
+            61237512,
+            "9BF712F5EACCE6EE",
+            "ru_base"
+        ],
+        [
+            "main/video/sp_warlord_load.bik",
+            76644208,
+            "4F1A1CBA0CC52936",
+            "ru_base"
+        ],
+        [
+            "main/video/startup.bik",
+            155348188,
+            "F88009BB92B10A6B",
+            "ru_base"
+        ],
+        [
+            "zone/russian/berlin.ff",
+            99223803,
+            "8701F2B0F39FA28C",
+            "ru_base"
+        ],
+        [
+            "zone/russian/castle.ff",
+            160368084,
+            "CE95558C4434F7E6",
+            "ru_base"
+        ],
+        [
+            "zone/russian/code_post_gfx.ff",
+            1356414,
+            "890EE719BDA4B76B",
+            "ru_base"
+        ],
+        [
+            "zone/russian/code_post_gfx_mp.ff",
+            237589,
+            "B3DE3AFA62835B3C",
+            "ru_base"
+        ],
+        [
+            "zone/russian/code_pre_gfx.ff",
+            4015,
+            "DB425EAE1A502B02",
+            "ru_base"
+        ],
+        [
+            "zone/russian/code_pre_gfx_mp.ff",
+            24597,
+            "3575C61A1057BD20",
+            "ru_base"
+        ],
+        [
+            "zone/russian/common.ff",
+            137885039,
+            "ECA8A4D20885295B",
+            "ru_base"
+        ],
+        [
+            "zone/russian/common_mp.ff",
+            49291285,
+            "A61798A543E3A85B",
+            "ru_base"
+        ],
+        [
+            "zone/russian/common_specialops.ff",
+            6739492,
+            "9D4967C570BADF9F",
+            "ru_base"
+        ],
+        [
+            "zone/russian/common_survival.ff",
+            67566952,
+            "9B8E53E5D213E419",
+            "ru_base"
+        ],
+        [
+            "zone/russian/dubai.ff",
+            177390212,
+            "0DA9EC14A23614CF",
+            "ru_base"
+        ],
+        [
+            "zone/russian/hamburg.ff",
+            164816385,
+            "2BBE4AFF2FD895FE",
+            "ru_base"
+        ],
+        [
+            "zone/russian/hijack.ff",
+            198515974,
+            "A420EA5652884166",
+            "ru_base"
+        ],
+        [
+            "zone/russian/innocent.ff",
+            127552109,
+            "6431D385488435B5",
+            "ru_base"
+        ],
+        [
+            "zone/russian/intro.ff",
+            205033344,
+            "75100270A6BEA99D",
+            "ru_base"
+        ],
+        [
+            "zone/russian/localized_code_post_gfx_mp.ff",
+            1269781,
+            "4DE30ECE3602F0E3",
+            "ru_base"
+        ],
+        [
+            "zone/russian/localized_code_pre_gfx_mp.ff",
+            24597,
+            "FEB253FCC1CE88D5",
+            "ru_base"
+        ],
+        [
+            "zone/russian/localized_common_mp.ff",
+            144867349,
+            "47359DD1A214D7CE",
+            "ru_base"
+        ],
+        [
+            "zone/russian/localized_ui_mp.ff",
+            1884181,
+            "17254A8B4836856E",
+            "ru_base"
+        ],
+        [
+            "zone/russian/london.ff",
+            155338349,
+            "B656A3136DBE4ED9",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_alpha.ff",
+            61972501,
+            "A999403EE809E735",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_alpha_load.ff",
+            24597,
+            "64A38C61023BFB13",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_bootleg.ff",
+            69705749,
+            "5899F9C93BE8448A",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_bootleg_load.ff",
+            24597,
+            "0F02C812E4F5DAA5",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_bravo.ff",
+            82894869,
+            "882E43A0E6392CDD",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_bravo_load.ff",
+            24597,
+            "3CF0C43B05FA3BBF",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_carbon.ff",
+            79765525,
+            "2B8E2EE29C25AE2C",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_carbon_load.ff",
+            24597,
+            "FF0BC3C00D12A67C",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_dome.ff",
+            60383253,
+            "3B69409460FC4F51",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_dome_load.ff",
+            24597,
+            "AFF30B28C56D6DF8",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_exchange.ff",
+            76619797,
+            "50C88FCBB6110FB0",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_exchange_load.ff",
+            24597,
+            "684A1D7F3C3677BE",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_hardhat.ff",
+            63807509,
+            "1053F78465692963",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_hardhat_load.ff",
+            24597,
+            "CB1B557B457DB187",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_interchange.ff",
+            102572053,
+            "F383174BE09D478C",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_interchange_load.ff",
+            24597,
+            "4ADFC57209837DEC",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_lambeth.ff",
+            62881813,
+            "2328367222F5E10F",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_lambeth_load.ff",
+            24597,
+            "8514BF91A27C254C",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_mogadishu.ff",
+            87187477,
+            "50C162B83CC52A68",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_mogadishu_load.ff",
+            24597,
+            "DB09E4365185AD98",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_paris.ff",
+            67534869,
+            "301119BDC7264983",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_paris_load.ff",
+            24597,
+            "99107C2EE20ACD89",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_plaza2.ff",
+            95928341,
+            "760419EA05B75BB3",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_plaza2_load.ff",
+            24597,
+            "57624E4BA7672FB3",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_radar.ff",
+            79872021,
+            "A46E65735F3EF5A3",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_radar_load.ff",
+            24597,
+            "17B3490FE8B77724",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_seatown.ff",
+            72417301,
+            "79737D047D4BB0DF",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_seatown_load.ff",
+            24597,
+            "7C3748CE8FA68923",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_underground.ff",
+            77463573,
+            "254412C6A8433BF2",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_underground_load.ff",
+            24597,
+            "318C70D360270F79",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_village.ff",
+            101990421,
+            "75EF67B738B975EC",
+            "ru_base"
+        ],
+        [
+            "zone/russian/mp_village_load.ff",
+            24597,
+            "577392DEB7C60BE5",
+            "ru_base"
+        ],
+        [
+            "zone/russian/ny_harbor.ff",
+            194779185,
+            "20C973AC9E65A880",
+            "ru_base"
+        ],
+        [
+            "zone/russian/ny_manhattan.ff",
+            130322972,
+            "E8239DB9266AD239",
+            "ru_base"
+        ],
+        [
+            "zone/russian/paris_a.ff",
+            163422541,
+            "B3571C39975C6658",
+            "ru_base"
+        ],
+        [
+            "zone/russian/paris_ac130.ff",
+            201062191,
+            "C5AB1582A4B7BB98",
+            "ru_base"
+        ],
+        [
+            "zone/russian/paris_b.ff",
+            194633704,
+            "68535B9C9AAF221C",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch.ff",
+            95535,
+            "A9AB05D6F19D3AB6",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_hamburg.ff",
+            2846,
+            "743ABED524EB6E95",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_hijack.ff",
+            3573,
+            "63E9D7B9DBE17888",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_innocent.ff",
+            2965,
+            "20C956DE905F5433",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_london.ff",
+            25186,
+            "66218EC411DA6204",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_mp.ff",
+            737301,
+            "D727AF4030852C01",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_mp_aground_ss.ff",
+            24597,
+            "CB937F9B7162E1A8",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_mp_burn_ss.ff",
+            24597,
+            "0E92753CB81E18AB",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_mp_cement.ff",
+            24597,
+            "74A41FDB2303C34C",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_mp_courtyard_ss.ff",
+            24597,
+            "187C4CC954016109",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_mp_crosswalk_ss.ff",
+            24597,
+            "0C773913CCE9E004",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_mp_dome.ff",
+            24597,
+            "EF4FBCBC95AF43AB",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_mp_exchange.ff",
+            24597,
+            "44AC68E65D495D84",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_mp_hillside_ss.ff",
+            24597,
+            "AE64C136BDA49890",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_mp_lambeth.ff",
+            24597,
+            "7D26BA28B72AFD48",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_mp_morningwood.ff",
+            24597,
+            "7588FB486358447C",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_mp_paris.ff",
+            24597,
+            "1CA7459D5582D568",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_mp_park.ff",
+            24597,
+            "2B54B83DA5F92E5D",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_mp_qadeem.ff",
+            24597,
+            "375B55607ECAA173",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_mp_radar.ff",
+            24597,
+            "B52B4F721FBE163B",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_mp_restrepo_ss.ff",
+            24597,
+            "CAA756490356462F",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_mp_six_ss.ff",
+            24597,
+            "0AB0150AADFEAD6B",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_mp_underground.ff",
+            24597,
+            "E76646618CC3EBA7",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_mp_village.ff",
+            24597,
+            "B9635DAD17D6D184",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_paris_ac130.ff",
+            57468,
+            "F94B1297DB74B3F1",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_prague_escape.ff",
+            7427,
+            "3F041F2AE7338952",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_rescue_2.ff",
+            39,
+            "DA69E9AF845BE788",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_so_assassin_payback.ff",
+            39,
+            "0E20B5DAE403CD80",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_so_escape_hamburg.ff",
+            187,
+            "7E54D291148BD8E9",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_so_ied_berlin.ff",
+            39,
+            "A5D9AE5591359D74",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_so_littlebird_payback.ff",
+            149,
+            "565E69E28391F75C",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_so_survival_mp_bootleg.ff",
+            838,
+            "4093D86189AA91DE",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_so_survival_mp_cement.ff",
+            590,
+            "81F4186F97B10472",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_so_survival_mp_dome.ff",
+            595,
+            "AA7A5F799B666CA2",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_so_survival_mp_morningwood.ff",
+            626,
+            "3759B2D9ADF54355",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_so_survival_mp_park.ff",
+            737,
+            "033EB5A3F685B8D2",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_so_survival_mp_village.ff",
+            322,
+            "4B0FBB5843819AE9",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_so_zodiac2_ny_harbor.ff",
+            984,
+            "062EC0FC55F32247",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_specialops.ff",
+            119219,
+            "8328EE1242B53DE9",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_sp_berlin.ff",
+            288,
+            "2F1854F76FC6F2F5",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_sp_intro.ff",
+            1330,
+            "B5C031FE7646FBA2",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_sp_ny_harbor.ff",
+            1365,
+            "993FA24665883B75",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_sp_ny_manhattan.ff",
+            410,
+            "EBF919C7D9E1E83C",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_sp_payback.ff",
+            39,
+            "A5F6ABCD008407F3",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_sp_warlord.ff",
+            139235,
+            "9E8A4AFA02F344C1",
+            "ru_base"
+        ],
+        [
+            "zone/russian/patch_survival.ff",
+            2122475,
+            "DC78FB7D0546A491",
+            "ru_base"
+        ],
+        [
+            "zone/russian/payback.ff",
+            173552076,
+            "1F64E94C90AF5F25",
+            "ru_base"
+        ],
+        [
+            "zone/russian/prague.ff",
+            170413925,
+            "525E0C505994C726",
+            "ru_base"
+        ],
+        [
+            "zone/russian/prague_escape.ff",
+            149827916,
+            "084777EA86DB8F39",
+            "ru_base"
+        ],
+        [
+            "zone/russian/rescue_2.ff",
+            187945916,
+            "B223010B79D32FCC",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_assassin_payback.ff",
+            11536138,
+            "B477A28A715E0154",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_assault_rescue_2.ff",
+            1309585,
+            "67A0194D145C805B",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_deltacamp.ff",
+            46777546,
+            "9405B6BA50B561C2",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_heliswitch_berlin.ff",
+            12489877,
+            "1A9A4687C0DA441E",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_ied_berlin.ff",
+            22578554,
+            "2F0C2907357458DC",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_jeep_paris_b.ff",
+            9587839,
+            "6B9C9C0E73E4A6E0",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_killspree_paris_a.ff",
+            5774927,
+            "D8BA12930E2D952A",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_littlebird_payback.ff",
+            9299299,
+            "522DCF1F282EDFB4",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_milehigh_hijack.ff",
+            2639125,
+            "0E48AE1530F4FB8F",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_nyse_ny_manhattan.ff",
+            20043687,
+            "2D50895C8C497EAB",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_rescue_hijack.ff",
+            15733266,
+            "E9712F8CE0E853D2",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_stealth_prague.ff",
+            656591,
+            "2BAA9BDE8C2876C1",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_stealth_warlord.ff",
+            16462975,
+            "5A852EBD6AEFD2A1",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_survival_mp_alpha.ff",
+            765648,
+            "5A8A0330A158181A",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_survival_mp_bootleg.ff",
+            798605,
+            "76BF6B4354C8D315",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_survival_mp_bravo.ff",
+            760883,
+            "A8FC878B7783BA83",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_survival_mp_carbon.ff",
+            758791,
+            "4DCF5F845C42A9FA",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_survival_mp_dome.ff",
+            759257,
+            "0AF5E92CFD25A8AD",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_survival_mp_exchange.ff",
+            779577,
+            "FB2DFC1F4CDAF00A",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_survival_mp_hardhat.ff",
+            772067,
+            "538322FBB542446E",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_survival_mp_interchange.ff",
+            817612,
+            "64F05C0E047F28F5",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_survival_mp_lambeth.ff",
+            798582,
+            "5C8EAC5A1DB82AEB",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_survival_mp_mogadishu.ff",
+            840878,
+            "75B6881921FCD042",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_survival_mp_paris.ff",
+            776855,
+            "BD0FD0F46E6B8BBB",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_survival_mp_plaza2.ff",
+            772230,
+            "A479D792D21F0DDF",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_survival_mp_radar.ff",
+            774756,
+            "B574CAABD95CC975",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_survival_mp_seatown.ff",
+            788532,
+            "FF43B1B08CF76D9A",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_survival_mp_underground.ff",
+            789650,
+            "D823B63D886EC2C2",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_survival_mp_village.ff",
+            757337,
+            "9F5FAFBF8A7250AB",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_timetrial_london.ff",
+            6952213,
+            "80B69AAC6DDEBEFB",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_trainer2_so_deltacamp.ff",
+            1675,
+            "0E462EBFB940BE93",
+            "ru_base"
+        ],
+        [
+            "zone/russian/so_zodiac2_ny_harbor.ff",
+            7201126,
+            "7B853CA777EFA842",
+            "ru_base"
+        ],
+        [
+            "zone/russian/sp_berlin.ff",
+            105630061,
+            "2BA2E2368D6C05D8",
+            "ru_base"
+        ],
+        [
+            "zone/russian/sp_dubai.ff",
+            12498533,
+            "B092E08EB07B2CF4",
+            "ru_base"
+        ],
+        [
+            "zone/russian/sp_intro.ff",
+            300,
+            "49CAE3BD377E8811",
+            "ru_base"
+        ],
+        [
+            "zone/russian/sp_ny_harbor.ff",
+            8562934,
+            "8817CF47CEDBD8CA",
+            "ru_base"
+        ],
+        [
+            "zone/russian/sp_ny_manhattan.ff",
+            53419412,
+            "D08A493C72F1F513",
+            "ru_base"
+        ],
+        [
+            "zone/russian/sp_paris_a.ff",
+            13755260,
+            "639D2DCB2E81AB61",
+            "ru_base"
+        ],
+        [
+            "zone/russian/sp_paris_b.ff",
+            7168324,
+            "780AC844EA05E3BA",
+            "ru_base"
+        ],
+        [
+            "zone/russian/sp_payback.ff",
+            20890142,
+            "AF315E3D8C81FB00",
+            "ru_base"
+        ],
+        [
+            "zone/russian/sp_prague.ff",
+            202,
+            "423C9D3D8984F882",
+            "ru_base"
+        ],
+        [
+            "zone/russian/sp_warlord.ff",
+            58927654,
+            "70E3853DE52F9064",
+            "ru_base"
+        ],
+        [
+            "zone/russian/ui.ff",
+            352573,
+            "5E90B31725FFCB3E",
+            "ru_base"
+        ],
+        [
+            "zone/russian/ui_mp.ff",
+            24597,
+            "D54D5E0CE0CD4A71",
+            "ru_base"
+        ],
+        [
+            "zone/russian/warlord.ff",
+            117967866,
+            "D1F00FF217134996",
+            "ru_base"
         ]
     ]
 }
