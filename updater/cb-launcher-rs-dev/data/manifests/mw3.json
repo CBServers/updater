@@ -1,6 +1,6 @@
 {
     "version": 3,
-    "ManifestHash": "55D8620954CBB79DDB4276635C3438FDA5D81BA71019FDE952D3B7249FD7D364",
+    "ManifestHash": "FB91376AC4B04C05ABE49D3A9C5CA4E91F72B256324A00922A3477A1919DC075",
     "defaultLanguage": "en",
     "languages": {
         "en": {
@@ -75,6 +75,16 @@
             "totalSize": 7819909282,
             "hash": "E03C5CB53BDABC7CB2C567A8013CF46B48F664B02DBE1C3D897CC334A7447318"
         },
+        "fr_dlc": {
+            "displayName": "MP DLC (Français)",
+            "language": "fr",
+            "parent": "dlc",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 52356004,
+            "hash": "82BA0B5DB5F28BF4B4B968F60F527D29C5928E18CBC6EE11BF7341AB160F2442"
+        },
         "es_base": {
             "displayName": "Base Game (SP/MP) (Español)",
             "language": "es",
@@ -84,6 +94,16 @@
             "defaultEnabled": false,
             "totalSize": 7798329082,
             "hash": "DE3922DF2569A26130D680883CC64C7E7BF6DE43E82800ECA8308B8C17F3748C"
+        },
+        "es_dlc": {
+            "displayName": "MP DLC (Español)",
+            "language": "es",
+            "parent": "dlc",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 55380947,
+            "hash": "D0E1943B65D5F8693D5A32040A58A6A2726037753C3748EF83C20EF8FBFD2A3C"
         },
         "ru_base": {
             "displayName": "Base Game (SP/MP) (Русский)",
@@ -102,8 +122,8 @@
             "show": false,
             "required": false,
             "defaultEnabled": false,
-            "totalSize": 20366239,
-            "hash": "AC20088A58F3B7CCA68D3D558DEB773256D3578420E99409FF09CCFC7FA7C065"
+            "totalSize": 98559858,
+            "hash": "91B63802630B571348100EFB3B1DF8F23A13BBCAA55DF95D91801F5BE897E01D"
         }
     },
     "files": [
@@ -3498,6 +3518,42 @@
             "fr_base"
         ],
         [
+            "main/localized_french_iw07.iwd",
+            22,
+            "39B016449C615C45",
+            "fr_dlc"
+        ],
+        [
+            "main/localized_french_iw08.iwd",
+            28999,
+            "AB2FCB69AD38FC92",
+            "fr_dlc"
+        ],
+        [
+            "main/localized_french_iw09.iwd",
+            22,
+            "39B016449C615C45",
+            "fr_dlc"
+        ],
+        [
+            "main/localized_french_iw10.iwd",
+            20912479,
+            "459D7797FBE61E12",
+            "fr_dlc"
+        ],
+        [
+            "main/localized_french_iw11.iwd",
+            22,
+            "39B016449C615C45",
+            "fr_dlc"
+        ],
+        [
+            "main/localized_french_iw12.iwd",
+            27174695,
+            "05D18CE181A3F3A8",
+            "fr_dlc"
+        ],
+        [
             "main/video/castle_load.bik",
             153201296,
             "E02EF8E657F72632",
@@ -3610,6 +3666,54 @@
             155304704,
             "D7139A2B1B3849D9",
             "fr_base"
+        ],
+        [
+            "zone/dlc/french_so_coop_vlad_ep01.ff",
+            6902,
+            "C4BB0056E274ED84",
+            "fr_dlc"
+        ],
+        [
+            "zone/dlc/french_so_demolition_slava_hunt.ff",
+            4206,
+            "5FA14F2826EBB246",
+            "fr_dlc"
+        ],
+        [
+            "zone/dlc/french_so_escape_hamburg.ff",
+            4927,
+            "D73266C01D170FC7",
+            "fr_dlc"
+        ],
+        [
+            "zone/dlc/french_so_escape_rescue_2_so.ff",
+            1989,
+            "501D1C02561BB22B",
+            "fr_dlc"
+        ],
+        [
+            "zone/dlc/french_so_infiltrate_intro.ff",
+            675,
+            "47921EB8130189E2",
+            "fr_dlc"
+        ],
+        [
+            "zone/dlc/french_so_rooftop_dubai_specops.ff",
+            3910,
+            "50138277C8BB1DBE",
+            "fr_dlc"
+        ],
+        [
+            "zone/dlc/french_so_spotlight_castle.ff",
+            4733,
+            "0DCDDC73E927505A",
+            "fr_dlc"
+        ],
+        [
+            "zone/dlc/french_so_support_dam_specops.ff",
+            4212423,
+            "F7EAD2F1E203F18E",
+            "fr_dlc"
         ],
         [
             "zone/french/berlin.ff",
@@ -4446,6 +4550,42 @@
             "es_base"
         ],
         [
+            "main/localized_spanish_iw07.iwd",
+            22,
+            "39B016449C615C45",
+            "es_dlc"
+        ],
+        [
+            "main/localized_spanish_iw08.iwd",
+            27877,
+            "2C091D5A2CD5509E",
+            "es_dlc"
+        ],
+        [
+            "main/localized_spanish_iw09.iwd",
+            22,
+            "39B016449C615C45",
+            "es_dlc"
+        ],
+        [
+            "main/localized_spanish_iw10.iwd",
+            21763986,
+            "CC4148ABF7F2DE90",
+            "es_dlc"
+        ],
+        [
+            "main/localized_spanish_iw11.iwd",
+            22,
+            "39B016449C615C45",
+            "es_dlc"
+        ],
+        [
+            "main/localized_spanish_iw12.iwd",
+            29349915,
+            "C5F4F0F1D4022539",
+            "es_dlc"
+        ],
+        [
             "main/video/castle_load.bik",
             153327964,
             "FC06FB78ABE38D33",
@@ -4558,6 +4698,54 @@
             155258652,
             "EEFE6351A28DDB02",
             "es_base"
+        ],
+        [
+            "zone/dlc/spanish_so_coop_vlad_ep01.ff",
+            6843,
+            "2BDCE4F8A2739FC8",
+            "es_dlc"
+        ],
+        [
+            "zone/dlc/spanish_so_demolition_slava_hunt.ff",
+            4107,
+            "09FDDDD4A8CC41C7",
+            "es_dlc"
+        ],
+        [
+            "zone/dlc/spanish_so_escape_hamburg.ff",
+            4865,
+            "A217306D46EE395D",
+            "es_dlc"
+        ],
+        [
+            "zone/dlc/spanish_so_escape_rescue_2_so.ff",
+            1966,
+            "7C3B8A53ECB367DC",
+            "es_dlc"
+        ],
+        [
+            "zone/dlc/spanish_so_infiltrate_intro.ff",
+            671,
+            "1D8FD84FEF34309C",
+            "es_dlc"
+        ],
+        [
+            "zone/dlc/spanish_so_rooftop_dubai_specops.ff",
+            3789,
+            "B8AC1509E5CD29F3",
+            "es_dlc"
+        ],
+        [
+            "zone/dlc/spanish_so_spotlight_castle.ff",
+            4719,
+            "A68E059172327C0A",
+            "es_dlc"
+        ],
+        [
+            "zone/dlc/spanish_so_support_dam_specops.ff",
+            4212143,
+            "21640BE0DC55C82D",
+            "es_dlc"
         ],
         [
             "zone/spanish/berlin.ff",
@@ -5400,6 +5588,42 @@
             "ru_dlc"
         ],
         [
+            "main/localized_russian_iw07.iwd",
+            22,
+            "39B016449C615C45",
+            "ru_dlc"
+        ],
+        [
+            "main/localized_russian_iw08.iwd",
+            19392626,
+            "A2933DBDBE708CAF",
+            "ru_dlc"
+        ],
+        [
+            "main/localized_russian_iw09.iwd",
+            22,
+            "39B016449C615C45",
+            "ru_dlc"
+        ],
+        [
+            "main/localized_russian_iw10.iwd",
+            22208067,
+            "D071F2C30180962A",
+            "ru_dlc"
+        ],
+        [
+            "main/localized_russian_iw11.iwd",
+            22,
+            "39B016449C615C45",
+            "ru_dlc"
+        ],
+        [
+            "main/localized_russian_iw12.iwd",
+            32352225,
+            "EBA13B1F13453C2E",
+            "ru_dlc"
+        ],
+        [
             "main/video/castle_load.bik",
             153410812,
             "8CCD0FB1E9439EB9",
@@ -5512,6 +5736,54 @@
             155348188,
             "F88009BB92B10A6B",
             "ru_base"
+        ],
+        [
+            "zone/dlc/russian_so_coop_vlad_ep01.ff",
+            7017,
+            "1648AA1050E186B3",
+            "ru_dlc"
+        ],
+        [
+            "zone/dlc/russian_so_demolition_slava_hunt.ff",
+            4301,
+            "F99FA40587F788F5",
+            "ru_dlc"
+        ],
+        [
+            "zone/dlc/russian_so_escape_hamburg.ff",
+            4994,
+            "E1BA59E411812B96",
+            "ru_dlc"
+        ],
+        [
+            "zone/dlc/russian_so_escape_rescue_2_so.ff",
+            2003,
+            "EB6122CDEA43F680",
+            "ru_dlc"
+        ],
+        [
+            "zone/dlc/russian_so_infiltrate_intro.ff",
+            701,
+            "B212D383D8A17709",
+            "ru_dlc"
+        ],
+        [
+            "zone/dlc/russian_so_rooftop_dubai_specops.ff",
+            3956,
+            "316B06E578641A06",
+            "ru_dlc"
+        ],
+        [
+            "zone/dlc/russian_so_spotlight_castle.ff",
+            4913,
+            "D08C661CF4BCE466",
+            "ru_dlc"
+        ],
+        [
+            "zone/dlc/russian_so_support_dam_specops.ff",
+            4212750,
+            "B140FBC23215E040",
+            "ru_dlc"
         ],
         [
             "zone/russian/berlin.ff",
