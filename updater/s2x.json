@@ -10,6 +10,11 @@
         "1F6A36E200455B756C548D87175014C97D039C0E"
     ],
     [
+        "data/scripts/mp/zombies/loading_cinematic.gsc",
+        803,
+        "25B7DBAE567D0CE137B63EE04C2E6E08F0A7E609"
+    ],
+    [
         "data/ui_scripts/mp/cod_points/__init__.lua",
         5232,
         "EA193D90BBE135196FAC7BC891DE4C3B8947D93D"
@@ -25,6 +30,11 @@
         "48C29CD2033B059DD95A05838B6BCAB036C222F2"
     ],
     [
+        "data/ui_scripts/mp/custom_match/maps.lua",
+        3788,
+        "12D2F1F587BBAFC1877E1B977C3FEAF40F93B563"
+    ],
+    [
         "data/ui_scripts/mp/custom_match/progression.lua",
         5086,
         "7951C05A5FEEF9FEE509DC78D4E5807A7531739D"
@@ -36,13 +46,23 @@
     ],
     [
         "data/ui_scripts/mp/custom_match/setup.lua",
-        11266,
-        "1557422CC46D67A90FAAC1189782249E556316F5"
+        11826,
+        "E7CAC5A3BF2D53807D7C521CE1DDF6B2D5AE6534"
+    ],
+    [
+        "data/ui_scripts/mp/custom_match/zombies.lua",
+        9006,
+        "B43BA9C5A75422BC7CD30A023D4111FC75C2FBF3"
     ],
     [
         "data/ui_scripts/mp/custom_match/__init__.lua",
-        527,
-        "026C2D5C13D36648560EDD85D42EE1470B6897BD"
+        770,
+        "5579DA1F10A49196576FE95485D6373D5F50DE74"
+    ],
+    [
+        "data/ui_scripts/mp/downloads/__init__.lua",
+        12213,
+        "710BBEE799F7B224F5F7E684809AABFAD3289C70"
     ],
     [
         "data/ui_scripts/mp/find_match/s2x_findgame_menu.lua",
@@ -86,8 +106,8 @@
     ],
     [
         "data/ui_scripts/mp/mods/__init__.lua",
-        9467,
-        "AB52B7872A3EEBA8408CE60DE7EBA2085E7F243C"
+        9523,
+        "D94424065AAAD93210ADCF72104858BE81AF386B"
     ],
     [
         "data/ui_scripts/mp/orders/__init__.lua",
@@ -111,13 +131,13 @@
     ],
     [
         "data/ui_scripts/mp/patches/dedicated_gametype.lua",
-        2304,
-        "FD129657B15823738130B6DE9B03F9057973DFD1"
+        2323,
+        "575CA33BCA58E2E6433D8AE49E8B3CC0BB42B327"
     ],
     [
         "data/ui_scripts/mp/patches/dedicated_lobby.lua",
-        5813,
-        "2DE41B63CDD0D780FBA4107798ECE65BCCAC9CD9"
+        8813,
+        "153E906CF79193B4A0C345648FA216E141A05110"
     ],
     [
         "data/ui_scripts/mp/patches/dedicated_members.lua",
@@ -155,16 +175,26 @@
         "FABA91746DB2FF7FC6BAA7434A2B86E5FC40E067"
     ],
     [
+        "data/ui_scripts/mp/zombies_camos/__init__.lua",
+        4338,
+        "05669CAE53D60F16553B8B1FBE692ECFF1B4D3AF"
+    ],
+    [
         "data/ui_scripts/mp/zombies_progression/__init__.lua",
         2971,
         "9C665600274AE1853400C67AED2D292FCE9DF345"
     ],
     [
+        "data/zone/map_previews.ff",
+        5112,
+        "8336FFFF8A44863B07944535030C38E09F800EAB"
+    ],
+    [
         "s2x.exe",
-        9670144,
-        "0F7B0C68225667A47A180CCCE41813C1944FB6FA"
+        10738176,
+        "796EFDAD7064061312615E081F1DAB72C96C8D31"
     ],
     {
-        "ManifestHash": "FC34616A5DFF4090A5C9B245EF70BEED6908C2CF303DC02AB7D5B28689808CFD"
+        "ManifestHash": "581982AAA61F655AFC873129757E90FABC025EBF608259539A27BDD59398BDA9"
     }
 ]
