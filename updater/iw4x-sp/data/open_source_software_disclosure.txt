@@ -1,0 +1,12 @@
+Open source software disclosure (effective as of October 18, 2023; subject to change)
+
+This list of open-source code (the "list") identifies open source code within this AlterWare client (iw4x-sp), and is intended to be a disclosure of a particular point in time only. Accordingly, you are advised that the List may be updated from time to time.
+
+- discord-rpc MIT
+- GSL MIT
+- libtomcrypt LibTom
+- libtommath LibTom
+- minhook BSD 3-Clause
+- rapidjson MIT
+- udis86 BSD 2-Clause
+- zlib (custom license)

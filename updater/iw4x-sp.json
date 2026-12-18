@@ -1,0 +1,35 @@
+[
+    [
+        "data/CHANGELOG.md",
+        32749,
+        "B1DB06EAD4F851537313E313D06BF5CB75F8C00B"
+    ],
+    [
+        "data/iw4sp.exe",
+        3513944,
+        "1CF28E6BA9C8B32DE8598909E7B1E1AB5DEDC106"
+    ],
+    [
+        "data/motd.txt",
+        436,
+        "74AA37E2DF6DCA3F5900CEFB0466753D0CD8510D"
+    ],
+    [
+        "data/open_source_software_disclosure.txt",
+        501,
+        "743D2EF46A44F219B5D69C408A89305273B7A8CF"
+    ],
+    [
+        "data/README.md",
+        5033,
+        "113F80A841D0ADB208A7EF9E7B78227D15AB0F32"
+    ],
+    [
+        "iw4x-sp.exe",
+        1489408,
+        "1059505A6474144E9C3048E8C9DBC584268843D6"
+    ],
+    {
+        "ManifestHash": "28FB9EF439DF4977055898A1D6D1085883EFECBC106F07614991C360A62BF779"
+    }
+]
