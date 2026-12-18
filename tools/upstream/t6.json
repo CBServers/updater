@@ -1,0 +1,19 @@
+{
+  "fingerprint": "1fe21d4b8ccd",
+  "sources": [
+    {
+      "name": "Rattpak/T6SP-Mod-Release",
+      "kind": "release",
+      "version": "v1.0.0-Beta",
+      "url": "https://github.com/Rattpak/T6SP-Mod-Release/releases/tag/v1.0.0-Beta",
+      "key": "8e68b013f0ea1c5578ae62385c5fe347edca1ce89f1025a5e9d9e67086968b07"
+    },
+    {
+      "name": "plutonium.exe",
+      "kind": "file",
+      "version": "2023-02-23",
+      "url": "https://cdn.plutonium.pw/updater/plutonium.exe",
+      "key": "82cc1a88470ba4e62fc1ac0f1769c2a3e0486383d607798f567189829326f6ca"
+    }
+  ]
+}
