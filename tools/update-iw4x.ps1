@@ -104,9 +104,41 @@ Get-ChildItem -Path $extractPath -Recurse -File | ForEach-Object {
     Copy-Item -Path $_.FullName -Destination $destPath -Force
 }
 
+# The x64 client imports bink2w64.dll, which only IW4x (mm)'s releases ship
+$rawfilesHaveBink = Test-Path -LiteralPath (Join-Path $extractPath "bink2w64.dll")
+
 # Cleanup temp files
 Remove-Item $zipPath -Force
 Remove-Item $extractPath -Recurse -Force
+
+if (-not $rawfilesHaveBink) {
+    Write-Host "Downloading bink2w64.dll from IW4x (mm)..."
+    $mmReleases = Invoke-RestMethod -Uri "https://api.github.com/repos/iw4x-x64/Releases/releases?per_page=10" -Headers $ghHeaders
+    $mmAsset = $mmReleases | Where-Object { -not $_.draft } | ForEach-Object { $_.assets } |
+        Where-Object { $_.name -like "libiw4x-*.zip" } | Select-Object -First 1
+    if (-not $mmAsset) {
+        Write-Host "ERROR: Could not find a libiw4x zip in the iw4x-x64/Releases releases" -ForegroundColor Red
+        if (-not $env:CI) { Read-Host }
+        throw "No libiw4x zip"
+    }
+    $mmZipPath = Join-Path ([System.IO.Path]::GetTempPath()) "iw4x-mm-temp.zip"
+    Invoke-WebRequest -Uri $mmAsset.browser_download_url -OutFile $mmZipPath
+    Add-Type -AssemblyName System.IO.Compression.FileSystem
+    $mmZip = [System.IO.Compression.ZipFile]::OpenRead($mmZipPath)
+    try {
+        $binkEntry = $mmZip.Entries | Where-Object { $_.Name -ieq "bink2w64.dll" } | Select-Object -First 1
+        if (-not $binkEntry) {
+            Write-Host "ERROR: $($mmAsset.name) has no bink2w64.dll" -ForegroundColor Red
+            if (-not $env:CI) { Read-Host }
+            throw "No bink2w64.dll in $($mmAsset.name)"
+        }
+        [System.IO.Compression.ZipFileExtensions]::ExtractToFile($binkEntry, (Join-Path $iw4xDir "bink2w64.dll"), $true)
+    }
+    finally {
+        $mmZip.Dispose()
+        Remove-Item $mmZipPath -Force
+    }
+}
 
 # 4. Download alterware-launcher.exe from its latest release (same source as alt-launchers)
 Write-Host "Downloading alterware-launcher.exe..."
