@@ -19,7 +19,10 @@ on:
           - iw3sp-mod
           - iw3x
           - iw4x
+          - iw4x-sp
+          - iw5-mod
           - project-bo4
+          - t6
       force:
         description: Rebuild even if up to date, already proposed, or on hold
         type: boolean

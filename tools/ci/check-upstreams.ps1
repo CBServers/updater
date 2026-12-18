@@ -46,21 +46,43 @@ function Invoke-WithRetry {
 # Several clients share upstreams (the CoD4x repos, alterware), so fetch each once
 $releaseCache = @{}
 function Get-ReleaseSource {
-    param([string]$Repo)
+    param([string]$Repo, [string[]]$Assets)
     if (-not $releaseCache.ContainsKey($Repo)) {
-        $release = Invoke-WithRetry { Invoke-RestMethod -Uri "https://api.github.com/repos/$Repo/releases/latest" -Headers $ghHeaders }
-        $assets = $release.assets | Sort-Object name | ForEach-Object {
-            if ($_.digest) { "$($_.name)=$($_.digest)" } else { "$($_.name)=$($_.id):$($_.size)" }
-        }
-        $releaseCache[$Repo] = [ordered]@{
-            name    = $Repo
-            kind    = "release"
-            version = $release.tag_name
-            url     = $release.html_url
-            key     = Get-Sha256 ((@($release.tag_name) + $assets) -join "`n")
-        }
+        $releaseCache[$Repo] = Invoke-WithRetry { Invoke-RestMethod -Uri "https://api.github.com/repos/$Repo/releases/latest" -Headers $ghHeaders }
     }
-    $releaseCache[$Repo]
+    $release = $releaseCache[$Repo]
+    # -Assets keys only the assets a client ships, so changes to the others don't rebuild it
+    $picked = @($release.assets | Where-Object { -not $Assets -or $Assets -ccontains $_.name })
+    foreach ($asset in $Assets) {
+        if ($picked.name -cnotcontains $asset) { throw "$Repo $($release.tag_name) has no asset $asset" }
+    }
+    $assetLines = $picked | Sort-Object name | ForEach-Object {
+        if ($_.digest) { "$($_.name)=$($_.digest)" } else { "$($_.name)=$($_.id):$($_.size)" }
+    }
+    [ordered]@{
+        name    = $Repo
+        kind    = "release"
+        version = $release.tag_name
+        url     = $release.html_url
+        key     = Get-Sha256 ((@($release.tag_name) + $assetLines) -join "`n")
+    }
+}
+
+$alterwareFiles = $null
+function Get-AlterWareSource {
+    param([string]$Engine)
+    $url = "https://cdn.alterware.ovh/files.json"
+    if ($null -eq $script:alterwareFiles) {
+        # Cloudflare caches files.json for hours and the update job may hit another edge, so read the origin's copy
+        $script:alterwareFiles = Invoke-WithRetry { Invoke-RestMethod -Uri "${url}?$([guid]::NewGuid().ToString('N'))" }
+    }
+    [string[]]$lines = @($script:alterwareFiles | Where-Object { "$($_.name)".StartsWith("$Engine/", [System.StringComparison]::Ordinal) } | ForEach-Object {
+        "{0}|{1}|{2}" -f $_.name, $_.size, "$($_.hash)".ToUpperInvariant()
+    })
+    if (-not $lines) { throw "AlterWare files.json lists no $Engine/ files" }
+    [Array]::Sort($lines, [System.StringComparer]::Ordinal)
+    $hash = Get-Sha256 ($lines -join "`n")
+    [ordered]@{ name = "alterware $Engine files"; kind = "manifest"; version = $hash.Substring(0, 8); url = $url; key = $hash }
 }
 
 function Get-ManifestSource {
@@ -122,9 +144,16 @@ $clients = [ordered]@{
         Get-ReleaseSource "iw4x/iw4x-client"
         Get-ReleaseSource "iw4x/iw4x-rawfiles"
         Get-ReleaseSource "alterware/alterware-launcher" } }
+    "iw4x-sp" = @{ Script = "update-iw4x-sp.ps1"; Sources = {
+        Get-AlterWareSource "iw4" } }
+    "iw5-mod" = @{ Script = "update-iw5-mod.ps1"; Sources = {
+        Get-AlterWareSource "iw5" } }
     "project-bo4" = @{ Script = "update-project-bo4.ps1"; Sources = {
         Get-ReleaseSource "CBServers/shield-launcher"
         Get-ShieldContentSource } }
+    "t6" = @{ Script = "update-t6.ps1"; Sources = {
+        Get-ReleaseSource "Rattpak/T6SP-Mod-Release" -Assets "t6sp-mod.dll", "T6SP-Mod.exe"
+        Get-FileSource "plutonium.exe" "https://cdn.plutonium.pw/updater/plutonium.exe" } }
 }
 
 $holds = @()
