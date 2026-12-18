@@ -1,0 +1,45 @@
+[
+    [
+        "data/LICENSE",
+        1072,
+        "DA2DB28CC460771F9BEA0F42CAE4505E529558F3"
+    ],
+    [
+        "data/open_source_software_disclosure.txt",
+        647,
+        "248F361E5B006A551D4E12172B68B711DFAFE4D7"
+    ],
+    [
+        "iw5-mod.exe",
+        6566912,
+        "FE9329045467F3B4746690951D24A675A0714F65"
+    ],
+    [
+        "iw5mp_server.exe",
+        4077480,
+        "79FF1F09058EA5B55BBCDDCD67F31B7AB7517C6C"
+    ],
+    [
+        "raw/maps/mp/gametypes/_dev.gsc",
+        90424,
+        "15BDC42FBC85D406D9F519850DAED055993D6C44"
+    ],
+    [
+        "raw/maps/mp/gametypes/_gamelogic.gsc",
+        79096,
+        "9A9D27067423D4C1E4AE2AF6AEA938A2E9BC958B"
+    ],
+    [
+        "raw/scripts/mp/_patches.gsc",
+        9848,
+        "867A6B414F5C7453A7C34CF928FDB786B46082AB"
+    ],
+    [
+        "raw/scripts/sp/_cp.gsc",
+        215,
+        "040726E3E2F7AF6567BEFC2AA04D9651C380CBB0"
+    ],
+    {
+        "ManifestHash": "1A05502E53A8F45F5588E1B643FC564E4668920E5EA8DC71BB268F3407F096DE"
+    }
+]

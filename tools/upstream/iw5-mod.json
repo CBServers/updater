@@ -1,0 +1,12 @@
+{
+  "fingerprint": "80e5aa9790c4",
+  "sources": [
+    {
+      "name": "alterware iw5 files",
+      "kind": "manifest",
+      "version": "033b772a",
+      "url": "https://cdn.alterware.ovh/files.json",
+      "key": "033b772a9dff24adcaa51ab4b83f2b2e1268be71c3620cded7f75e33ff13d458"
+    }
+  ]
+}
