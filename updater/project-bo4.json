@@ -531,8 +531,8 @@
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/MiscSettings.luac",
-        13350,
-        "14756023BDFF46C7C73CC8DEA63884011C0348A4"
+        13806,
+        "A8084CE561992F4E233B0CD00D12E1BD086E317B"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/MiscSettings.luacallstackdb",
@@ -541,8 +541,8 @@
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/ModManager.luac",
-        59506,
-        "4B06C22E1FC43684704546F5DD321782566CC11F"
+        60462,
+        "5B3405E87DAE300DD4C1478AD45BEE3E8C233D4A"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/ModManager.luacallstackdb",
@@ -1786,8 +1786,8 @@
     ],
     [
         "project-bo4/internals/T8ShieldSupport/metadata.json",
-        107619,
-        "F6A46DF6D74BA3500AC53FAB52E194992E063531"
+        107961,
+        "9EEAAF2473154642B9951F9D9DB7A034C29F92D3"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Scripts/SupportCSC.csic",
@@ -2021,8 +2021,8 @@
     ],
     [
         "project-bo4/launcher/XInput9_1_0.dll",
-        6430720,
-        "3A86D7369F4482543ACA2B1009E4C8B935830122"
+        6539264,
+        "90575DBD3DBA193CC3D0AB3730F1F2308C956247"
     ],
     [
         "project-bo4/music_manager/music/add your own musics here.txt",
@@ -2041,8 +2041,8 @@
     ],
     [
         "project-bo4/package_index/support.wni",
-        172086,
-        "134376DDE4E7544350B43A84FAE6EF9B0030946D"
+        172202,
+        "F0BA24FDB6999DD7ED0FFBCEC0FB0C513B6688A8"
     ],
     [
         "project-bo4/package_index/support_elixirs.wni",
@@ -2091,8 +2091,8 @@
     ],
     [
         "project-bo4/zone/support.ff",
-        202843320,
-        "F22067E229D05DA44876AAC6EB2880165573770F"
+        204757772,
+        "41EB4C5D68600D691D1AAA443B6227F5C8D8BE46"
     ],
     [
         "project-bo4/zone/support.xpak",
@@ -2160,6 +2160,6 @@
         "5CCB0ED300B28BD5A6C605626800F7AC62A87B37"
     ],
     {
-        "ManifestHash": "AEA852EF4BE1171013B89B3984E6E0B7FF6B5D1995CDC156207224D31B463E78"
+        "ManifestHash": "C10EC205B57892A052255FBDB1009B0B2F33DFBBE656EC23845B3AD5ED93420F"
     }
 ]

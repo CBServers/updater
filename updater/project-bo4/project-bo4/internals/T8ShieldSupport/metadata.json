@@ -1687,7 +1687,7 @@
         {
             "type": "localizeentry",
             "name": "hash_b6154c132fda6ee",
-            "value": "Can't connect to the Server, Check the Server IP in project-bo4.json file."
+            "value": "Failed to host demonware locally"
         },
         {
             "type": "localizeentry",
@@ -2393,6 +2393,16 @@
             "type": "localizeentry",
             "name": "shield/discordrpc_desc",
             "value": "Shows game status info in your discord profile, needs restarting"
+        },
+        {
+            "type": "localizeentry",
+            "name": "shield/mirror_world",
+            "value": "Mirror World"
+        },
+        {
+            "type": "localizeentry",
+            "name": "shield/mirror_world_desc",
+            "value": "Plays every map mirrored left to right. Turning and strafing are mirrored too, so the controls feel normal."
         },
         {
             "type": "localizeentry",
