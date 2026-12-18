@@ -1,0 +1,12 @@
+{
+  "fingerprint": "d03d57994afc",
+  "sources": [
+    {
+      "name": "alterware iw4 files",
+      "kind": "manifest",
+      "version": "f6e80398",
+      "url": "https://cdn.alterware.ovh/files.json",
+      "key": "f6e803984075dc5d66ca3f4c7828f5ac53154301e5df38714a1c19a9b4eba176"
+    }
+  ]
+}
