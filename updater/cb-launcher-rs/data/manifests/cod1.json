@@ -1,0 +1,239 @@
+{
+    "version": 3,
+    "ManifestHash": "9CC4CE041C6CE9A58388AF41B1B5B524093708FFBA367EA13E852C8929C09AFD",
+    "defaultLanguage": "en",
+    "languages": {
+        "en": {
+            "displayName": "English",
+            "folder": ""
+        },
+        "fr": {
+            "displayName": "Français",
+            "folder": "lang/fr"
+        }
+    },
+    "components": {
+        "base": {
+            "displayName": "Full Game (1.1)",
+            "show": true,
+            "required": true,
+            "defaultEnabled": true,
+            "totalSize": 922874353,
+            "hash": "B22D926EF09CB14E8B16FE54C04806963A5360D1E7B6BC11324A9FBD4E9EE896"
+        },
+        "en_base": {
+            "displayName": "Full Game (1.1) (English)",
+            "language": "en",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 293967713,
+            "hash": "D7FF395427339614ED9C3600BCE523CB1102ED21206F9D3E46D53E10190C0904"
+        },
+        "fr_base": {
+            "displayName": "Full Game (1.1) (Français)",
+            "language": "fr",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 298226166,
+            "hash": "3E5FFCE46655C1F88F7C50E6C9F1A3B7137AF7613ADA1614DABDD37A1FA79A11"
+        }
+    },
+    "files": [
+        [
+            "cgamex86.dll",
+            462848,
+            "012C50BC6D7A40EB",
+            "base"
+        ],
+        [
+            "CoDMP.exe",
+            1564672,
+            "18B9DB70B767A3FE",
+            "base"
+        ],
+        [
+            "CoDSP.exe",
+            1712128,
+            "8D01E7475958862D",
+            "base"
+        ],
+        [
+            "gamex86.dll",
+            737280,
+            "115B76BF8AD6C1B3",
+            "base"
+        ],
+        [
+            "localization.txt",
+            2069,
+            "3196F75D780FDE31",
+            "en_base"
+        ],
+        [
+            "main/cgame_mp_x86.dll",
+            536576,
+            "F9344B3EDB86953A",
+            "base"
+        ],
+        [
+            "main/codkey",
+            172,
+            "60C97B5A3DCC43FA",
+            "base"
+        ],
+        [
+            "main/game_mp_x86.dll",
+            483328,
+            "59BBF109A9438625",
+            "base"
+        ],
+        [
+            "main/localized_english_pak0.pk3",
+            167895169,
+            "2923438FE7D6F2E0",
+            "en_base"
+        ],
+        [
+            "main/localized_english_pak1.pk3",
+            126070475,
+            "3C654DA47BC37CF3",
+            "en_base"
+        ],
+        [
+            "main/pak0.pk3",
+            167014921,
+            "FBE99D753423CA46",
+            "base"
+        ],
+        [
+            "main/pak1.pk3",
+            165964103,
+            "158E5C167630276C",
+            "base"
+        ],
+        [
+            "main/pak2.pk3",
+            165555454,
+            "9C7518E182367666",
+            "base"
+        ],
+        [
+            "main/pak3.pk3",
+            167888227,
+            "FE629BCD2EB08523",
+            "base"
+        ],
+        [
+            "main/pak4.pk3",
+            167607183,
+            "C8D81050353133B9",
+            "base"
+        ],
+        [
+            "main/pak5.pk3",
+            80540215,
+            "900B02A2541B13CC",
+            "base"
+        ],
+        [
+            "main/pak6.pk3",
+            613326,
+            "777F9CCFED8D5608",
+            "base"
+        ],
+        [
+            "main/ui_mp_x86.dll",
+            270336,
+            "C6BFEA8F21049C0F",
+            "base"
+        ],
+        [
+            "miles/mssa3d.m3d",
+            98816,
+            "C1AAFE02083CB715",
+            "base"
+        ],
+        [
+            "miles/mssds3d.m3d",
+            81408,
+            "4990B3AAAE95AA44",
+            "base"
+        ],
+        [
+            "miles/mssdsp.flt",
+            115200,
+            "4529F4B18575BFDF",
+            "base"
+        ],
+        [
+            "miles/mssdx7.m3d",
+            90112,
+            "8B692A50708FD030",
+            "base"
+        ],
+        [
+            "miles/msseax.m3d",
+            115712,
+            "AA830C3DBF80FA5F",
+            "base"
+        ],
+        [
+            "miles/mssmp3.asi",
+            137216,
+            "605E564C932B88E2",
+            "base"
+        ],
+        [
+            "miles/mssrsx.m3d",
+            369664,
+            "35176DB730A80776",
+            "base"
+        ],
+        [
+            "miles/msssoft.m3d",
+            77824,
+            "576E6D1911AD8AC6",
+            "base"
+        ],
+        [
+            "miles/mssvoice.asi",
+            212992,
+            "28120A02BC25B5FF",
+            "base"
+        ],
+        [
+            "mss32.dll",
+            370688,
+            "08FCB3406B7C8E83",
+            "base"
+        ],
+        [
+            "uix86.dll",
+            253952,
+            "99E14E090C7340BD",
+            "base"
+        ],
+        [
+            "localization.txt",
+            2269,
+            "BDE6DD926BD1F1C2",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_pak0.pk3",
+            167903676,
+            "6EC0EB541290F33B",
+            "fr_base"
+        ],
+        [
+            "main/localized_french_pak1.pk3",
+            130320221,
+            "66BF3DB8F7FAEB39",
+            "fr_base"
+        ]
+    ]
+}
