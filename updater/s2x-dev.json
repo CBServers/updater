@@ -96,8 +96,8 @@
     ],
     [
         "data/ui_scripts/mp/find_match/s2x_server_browser_uc.lua",
-        12379,
-        "CAA6BE9F8FB8F56E5D400D1FFCB5D224B463C7B9"
+        12707,
+        "81FF3843EED203B1044617354FF0378FB0B38EFC"
     ],
     [
         "data/ui_scripts/mp/find_match/__init__.lua",
@@ -111,8 +111,8 @@
     ],
     [
         "data/ui_scripts/mp/orders/__init__.lua",
-        2805,
-        "39DDB547B61ED21FA430167DF9A9F23375DFDCE3"
+        7434,
+        "D56E4739406FABF46271B8730ECC6524E1C57B4A"
     ],
     [
         "data/ui_scripts/mp/order_notifications/__init__.lua",
@@ -125,9 +125,9 @@
         "046C05B475BC80856799B840F2CAD901870F3DC8"
     ],
     [
-        "data/ui_scripts/mp/patches/cb_invites.lua",
-        1133,
-        "1AE18A2D9ACC526196A3126185758E1B2491D8A1"
+        "data/ui_scripts/mp/patches/cb_toast.lua",
+        3827,
+        "6772148BB2BEE5609F8ED714BCE7845BC6A4C70E"
     ],
     [
         "data/ui_scripts/mp/patches/dedicated_gametype.lua",
@@ -166,8 +166,8 @@
     ],
     [
         "data/ui_scripts/mp/patches/__init__.lua",
-        529,
-        "F0146DAC8CE6D70C28ACA1A7EB0F2C74F0D88397"
+        525,
+        "4934424B1CB3C78C31DC8DE97C349143273EC093"
     ],
     [
         "data/ui_scripts/mp/quartermaster/__init__.lua",
@@ -191,10 +191,10 @@
     ],
     [
         "s2x.exe",
-        10740224,
-        "55379F852FA44D5B26D8E28EE49443C552AEDE4A"
+        10760704,
+        "D12258EC5AB7B78754E568C1928EFE79CEA83023"
     ],
     {
-        "ManifestHash": "4B79C1C29463C98935D7DEDDE5ED92BABFA96AFBF6B12A8F16C08119E3CE6872"
+        "ManifestHash": "5305B81DB114D50FBC88E593ABDC71A0B22598B2E559409923067B81E466BAE1"
     }
 ]
