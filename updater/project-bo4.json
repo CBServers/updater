@@ -276,13 +276,13 @@
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/CustomCamos.luac",
-        18893,
-        "41C6FDCCBE93AD4E2D587BE872DD18D6653186EE"
+        20445,
+        "2A3E9BAC7483A39FEAE46F1F48CE82F1AA6E0C85"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/CustomCamos.luacallstackdb",
-        115823,
-        "BA5AB29CD98D50FE012B23024FEA897753E7C10C"
+        158344,
+        "6529CEC4F381655A1BF3A78E3062202C1A829073"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/CustomChallenges.luac",
@@ -2021,8 +2021,8 @@
     ],
     [
         "project-bo4/launcher/XInput9_1_0.dll",
-        6539264,
-        "90575DBD3DBA193CC3D0AB3730F1F2308C956247"
+        6629888,
+        "5FF5268D1A8FDB5CC12A99DBE4E7FEC24EEE49C6"
     ],
     [
         "project-bo4/music_manager/music/add your own musics here.txt",
@@ -2041,8 +2041,8 @@
     ],
     [
         "project-bo4/package_index/support.wni",
-        172202,
-        "F0BA24FDB6999DD7ED0FFBCEC0FB0C513B6688A8"
+        171706,
+        "C747766561346EB32A64CBA0AA1CAA3D8AC89947"
     ],
     [
         "project-bo4/package_index/support_elixirs.wni",
@@ -2063,6 +2063,11 @@
         "project-bo4/package_index/support_mp.wni",
         389,
         "C28EF4EA1695B5D90A148754FD7932144519E844"
+    ],
+    [
+        "project-bo4/package_index/support_ui.wni",
+        615,
+        "383B08A55FFB8382274B07CD6C0C84916F4AEDA3"
     ],
     [
         "project-bo4/package_index/support_zm.wni",
@@ -2091,13 +2096,13 @@
     ],
     [
         "project-bo4/zone/support.ff",
-        204757772,
-        "41EB4C5D68600D691D1AAA443B6227F5C8D8BE46"
+        189484296,
+        "502AF30E16FBDA089FA7B009328C07933B0DEA8F"
     ],
     [
         "project-bo4/zone/support.xpak",
-        1106608128,
-        "19D9AC924B9DC8FB7BBEAF13D58401FF0E4C1A31"
+        1116536832,
+        "22EFF7914DE6C79AC1DF177AB81D14DDE3702CEF"
     ],
     [
         "project-bo4/zone/support_elixirs.ff",
@@ -2122,7 +2127,12 @@
     [
         "project-bo4/zone/support_mp.ff",
         26964,
-        "B130B1B529EE5237282747BDB095B570ECA6F91C"
+        "FF685CE16A68719ACF6BD47A62D2EEA2E9D20796"
+    ],
+    [
+        "project-bo4/zone/support_ui.ff",
+        5986576,
+        "8F2A8508DD0A651AF41D6D6A6A5B32DA67E2A490"
     ],
     [
         "project-bo4/zone/support_zm.ff",
@@ -2156,10 +2166,10 @@
     ],
     [
         "project-bo4/zone_mods/T8ShieldSupport_FF/config.json",
-        184612,
-        "5CCB0ED300B28BD5A6C605626800F7AC62A87B37"
+        184715,
+        "D7764C549831E7750B8F178BEC426BC2E05D0F7E"
     ],
     {
-        "ManifestHash": "C10EC205B57892A052255FBDB1009B0B2F33DFBBE656EC23845B3AD5ED93420F"
+        "ManifestHash": "69E85DFF7C0E1CC6611F292FB6372B15551AA770C38CAE207B3B224A397B1AD1"
     }
 ]
