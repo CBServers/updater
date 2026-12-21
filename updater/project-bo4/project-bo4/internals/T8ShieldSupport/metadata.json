@@ -1846,16 +1846,6 @@
         },
         {
             "type": "localizeentry",
-            "name": "shield/prevent_dw_disconnect",
-            "value": "Prevent Demonware Disconnection (Hibernate Fix)"
-        },
-        {
-            "type": "localizeentry",
-            "name": "shield/prevent_dw_disconnect_desc",
-            "value": "Makes it that you can not get disconnected from the game at all, but you won't be able to join public matches or level up progression if you are disconnected! (useful for zombies high rounds - restart required)"
-        },
-        {
-            "type": "localizeentry",
             "name": "shield/offline_perks",
             "value": "Zombies: Disable Online Perks"
         },

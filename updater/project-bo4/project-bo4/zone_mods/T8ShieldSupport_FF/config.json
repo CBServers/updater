@@ -3668,6 +3668,10 @@
             "hook": "core_frontend",
             "type": "frontend"
         },
+        "support_ui": {
+            "hook": "core_frontend",
+            "type": "frontend"
+        },
         "support_elixirs_zm": {
             "hook": "zm_common",
             "type": "mode_common",
