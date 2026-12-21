@@ -371,8 +371,8 @@
     ],
     [
         "data/manifests/aw.json",
-        570554,
-        "414F6F91828AF9DAB48A86F026B6B9617D2F8136"
+        570982,
+        "DFDC2E6DA7DBAE441A9175A1C5D8362055F2E727"
     ],
     [
         "data/manifests/bo1.json",
@@ -416,8 +416,8 @@
     ],
     [
         "data/manifests/ghosts.json",
-        272857,
-        "A36D0163E07EF6E083A64069B3BE1378A1E82F77"
+        275524,
+        "71D7BAA4B0888A3F1497E2F53150CFED411A045D"
     ],
     [
         "data/manifests/hmw.json",
@@ -462,19 +462,19 @@
     [
         "linux/cb-ipc-bridge.exe",
         438272,
-        "5AD294BDB18CD4679E6DD72E463CD9E8C58F4B27"
+        "5A31ECF789A96DAAB1984C2C85986E765DAC7F1D"
     ],
     [
         "linux/cb-launcher",
-        41501664,
-        "D35F26686BA5CEF2A73B26DF690F80C163666DE5"
+        42481456,
+        "8E073115A8B396F030B338668FE848295DEA9259"
     ],
     [
         "windows/cb-launcher.exe",
-        33370112,
-        "55579CBB22A2F7076608CFA92BFF4196D0609160"
+        34272768,
+        "4F0A78A460756F14D75E0996F2A4B85DE1F6AF69"
     ],
     {
-        "ManifestHash": "16DA39C98429C391584A4209B1F7B173C193A2CB2ECD74E9A2FE6C507FBCC00E"
+        "ManifestHash": "A4961349166D738B1639F84D5A7A3225C342EED050571423F2837D3689E9FD3F"
     }
 ]

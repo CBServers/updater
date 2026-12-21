@@ -1,6 +1,6 @@
 {
     "version": 3,
-    "ManifestHash": "65DAACFA12DC03247A74BFF380C67977752FC26765278D831D72083685C91A1D",
+    "ManifestHash": "86D111376CC7311AB6DB77426E3FC90241C413CF3D3F40298C8F3A8233788305",
     "defaultLanguage": "en",
     "languages": {
         "en": {
@@ -80,8 +80,8 @@
             "show": false,
             "required": false,
             "defaultEnabled": false,
-            "totalSize": 1271167621,
-            "hash": "EFED8E2A23CE6E4C77DBA6A16FB814A2B5E4BB37D00BFF4CD50679E117C000E5"
+            "totalSize": 1271116777,
+            "hash": "90AA7CCBB896C0CCF7A2A6FB78813F4D20E4420FA47CDD694F8785E99F8B17ED"
         },
         "fr_dlc": {
             "displayName": "DLC (Français)",
@@ -90,8 +90,8 @@
             "show": false,
             "required": false,
             "defaultEnabled": false,
-            "totalSize": 1015464813,
-            "hash": "D92EF6749C1F9521BF0F9FBAC9C926F915D39A3AF5EEA89B1EC2590B2A700420"
+            "totalSize": 1070564205,
+            "hash": "132D0BDC27AD07D59ED66C111A33214E0490AFC703F6B7788E11E5F723112204"
         },
         "es_base": {
             "displayName": "Base Game (Español)",
@@ -100,8 +100,8 @@
             "show": false,
             "required": false,
             "defaultEnabled": false,
-            "totalSize": 1310846712,
-            "hash": "A1A7D12C897C75BC8A06C0C6D6A538C99F8AA936EAC2BB4683602F4A37BB72DA"
+            "totalSize": 1311809203,
+            "hash": "E3F5EE4A4450EB53EDA61CF5C0A4724491DB2657B076F1E32FF48FE6B5617287"
         },
         "es_dlc": {
             "displayName": "DLC (Español)",
@@ -110,8 +110,8 @@
             "show": false,
             "required": false,
             "defaultEnabled": false,
-            "totalSize": 1014394306,
-            "hash": "10EB762C78523378CFF6818745A52EDD5FEEE5FA859D25F13889CED91399E060"
+            "totalSize": 1071932866,
+            "hash": "C061135A1C9F77592194234DA893E9B69525D5CA30EE0BF8F5B7736D28E93135"
         },
         "ru_base": {
             "displayName": "Base Game (Русский)",
@@ -120,8 +120,8 @@
             "show": false,
             "required": false,
             "defaultEnabled": false,
-            "totalSize": 1379336499,
-            "hash": "1C154A5D00FBC94259F1C7556939124CA6CCD9B0C9FE44FC5EFA0269911A3A9F"
+            "totalSize": 1382333588,
+            "hash": "446DD1DD43BB9D200D5B6FF622D5073DB3B953BE12CF9B50D46E9E4D61F16DE9"
         },
         "ru_dlc": {
             "displayName": "DLC (Русский)",
@@ -130,8 +130,8 @@
             "show": false,
             "required": false,
             "defaultEnabled": false,
-            "totalSize": 974046115,
-            "hash": "0AA319E1796DD29DD110A07C3FB740A6B6C451BF982A054EEC511ED761959AA5"
+            "totalSize": 1039365027,
+            "hash": "FEEB8DC2F57DBC9E4D44474759CBFB4AF3EE8C1D66565C155A21F5FFDA38ED26"
         }
     },
     "parts": {
@@ -8403,116 +8403,128 @@
         ],
         [
             "zone/french/fra_black_ice.ff",
-            1813726,
-            "74F3CB81219E6B63",
+            1813724,
+            "864A5ADD885712C5",
             "fr_base"
         ],
         [
             "zone/french/fra_carrier.ff",
-            2251062,
-            "EA9628870B9F0421",
+            2251021,
+            "FE47B187F313F12C",
             "fr_base"
         ],
         [
             "zone/french/fra_clockwork.ff",
-            1477517,
-            "95CD82CA34C4EDB7",
+            1477493,
+            "56F80A254CE07759",
             "fr_base"
         ],
         [
             "zone/french/fra_code_nvidia.ff",
-            3783962,
-            "CE94107249A553CD",
+            3783954,
+            "B6DDB45A2836FA62",
             "fr_base"
         ],
         [
             "zone/french/fra_code_nvidia_mp.ff",
             3809324,
-            "DB843DA3ACD7A87B",
+            "393C845EC024B29B",
             "fr_base"
         ],
         [
             "zone/french/fra_code_post_gfx.ff",
-            466908,
-            "A4C0DC9A2DE43F3C",
+            401041,
+            "43544ACA81A03D1F",
             "fr_base"
         ],
         [
             "zone/french/fra_code_post_gfx_mp.ff",
-            606252,
-            "A21378323A0BCE42",
+            507948,
+            "7224BC1591DEF2B8",
             "fr_base"
         ],
         [
             "zone/french/fra_code_pre_gfx.ff",
-            860,
-            "6F9DD4993345E4E4",
+            667,
+            "D7877A342A5C5A06",
             "fr_base"
         ],
         [
             "zone/french/fra_code_pre_gfx_mp.ff",
             24620,
-            "9968E59ECF0BF153",
+            "CF6210F17D11781A",
             "fr_base"
         ],
         [
             "zone/french/fra_common.ff",
-            125966,
-            "585F2A19EA7CEEA0",
+            124783,
+            "79220996ED6E22B8",
+            "fr_base"
+        ],
+        [
+            "zone/french/fra_common_alien_dlc_mp.ff",
+            24620,
+            "68054B337A2947BC",
             "fr_base"
         ],
         [
             "zone/french/fra_common_alien_dlc_updated_mp.ff",
             24620,
-            "0D166C140F55505C",
+            "9062E610840E3891",
             "fr_base"
         ],
         [
             "zone/french/fra_common_alien_mp.ff",
             58962,
-            "41D722F253F6187C",
+            "0CE150AF91807C85",
             "fr_base"
         ],
         [
             "zone/french/fra_common_bots_fireteam_mp.ff",
             24620,
-            "0F3C992354F9D7A1",
+            "FAEC98BA13752B7E",
             "fr_base"
         ],
         [
             "zone/french/fra_common_bots_mp.ff",
             24620,
-            "0731EC2EEF7FA80D",
+            "1C1BE3E71DAB04E1",
+            "fr_base"
+        ],
+        [
+            "zone/french/fra_common_core_dlc_mp.ff",
+            24620,
+            "C2FF329FF38C57F4",
             "fr_base"
         ],
         [
             "zone/french/fra_common_core_dlc_updated_mp.ff",
             24620,
-            "ADD14BB8FA2C2693",
+            "8EDA3E47FADD0A3F",
             "fr_base"
         ],
         [
             "zone/french/fra_common_core_mp.ff",
             58962,
-            "F069760A470274ED",
+            "766BF9DC5888FE40",
             "fr_base"
         ],
         [
             "zone/french/fra_common_mp.ff",
             278572,
-            "422A7132C9CCD843",
+            "DE1C17B9ED984B76",
             "fr_base"
         ],
         [
             "zone/french/fra_cornered.ff",
-            2069503,
-            "A39CB4415F5F12E2",
+            2069499,
+            "FCF1D888789215A4",
             "fr_base"
         ],
         [
             "zone/french/fra_deer_hunt.ff",
-            102744,
-            "6E8A5EA1A2B1CE4F",
+            102743,
+            "7BA47B2338700076",
             "fr_base"
         ],
         [
@@ -8524,307 +8536,313 @@
         [
             "zone/french/fra_development_mp.ff",
             24620,
-            "C9233FA415A61183",
+            "3D0410DCD45B89C1",
             "fr_base"
         ],
         [
             "zone/french/fra_enemyhq.ff",
-            1548499,
-            "229B75F014EA23DC",
+            1548494,
+            "BAB9BF410B569EC0",
             "fr_base"
         ],
         [
             "zone/french/fra_factory.ff",
-            4681369,
-            "2F4BD349877C4F12",
+            4681460,
+            "CDF8E0B98350BA59",
             "fr_base"
         ],
         [
             "zone/french/fra_flood.ff",
-            3470853,
-            "4599C5F172241033",
+            3470798,
+            "E23CD87D7F8011C1",
             "fr_base"
         ],
         [
             "zone/french/fra_homecoming.ff",
-            2558531,
-            "E5260E27F68D61E0",
+            2506666,
+            "C5A9E471456739D1",
             "fr_base"
         ],
         [
             "zone/french/fra_jungle_ghosts.ff",
-            3565121,
-            "3BFC762CBCE406F5",
+            3565042,
+            "DA650A08C4E948D9",
             "fr_base"
         ],
         [
             "zone/french/fra_las_vegas.ff",
-            3253529,
-            "D0E0C3A5186517E3",
+            3253663,
+            "1E899C966380F666",
             "fr_base"
         ],
         [
             "zone/french/fra_loki.ff",
-            459892,
-            "5FA274C1A9A3FBF2",
+            459854,
+            "50F6BAB4EE5363EB",
             "fr_base"
         ],
         [
             "zone/french/fra_mp_alien_armory.ff",
             204844,
-            "41F9A10E4241BCFB",
+            "D569A0596CE1FD63",
             "fr_dlc"
         ],
         [
             "zone/french/fra_mp_alien_beacon.ff",
-            229420,
-            "37E152E2EA42D85F",
+            221228,
+            "392D1C03562B4F4F",
             "fr_dlc"
         ],
         [
             "zone/french/fra_mp_alien_dlc3.ff",
-            237612,
-            "2DC62BB362C15A3F",
+            229420,
+            "234E1EF1F514A687",
             "fr_dlc"
         ],
         [
             "zone/french/fra_mp_alien_last.ff",
-            253996,
-            "B4D6EAC10239679E",
+            393260,
+            "8F80172CD30719C5",
             "fr_dlc"
         ],
         [
             "zone/french/fra_mp_alien_town.ff",
             180268,
-            "F0ABA46EB65AC608",
+            "54537CAF39BD8F77",
             "fr_base"
         ],
         [
             "zone/french/fra_mp_battery3.ff",
             32812,
-            "92279A4106E26D94",
+            "E06ACCE19FB8C743",
             "fr_dlc"
         ],
         [
             "zone/french/fra_mp_boneyard_ns.ff",
             24620,
-            "48020626D4F7B787",
+            "16F2C624F9C873C1",
             "fr_dlc"
         ],
         [
             "zone/french/fra_mp_ca_behemoth.ff",
             24620,
-            "C461D946DC9C1FE9",
+            "2BB20A246DF76D13",
             "fr_dlc"
         ],
         [
             "zone/french/fra_mp_ca_impact.ff",
             24620,
-            "8E335B49900F8E74",
+            "16F6C35A19669CCB",
             "fr_dlc"
         ],
         [
             "zone/french/fra_mp_ca_red_river.ff",
             24620,
-            "8ACF677EB59AADCE",
+            "5FE638E86B86A694",
             "fr_dlc"
         ],
         [
             "zone/french/fra_mp_ca_rumble.ff",
             24620,
-            "0A1DE138E75E2DE8",
+            "F0BC5F65BBD0116C",
             "fr_dlc"
         ],
         [
             "zone/french/fra_mp_character_room.ff",
             24620,
-            "299B8FC86700BBA3",
+            "FFE6E3474A1F4DAE",
             "fr_base"
         ],
         [
             "zone/french/fra_mp_character_room_bodies.ff",
             24620,
-            "7B183E5F8C1408E5",
+            "46EE296849A2B06B",
             "fr_base"
         ],
         [
             "zone/french/fra_mp_character_room_bodies_updated.ff",
             24620,
-            "F62B1B58ADFD1311",
+            "C501056E35B888F2",
+            "fr_base"
+        ],
+        [
+            "zone/french/fra_mp_character_room_dlc.ff",
+            24620,
+            "AC657190D6E6EB77",
             "fr_base"
         ],
         [
             "zone/french/fra_mp_character_room_dlc_updated.ff",
             24620,
-            "D5419CB59E70215C",
+            "5BAA282378B202BF",
             "fr_base"
         ],
         [
             "zone/french/fra_mp_character_room_heads.ff",
             24620,
-            "2E81A91CEC728ECF",
+            "F6280B3B5FCF0800",
             "fr_base"
         ],
         [
             "zone/french/fra_mp_chasm.ff",
             24620,
-            "832B2A30F574A028",
+            "456F061982C80990",
             "fr_base"
         ],
         [
             "zone/french/fra_mp_conflict.ff",
             32812,
-            "BB3671174F00967D",
+            "4617B27E882C76E9",
             "fr_dlc"
         ],
         [
             "zone/french/fra_mp_dart.ff",
             24620,
-            "79CC428D11079275",
+            "FB7C0FBB1DB45DEF",
             "fr_base"
         ],
         [
             "zone/french/fra_mp_descent_new.ff",
             24620,
-            "7EEF8EE6EC426AD7",
+            "A6903B7A02480AD6",
             "fr_base"
         ],
         [
             "zone/french/fra_mp_dig.ff",
             32812,
-            "4FB91BFEF3C5A304",
+            "8F63BBCEFF2BE8B0",
             "fr_dlc"
         ],
         [
             "zone/french/fra_mp_dome_ns.ff",
             24620,
-            "D49DC6D4D407D432",
+            "2827251D39A6DBC7",
             "fr_dlc"
         ],
         [
             "zone/french/fra_mp_fahrenheit.ff",
             24620,
-            "FACEEB858C8A8E80",
+            "D26611D6E0791917",
             "fr_base"
         ],
         [
             "zone/french/fra_mp_favela_iw6.ff",
             32812,
-            "6EF0CBE46B898027",
+            "CF834F086EE7A884",
             "fr_dlc"
         ],
         [
             "zone/french/fra_mp_flooded.ff",
             24620,
-            "ECFD12FE0786A5B0",
+            "DC7D8DCF7F9D4EB7",
             "fr_base"
         ],
         [
             "zone/french/fra_mp_frag.ff",
             24620,
-            "13B4AC4CD9BC3F50",
+            "FB6DD7447AB05FA4",
             "fr_base"
         ],
         [
             "zone/french/fra_mp_hashima.ff",
             24620,
-            "F7E4FB889F0DC942",
+            "9D61325D74F9E0B5",
             "fr_base"
         ],
         [
             "zone/french/fra_mp_lonestar.ff",
             24620,
-            "F6D637300E7FA3AC",
+            "94886057C423E03E",
             "fr_base"
         ],
         [
             "zone/french/fra_mp_mine.ff",
             32812,
-            "5A9C21494EF528A0",
+            "EB9B7E6A80402EEE",
             "fr_dlc"
         ],
         [
             "zone/french/fra_mp_pirate.ff",
             32812,
-            "158783302797BCAE",
+            "C2498F686CD36858",
             "fr_dlc"
         ],
         [
             "zone/french/fra_mp_prisonbreak.ff",
             24620,
-            "33065F8870CE70BB",
+            "86933BA1E0BFE330",
             "fr_base"
         ],
         [
             "zone/french/fra_mp_shipment_ns.ff",
             32812,
-            "37F9DEA928840B13",
+            "DE755B801B359ED8",
             "fr_dlc"
         ],
         [
             "zone/french/fra_mp_skeleton.ff",
             24620,
-            "0D328F43745EEADA",
+            "C697953E0BB8CBCB",
             "fr_base"
         ],
         [
             "zone/french/fra_mp_snow.ff",
             24620,
-            "6A977320052982A7",
+            "EA8F55107DB31079",
             "fr_base"
         ],
         [
             "zone/french/fra_mp_sovereign.ff",
             24620,
-            "E597F63892FADAD6",
+            "C7B87A4EEC562367",
             "fr_base"
         ],
         [
             "zone/french/fra_mp_strikezone.ff",
             24620,
-            "AF7643D066B37DC8",
+            "35087664CA9DDE08",
             "fr_base"
         ],
         [
             "zone/french/fra_mp_swamp.ff",
             24620,
-            "F0D81AEDF01DD4B0",
+            "2B60C3C91BAE17D1",
             "fr_dlc"
         ],
         [
             "zone/french/fra_mp_warhawk.ff",
             24620,
-            "D8444B54BAD6B5C5",
+            "524D23703B60A7E4",
             "fr_base"
         ],
         [
             "zone/french/fra_mp_zebra.ff",
             24620,
-            "362DFD15018B7535",
+            "D85554BC8BC14CD5",
             "fr_base"
         ],
         [
             "zone/french/fra_mp_zerosub.ff",
             32812,
-            "CE6BB77D5858BBDF",
+            "135281B04CB794A5",
             "fr_dlc"
         ],
         [
             "zone/french/fra_mp_zulu.ff",
             3924012,
-            "A24212A1ED905A16",
+            "627572F602193E19",
             "fr_dlc"
         ],
         [
             "zone/french/fra_nml.ff",
-            3316548,
-            "1E918D03B5B9111C",
+            3316444,
+            "91301B77F410BC6C",
             "fr_base"
         ],
         [
             "zone/french/fra_oilrocks.ff",
-            59279,
-            "9357D35E1EAD85F4",
+            59163,
+            "A008A23AB5E95A62",
             "fr_base"
         ],
         [
@@ -8847,26 +8865,26 @@
         ],
         [
             "zone/french/fra_patch_code_post_gfx.ff",
-            165256,
-            "B6242D44C2F1A954",
+            164300,
+            "8F05DDD1FDBBF0B5",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_code_post_gfx_mp.ff",
-            426028,
-            "F76BA45684039A00",
+            417836,
+            "EB5F15335D5462DD",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_code_pre_gfx.ff",
-            829,
-            "C176B7D5AE2851B6",
+            1322,
+            "4C4E540C98836CFB",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_code_pre_gfx_mp.ff",
             24620,
-            "CF03D47D3D4929F4",
+            "2ADDCA00312E5876",
             "fr_base"
         ],
         [
@@ -8878,37 +8896,37 @@
         [
             "zone/french/fra_patch_common_alien_mp.ff",
             49196,
-            "572239F7F1854412",
+            "D3EFDB0A2327A459",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_common_bots_mp.ff",
             24620,
-            "D908E0FE3990295F",
+            "34C6CE970F5BF2D8",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_common_core_mp.ff",
             32812,
-            "60B6448C69855F4A",
+            "1D3F014F341E70D0",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_common_mp.ff",
             65580,
-            "9CEC4D9920521440",
+            "446EE35F7E35499C",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_common_vo_mtx1_mp.ff",
             24620,
-            "C3D104E0BB711340",
+            "221D4B903AC21DE4",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_common_vo_mtx2_mp.ff",
             24620,
-            "67DF9BDEF98FDB75",
+            "B62BD6D553880CE9",
             "fr_base"
         ],
         [
@@ -8961,224 +8979,230 @@
         ],
         [
             "zone/french/fra_patch_mp_alien_armory.ff",
+            114732,
+            "98E25BF0F4E5A678",
+            "fr_base"
+        ],
+        [
+            "zone/french/fra_patch_mp_alien_armory_tu.ff",
             106540,
-            "DC25BC2E17942C03",
+            "27392E0C737F208B",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_alien_beacon.ff",
             114732,
-            "050A58CB21A56CF3",
+            "2FA62DE76D88D9EC",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_alien_dlc3.ff",
             114732,
-            "B7637B9D774E9C57",
+            "96929DF60C52FFC5",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_alien_last.ff",
             163884,
-            "EF1CF8D27E46F21E",
+            "E0B35881818F9699",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_alien_town.ff",
             98348,
-            "AA66E6CA7E224ABE",
+            "50D8FF57684AE7EF",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_battery3.ff",
             24620,
-            "F387DC3267F7D5B6",
+            "919A233D11158227",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_boneyard_ns.ff",
             24620,
-            "EDD732135ED89E94",
+            "AACA0E17459620CB",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_ca_behemoth.ff",
             24620,
-            "24B79EDD73718F1D",
+            "B8892056EFDD6AAF",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_ca_impact.ff",
             24620,
-            "E0FA8025FCE67EF7",
+            "08A57B0C06C8A19E",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_ca_red_river.ff",
             24620,
-            "E349950809DD914D",
+            "FA295629E0EEFA97",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_ca_rumble.ff",
             24620,
-            "1C104A2893A4FB6D",
+            "55A24038AD3532CC",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_character_room.ff",
             24620,
-            "8C7295443FA5EB0A",
+            "640974BB13E01B52",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_chasm.ff",
             24620,
-            "22C25466C8CAC3E7",
+            "A22F127D0A79E614",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_conflict.ff",
             24620,
-            "7F9E362477EDE4D3",
+            "56EA566DDD07BD75",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_dart.ff",
             24620,
-            "E6FDF7B013A56A6C",
+            "94C5B97B04F1B653",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_descent_new.ff",
             24620,
-            "F9EE0D1D40805F08",
+            "286194551585D0C8",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_dig.ff",
             24620,
-            "277A543BB69B932E",
+            "D4F972675B6742AE",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_dome_ns.ff",
             24620,
-            "187577DB7FE59E3F",
+            "75DF96C07150DDC6",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_fahrenheit.ff",
             24620,
-            "E24C311D19E8D634",
+            "4A3338B85B2BC8EE",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_favela_iw6.ff",
             24620,
-            "14B4DB1893CC48DD",
+            "941EA205E4B5BE4B",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_flooded.ff",
             24620,
-            "AB5CA47B75353F98",
+            "36906E807108AE05",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_frag.ff",
             24620,
-            "1D32F6CDE6678C62",
+            "7AC3C5269A7D8FCA",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_hashima.ff",
             24620,
-            "096A69CCC9295729",
+            "11ECEBBC7F764E8D",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_lonestar.ff",
             24620,
-            "3D01C47E9B1A746D",
+            "CAF7BA82AF486737",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_mine.ff",
             24620,
-            "7D1ED024387C38AA",
+            "5991F9AC7662207A",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_pirate.ff",
             24620,
-            "D4F4A3ABDA3EAE9D",
+            "40CFC38A5F356E59",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_prisonbreak.ff",
             24620,
-            "5F20688C6CA4FC47",
+            "836AC20EDADF63A9",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_shipment_ns.ff",
             24620,
-            "CE362B3D65087A43",
+            "1AAE23E0CC37E003",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_skeleton.ff",
             24620,
-            "39255BB142140D71",
+            "FF0CE3D3B282B8CF",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_snow.ff",
             24620,
-            "1A179D6578DA8747",
+            "BAC586081B1A9546",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_sovereign.ff",
             24620,
-            "33601EBEE3ED78FB",
+            "2E6EB6ABB8FB75D2",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_strikezone.ff",
             24620,
-            "7CF1CF48A48062B2",
+            "5AF633FC3EC5BCDE",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_swamp.ff",
             24620,
-            "09ADEA45C9077D62",
+            "3C1CB6666B7427A4",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_warhawk.ff",
             24620,
-            "FE5D0A354BF43F59",
+            "3A6D25C45DEF588B",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_zebra.ff",
             24620,
-            "622A2E00BA95E393",
+            "0D8748712B264AD1",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_zerosub.ff",
             24620,
-            "0FE20A86DBA13386",
+            "83ABC747246C2702",
             "fr_base"
         ],
         [
             "zone/french/fra_patch_mp_zulu.ff",
             24620,
-            "39C7F87A930FF061",
+            "1CF70A8C6221FEDA",
             "fr_base"
         ],
         [
@@ -9220,37 +9244,37 @@
         [
             "zone/french/fra_patch_ui_mp.ff",
             32812,
-            "C36D74EEDB849F48",
+            "CF2D48ABB9DFF621",
             "fr_base"
         ],
         [
             "zone/french/fra_prologue.ff",
-            4240189,
-            "9FFE3BB731C2D157",
+            4240100,
+            "76C19EFF67147EAF",
             "fr_base"
         ],
         [
             "zone/french/fra_satfarm.ff",
-            72368,
-            "50474F95DFA678F9",
+            72371,
+            "DC1D80273F7F2FAC",
             "fr_base"
         ],
         [
             "zone/french/fra_satfarm_b.ff",
-            29337,
-            "CD6BE066B0C9487E",
+            29332,
+            "FCEDBE3CE232F9B2",
             "fr_base"
         ],
         [
             "zone/french/fra_ship_graveyard.ff",
-            4306885,
-            "2792F4EF8A4D0129",
+            4306971,
+            "D3B16D208598B6BF",
             "fr_base"
         ],
         [
             "zone/french/fra_skyway.ff",
-            2090420,
-            "0D7D2FAC50783ED8",
+            2078638,
+            "0320AEAA8FB346E1",
             "fr_base"
         ],
         [
@@ -9410,6 +9434,12 @@
             "fr_base"
         ],
         [
+            "zone/french/fra_soundfile59.pak",
+            410516374,
+            "E87D165C63AD0031",
+            "fr_base"
+        ],
+        [
             "zone/french/fra_soundfile6.pak",
             248983727,
             "AEEC4B9B01BF53A2",
@@ -9417,20 +9447,26 @@
         ],
         [
             "zone/french/fra_soundfile60.pak",
-            463831434,
-            "33FCCF7B163D7DF0",
+            53313930,
+            "E848FA80C4DA1CA0",
+            "fr_base"
+        ],
+        [
+            "zone/french/fra_soundfile62.pak",
+            0,
+            "C294D3380580062D",
             "fr_base"
         ],
         [
             "zone/french/fra_soundfile64.pak",
-            154299871,
-            "11E123E1756093BA",
+            209253855,
+            "CA54FBD605F76B52",
             "fr_dlc"
         ],
         [
             "zone/french/fra_soundfile65.pak",
-            224245215,
-            "ABAF2DCD36AD2E98",
+            224267743,
+            "26EF0A2240178FE4",
             "fr_dlc"
         ],
         [
@@ -9459,8 +9495,8 @@
         ],
         [
             "zone/french/fra_ui.ff",
-            6146754,
-            "EDACFF036E4AD4C8",
+            6146554,
+            "FC49D4876B414C4C",
             "fr_base"
         ],
         [
@@ -9472,7 +9508,7 @@
         [
             "zone/french/fra_ui_mp.ff",
             6202962,
-            "BA70CF28134BAD76",
+            "6E16FF72F696E2F7",
             "fr_base"
         ],
         [
@@ -9483,116 +9519,128 @@
         ],
         [
             "zone/spanish/spa_black_ice.ff",
-            1569696,
-            "8EAE1A4BA9694B4B",
+            1569641,
+            "B70D92BF7DC6D4AF",
             "es_base"
         ],
         [
             "zone/spanish/spa_carrier.ff",
-            2148654,
-            "ED574C2B473AE1E8",
+            2148655,
+            "F075629559EA9C65",
             "es_base"
         ],
         [
             "zone/spanish/spa_clockwork.ff",
-            1268736,
-            "E95F459A623028F4",
+            1268651,
+            "03324709CB9E1443",
             "es_base"
         ],
         [
             "zone/spanish/spa_code_nvidia.ff",
-            4407222,
-            "1683967573E166E4",
+            4407221,
+            "F7BCB9F753C958FA",
             "es_base"
         ],
         [
             "zone/spanish/spa_code_nvidia_mp.ff",
             4440108,
-            "172C20E5872E82EF",
+            "897928405C908760",
             "es_base"
         ],
         [
             "zone/spanish/spa_code_post_gfx.ff",
-            466584,
-            "E5F95A3751B236FA",
+            400762,
+            "47241751B232E65C",
             "es_base"
         ],
         [
             "zone/spanish/spa_code_post_gfx_mp.ff",
-            606252,
-            "680251AC963A448F",
+            507948,
+            "B99150C4C5C7A9CA",
             "es_base"
         ],
         [
             "zone/spanish/spa_code_pre_gfx.ff",
-            860,
-            "0559A81B468DAA8C",
+            670,
+            "8EDABFE047C6D26E",
             "es_base"
         ],
         [
             "zone/spanish/spa_code_pre_gfx_mp.ff",
             24620,
-            "D992EB9BFA66F8C9",
+            "CC654FD58B9B1A25",
             "es_base"
         ],
         [
             "zone/spanish/spa_common.ff",
-            120709,
-            "8FC175572F77272B",
+            119510,
+            "22DC130D5AE0FF86",
+            "es_base"
+        ],
+        [
+            "zone/spanish/spa_common_alien_dlc_mp.ff",
+            24620,
+            "8C28353B760C6586",
             "es_base"
         ],
         [
             "zone/spanish/spa_common_alien_dlc_updated_mp.ff",
             24620,
-            "DA08683EABA6219F",
+            "3832889E03B1D3AE",
             "es_base"
         ],
         [
             "zone/spanish/spa_common_alien_mp.ff",
             58956,
-            "BA7A1BF10A208BA3",
+            "673F25613A688240",
             "es_base"
         ],
         [
             "zone/spanish/spa_common_bots_fireteam_mp.ff",
             24620,
-            "E674E6A0F9229608",
+            "D07E179F97937AC2",
             "es_base"
         ],
         [
             "zone/spanish/spa_common_bots_mp.ff",
             24620,
-            "1AAA21A45580C1C2",
+            "A467581926A046F0",
+            "es_base"
+        ],
+        [
+            "zone/spanish/spa_common_core_dlc_mp.ff",
+            24620,
+            "1E4F9EAC16BFAE52",
             "es_base"
         ],
         [
             "zone/spanish/spa_common_core_dlc_updated_mp.ff",
             24620,
-            "F7DC7F3DDEF9B415",
+            "DD7A81B0FA18DDEA",
             "es_base"
         ],
         [
             "zone/spanish/spa_common_core_mp.ff",
             58956,
-            "A01C4BB36CD03C12",
+            "ABA995DAEFFEAE1E",
             "es_base"
         ],
         [
             "zone/spanish/spa_common_mp.ff",
-            278572,
-            "6AB95F00A0F16D15",
+            270380,
+            "441CEB3FC7EFD4A0",
             "es_base"
         ],
         [
             "zone/spanish/spa_cornered.ff",
-            1911322,
-            "B1799C5B27937E2C",
+            1911182,
+            "913A3F93B813786F",
             "es_base"
         ],
         [
             "zone/spanish/spa_deer_hunt.ff",
-            102476,
-            "D4A622B86802AF01",
+            102425,
+            "6ED9684EE724FEEB",
             "es_base"
         ],
         [
@@ -9604,307 +9652,313 @@
         [
             "zone/spanish/spa_development_mp.ff",
             24620,
-            "5888749339270D29",
+            "137B4F3A0C5C73A2",
             "es_base"
         ],
         [
             "zone/spanish/spa_enemyhq.ff",
-            1346087,
-            "794C3019498113D6",
+            1345966,
+            "FA1089D1FC5C4DC2",
             "es_base"
         ],
         [
             "zone/spanish/spa_factory.ff",
-            4456629,
-            "D1086D080B17AF49",
+            4456409,
+            "09D40EA2C925B9F6",
             "es_base"
         ],
         [
             "zone/spanish/spa_flood.ff",
-            2970204,
-            "3B2525BB814669F1",
+            2969977,
+            "0B9F41354A5EC671",
             "es_base"
         ],
         [
             "zone/spanish/spa_homecoming.ff",
-            2564880,
-            "B1B3B3A807E0A5AE",
+            2512033,
+            "61BF0D5090FB45D2",
             "es_base"
         ],
         [
             "zone/spanish/spa_jungle_ghosts.ff",
-            3229832,
-            "1D5A4F9A359D5574",
+            3229732,
+            "F022E153286B143D",
             "es_base"
         ],
         [
             "zone/spanish/spa_las_vegas.ff",
-            3080346,
-            "4998583E179A1A8A",
+            3080234,
+            "2858FD82F00ABB4D",
             "es_base"
         ],
         [
             "zone/spanish/spa_loki.ff",
-            475018,
-            "FD336A700D35F9CB",
+            474985,
+            "DAAF4CF33DB17B10",
             "es_base"
         ],
         [
             "zone/spanish/spa_mp_alien_armory.ff",
-            204844,
-            "A68B0B4C5358F2A3",
+            196652,
+            "48747C67971FEE59",
             "es_dlc"
         ],
         [
             "zone/spanish/spa_mp_alien_beacon.ff",
             221228,
-            "B9C210646B5D5796",
+            "FDC1945798134371",
             "es_dlc"
         ],
         [
             "zone/spanish/spa_mp_alien_dlc3.ff",
             229420,
-            "69CE3971CC492DBD",
+            "8A90481E7CF005A4",
             "es_dlc"
         ],
         [
             "zone/spanish/spa_mp_alien_last.ff",
-            245804,
-            "5AF1F7E89589929E",
+            385068,
+            "30B26B0EB864868B",
             "es_dlc"
         ],
         [
             "zone/spanish/spa_mp_alien_town.ff",
             180268,
-            "A8B75FB30A90CF8A",
+            "695A7E75697CD8FE",
             "es_base"
         ],
         [
             "zone/spanish/spa_mp_battery3.ff",
             32812,
-            "77DEE121D195DC04",
+            "009E68628310FDD4",
             "es_dlc"
         ],
         [
             "zone/spanish/spa_mp_boneyard_ns.ff",
             24620,
-            "EE0A2411C820AA7E",
+            "FB5F30AC404F83A5",
             "es_dlc"
         ],
         [
             "zone/spanish/spa_mp_ca_behemoth.ff",
             24620,
-            "F271105276B97510",
+            "55DD3D038BC1D1B6",
             "es_dlc"
         ],
         [
             "zone/spanish/spa_mp_ca_impact.ff",
             24620,
-            "E38E0E61CAB99B36",
+            "B5549C6C35371C6A",
             "es_dlc"
         ],
         [
             "zone/spanish/spa_mp_ca_red_river.ff",
             24620,
-            "7DD75A8924464435",
+            "E09898FF49D3428A",
             "es_dlc"
         ],
         [
             "zone/spanish/spa_mp_ca_rumble.ff",
             24620,
-            "8743121A4C82A4B3",
+            "FE4047C9BC69D84C",
             "es_dlc"
         ],
         [
             "zone/spanish/spa_mp_character_room.ff",
             24620,
-            "20A3C184DE18B54A",
+            "32477C2995F24B40",
             "es_base"
         ],
         [
             "zone/spanish/spa_mp_character_room_bodies.ff",
             24620,
-            "EA0F350E73BEC51C",
+            "21E32FABF4228E37",
             "es_base"
         ],
         [
             "zone/spanish/spa_mp_character_room_bodies_updated.ff",
             24620,
-            "697A9AD801E65255",
+            "6E3C8143E11A8C6B",
+            "es_base"
+        ],
+        [
+            "zone/spanish/spa_mp_character_room_dlc.ff",
+            24620,
+            "BAE4317B69CCD971",
             "es_base"
         ],
         [
             "zone/spanish/spa_mp_character_room_dlc_updated.ff",
             24620,
-            "1934EE92D9F230AE",
+            "9173FCEA5E507968",
             "es_base"
         ],
         [
             "zone/spanish/spa_mp_character_room_heads.ff",
             24620,
-            "F832442272CAB053",
+            "CF0BA721C26B88B2",
             "es_base"
         ],
         [
             "zone/spanish/spa_mp_chasm.ff",
             24620,
-            "A73C01D51D0AD824",
+            "148B631DD5E50886",
             "es_base"
         ],
         [
             "zone/spanish/spa_mp_conflict.ff",
             32812,
-            "918118F2ACE9B4A8",
+            "FAD5EEB604C37006",
             "es_dlc"
         ],
         [
             "zone/spanish/spa_mp_dart.ff",
             24620,
-            "F3B695065A6F23A2",
+            "80E43A62106F75A3",
             "es_base"
         ],
         [
             "zone/spanish/spa_mp_descent_new.ff",
             24620,
-            "02A12643D07E06A3",
+            "35575D0AD44B7AEE",
             "es_base"
         ],
         [
             "zone/spanish/spa_mp_dig.ff",
             32812,
-            "17D96F896BEF89F7",
+            "E3E4B24066691190",
             "es_dlc"
         ],
         [
             "zone/spanish/spa_mp_dome_ns.ff",
             24620,
-            "412219636EEB0A4F",
+            "C85B99B225592D6F",
             "es_dlc"
         ],
         [
             "zone/spanish/spa_mp_fahrenheit.ff",
             24620,
-            "14E9341A1CD449E8",
+            "1C210751E535B82F",
             "es_base"
         ],
         [
             "zone/spanish/spa_mp_favela_iw6.ff",
             32812,
-            "67932449625836DA",
+            "7FB621F5E05F6F05",
             "es_dlc"
         ],
         [
             "zone/spanish/spa_mp_flooded.ff",
             24620,
-            "8E9A7B2E0458AC22",
+            "0B1CD3DF342C84B8",
             "es_base"
         ],
         [
             "zone/spanish/spa_mp_frag.ff",
             24620,
-            "AAE0091A8AA214B0",
+            "E8A3591A0345A500",
             "es_base"
         ],
         [
             "zone/spanish/spa_mp_hashima.ff",
             24620,
-            "B01E0A70144A6791",
+            "4FFDCC17BD9CB740",
             "es_base"
         ],
         [
             "zone/spanish/spa_mp_lonestar.ff",
             24620,
-            "7F70C354974410B8",
+            "95FA2639F8ECC37D",
             "es_base"
         ],
         [
             "zone/spanish/spa_mp_mine.ff",
             32812,
-            "CA36F94EB7DE073D",
+            "575AF7DA7B86F159",
             "es_dlc"
         ],
         [
             "zone/spanish/spa_mp_pirate.ff",
             32812,
-            "510BD17A5AE4E4A1",
+            "C5F625C121BFCD36",
             "es_dlc"
         ],
         [
             "zone/spanish/spa_mp_prisonbreak.ff",
             24620,
-            "37046D47A54FC4C6",
+            "F815DE6AB43B7346",
             "es_base"
         ],
         [
             "zone/spanish/spa_mp_shipment_ns.ff",
             32812,
-            "16DEA451FF76E19B",
+            "17482B921F0DD4BD",
             "es_dlc"
         ],
         [
             "zone/spanish/spa_mp_skeleton.ff",
             24620,
-            "679CDD4E956BF2BA",
+            "DB894D943A88DD75",
             "es_base"
         ],
         [
             "zone/spanish/spa_mp_snow.ff",
             24620,
-            "48EAAF5B51F9FD47",
+            "93E6B7B2ABF0925B",
             "es_base"
         ],
         [
             "zone/spanish/spa_mp_sovereign.ff",
             24620,
-            "53275188269B5161",
+            "4647E24FD411C386",
             "es_base"
         ],
         [
             "zone/spanish/spa_mp_strikezone.ff",
             24620,
-            "050D088FBED078C9",
+            "B328C77A4256F6F6",
             "es_base"
         ],
         [
             "zone/spanish/spa_mp_swamp.ff",
             24620,
-            "0DE30AC793343F42",
+            "A5B0ACF6749C2373",
             "es_dlc"
         ],
         [
             "zone/spanish/spa_mp_warhawk.ff",
             24620,
-            "45956AAC2FE35F63",
+            "2D186D4C97264092",
             "es_base"
         ],
         [
             "zone/spanish/spa_mp_zebra.ff",
             24620,
-            "709F1D93687D96DE",
+            "27AAAA7AE405CD81",
             "es_base"
         ],
         [
             "zone/spanish/spa_mp_zerosub.ff",
             32812,
-            "4227702A2A4F4921",
+            "5B013637E3E44CA3",
             "es_dlc"
         ],
         [
             "zone/spanish/spa_mp_zulu.ff",
             3924012,
-            "1AFAB29FB73E694F",
+            "9218B39DBA9946D9",
             "es_dlc"
         ],
         [
             "zone/spanish/spa_nml.ff",
-            3142006,
-            "6DF41D4433AD8761",
+            3141861,
+            "3568E62874FB55C7",
             "es_base"
         ],
         [
             "zone/spanish/spa_oilrocks.ff",
-            58960,
-            "B869399A73CB00F6",
+            58786,
+            "59DADD3B9F6DDE63",
             "es_base"
         ],
         [
@@ -9927,26 +9981,26 @@
         ],
         [
             "zone/spanish/spa_patch_code_post_gfx.ff",
-            162204,
-            "D926A91A1A482520",
+            161265,
+            "85D541C6AE140563",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_code_post_gfx_mp.ff",
             417836,
-            "2CC683F3BBB8E89B",
+            "0DF61F73FFD92E59",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_code_pre_gfx.ff",
-            829,
-            "C176B7D5AE2851B6",
+            1322,
+            "07FECB7ADCC05064",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_code_pre_gfx_mp.ff",
             24620,
-            "11B999E75139C128",
+            "000FECF6112795DF",
             "es_base"
         ],
         [
@@ -9958,37 +10012,37 @@
         [
             "zone/spanish/spa_patch_common_alien_mp.ff",
             49196,
-            "3F6B3C18931E7E43",
+            "038AF5C22A7C58FE",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_common_bots_mp.ff",
             24620,
-            "B6DE2023236FBBDB",
+            "7E6863DB6C1D7B16",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_common_core_mp.ff",
             32812,
-            "7DB49250DEC58AB0",
+            "B89087073FF4C1B1",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_common_mp.ff",
             65580,
-            "C22AC1151B9005A2",
+            "4031FA5A99AA2B9D",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_common_vo_mtx1_mp.ff",
             24620,
-            "343714CF4E4E6B3F",
+            "8EE287F72AA8AAF8",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_common_vo_mtx2_mp.ff",
             24620,
-            "BB5CE8B79402FF40",
+            "FC602E1893B88D5F",
             "es_base"
         ],
         [
@@ -10042,223 +10096,229 @@
         [
             "zone/spanish/spa_patch_mp_alien_armory.ff",
             106540,
-            "EB3C86E06F56CA29",
+            "CCB8A68575FEE25C",
+            "es_base"
+        ],
+        [
+            "zone/spanish/spa_patch_mp_alien_armory_tu.ff",
+            106540,
+            "409618494FE69FA9",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_alien_beacon.ff",
             114732,
-            "9CCEC2C3686A094C",
+            "DAC2D97AC38BCD1C",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_alien_dlc3.ff",
             114732,
-            "010C190F68E681A7",
+            "526F8529761096CD",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_alien_last.ff",
             163884,
-            "7FA1EBED1918D883",
+            "179D5779C3EAF475",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_alien_town.ff",
             98348,
-            "6EBC1D6DD5B89AC9",
+            "409EAB9575F39B56",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_battery3.ff",
             24620,
-            "DCB9BA05F4431F25",
+            "7C6DD5BB4E1C37F0",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_boneyard_ns.ff",
             24620,
-            "D56BC904276639A2",
+            "9A00B08098C33F89",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_ca_behemoth.ff",
             24620,
-            "F0B6104D5F590D56",
+            "D044DC7B313B2127",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_ca_impact.ff",
             24620,
-            "F05C9849CFA66826",
+            "1B955EACCBA52193",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_ca_red_river.ff",
             24620,
-            "F6244B28BD7BA124",
+            "6EDB60DDD6831BA4",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_ca_rumble.ff",
             24620,
-            "708C445647AD7ADC",
+            "27D3F1AA797AD19B",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_character_room.ff",
             24620,
-            "28E786A936EB9FA5",
+            "FF9E4A46FFA44C6E",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_chasm.ff",
             24620,
-            "992EC3DB12B099F2",
+            "19EDD92113141C1B",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_conflict.ff",
             24620,
-            "1F55BA1548248A74",
+            "9284DB53AE24137B",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_dart.ff",
             24620,
-            "326425A5CDC41EF8",
+            "98B73E736666D37C",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_descent_new.ff",
             24620,
-            "87E358F2589AE233",
+            "7711A423F4B3BCE1",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_dig.ff",
             24620,
-            "8326536D41951AD8",
+            "EA63AA5420CCBBF5",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_dome_ns.ff",
             24620,
-            "1E12E36B4F94FA1D",
+            "C65C97FE8B27F22B",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_fahrenheit.ff",
             24620,
-            "F364D9DF414A1D0C",
+            "8D0D9FFFD0CDCDD1",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_favela_iw6.ff",
             24620,
-            "7C9B6C228F24CD5F",
+            "3B654B8A3D15A2CE",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_flooded.ff",
             24620,
-            "E31B09DB8DF9EE9F",
+            "9E3A8767346D3472",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_frag.ff",
             24620,
-            "B4F2E60BEA7FEB74",
+            "AADA0A6F5FF239B2",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_hashima.ff",
             24620,
-            "9ED62EA7240D70A7",
+            "09D6582D71C63D00",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_lonestar.ff",
             24620,
-            "0AED77DF6A593750",
+            "9ED5663C6825A6EB",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_mine.ff",
             24620,
-            "903E42D60C4AB83C",
+            "597EA3550943F251",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_pirate.ff",
             24620,
-            "609590A05057BB8D",
+            "E44413F1389BCFCA",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_prisonbreak.ff",
             24620,
-            "1073CDE58B2F3A95",
+            "5606953D7C7206A5",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_shipment_ns.ff",
             24620,
-            "62D084692F6DEB61",
+            "B140028EAFEF94C5",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_skeleton.ff",
             24620,
-            "6C8C78E3975FED7C",
+            "723E1CAA6804A48A",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_snow.ff",
             24620,
-            "A2933EC7CDED23B5",
+            "D191AA7974533385",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_sovereign.ff",
             24620,
-            "204F70255B2CDE47",
+            "F6A5F0B0AE20E08C",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_strikezone.ff",
             24620,
-            "10AE113DAC840889",
+            "93FC14C3C8A8B62D",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_swamp.ff",
             24620,
-            "4344E4A7F64C9690",
+            "A37BC577F9C04890",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_warhawk.ff",
             24620,
-            "44E242216D6A9C2E",
+            "8B5F043B57D50127",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_zebra.ff",
             24620,
-            "CAF790D6110D4D00",
+            "4A3C139E9D51EE70",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_zerosub.ff",
             24620,
-            "447608B35672C9C9",
+            "59DA730DA682E0C7",
             "es_base"
         ],
         [
             "zone/spanish/spa_patch_mp_zulu.ff",
             24620,
-            "B09DD3E81BC6FC4B",
+            "2E4BC750D9C70FAC",
             "es_base"
         ],
         [
@@ -10300,37 +10360,37 @@
         [
             "zone/spanish/spa_patch_ui_mp.ff",
             32812,
-            "A74F217D48A221EB",
+            "81531E5C8A8C65C7",
             "es_base"
         ],
         [
             "zone/spanish/spa_prologue.ff",
-            4056308,
-            "3379085DC42B7522",
+            4056158,
+            "4287998B5BD0EA95",
             "es_base"
         ],
         [
             "zone/spanish/spa_satfarm.ff",
-            72176,
-            "576F3C0FFCA3EC2A",
+            72154,
+            "2F5AE4A44B6D3C0A",
             "es_base"
         ],
         [
             "zone/spanish/spa_satfarm_b.ff",
-            29147,
-            "95E261CECECA7B32",
+            29122,
+            "4FDF894A4BFD4F05",
             "es_base"
         ],
         [
             "zone/spanish/spa_ship_graveyard.ff",
-            3937524,
-            "B9344414BE48EA75",
+            3937349,
+            "306FAF83233612D6",
             "es_base"
         ],
         [
             "zone/spanish/spa_skyway.ff",
-            1886646,
-            "CBA9B60E61B39423",
+            1874817,
+            "0B5BE002CEA1D9D4",
             "es_base"
         ],
         [
@@ -10490,6 +10550,12 @@
             "es_base"
         ],
         [
+            "zone/spanish/spa_soundfile59.pak",
+            432485928,
+            "6744503CCD0B5EDC",
+            "es_base"
+        ],
+        [
             "zone/spanish/spa_soundfile6.pak",
             261384367,
             "262E74A8E315A20A",
@@ -10497,20 +10563,26 @@
         ],
         [
             "zone/spanish/spa_soundfile60.pak",
-            488002978,
-            "2B3DAB0F2E2674D7",
+            55516578,
+            "305EBA09139A3422",
+            "es_base"
+        ],
+        [
+            "zone/spanish/spa_soundfile62.pak",
+            1023392,
+            "5586F905FBF7D650",
             "es_base"
         ],
         [
             "zone/spanish/spa_soundfile64.pak",
-            163447206,
-            "1626D5AE6BA9BEC5",
+            220826022,
+            "3B9FE91DA4F13C9E",
             "es_dlc"
         ],
         [
             "zone/spanish/spa_soundfile65.pak",
-            221886886,
-            "111AC8CD6C788314",
+            221915558,
+            "E5C881C15B41611F",
             "es_dlc"
         ],
         [
@@ -10539,8 +10611,8 @@
         ],
         [
             "zone/spanish/spa_ui.ff",
-            6949290,
-            "D77E7AFA54CC1997",
+            6949125,
+            "BF1CBBFAC0FB0244",
             "es_base"
         ],
         [
@@ -10552,7 +10624,7 @@
         [
             "zone/spanish/spa_ui_mp.ff",
             7013964,
-            "7AC6429709A272AD",
+            "894C1E0C41670699",
             "es_base"
         ],
         [
@@ -10563,116 +10635,128 @@
         ],
         [
             "zone/russian/rus_black_ice.ff",
-            1362855,
-            "F5B74E1FEBE5802C",
+            1360523,
+            "25B12B9E8A0BFACF",
             "ru_base"
         ],
         [
             "zone/russian/rus_carrier.ff",
-            1872070,
-            "0ED563D2E8B7A76A",
+            1867602,
+            "F86CC18B60F775B8",
             "ru_base"
         ],
         [
             "zone/russian/rus_clockwork.ff",
-            1127174,
-            "7C7D641353A72FC4",
+            1123176,
+            "B2A6220B4DC1F0E7",
             "ru_base"
         ],
         [
             "zone/russian/rus_code_nvidia.ff",
-            4246193,
-            "37C579B81E50E8E1",
+            4246348,
+            "2C09F946347E7507",
             "ru_base"
         ],
         [
             "zone/russian/rus_code_nvidia_mp.ff",
             4284460,
-            "C9BFA6316F1B5583",
+            "F7192EF0D177D74E",
             "ru_base"
         ],
         [
             "zone/russian/rus_code_post_gfx.ff",
-            468640,
-            "51528051BA493041",
+            402592,
+            "F2F3B943573B79D3",
             "ru_base"
         ],
         [
             "zone/russian/rus_code_post_gfx_mp.ff",
-            606252,
-            "329371C136626C8E",
+            507948,
+            "EC2FCCAF9D59B09E",
             "ru_base"
         ],
         [
             "zone/russian/rus_code_pre_gfx.ff",
-            860,
-            "53BB266976BE4529",
+            670,
+            "22B45A74844C97FA",
             "ru_base"
         ],
         [
             "zone/russian/rus_code_pre_gfx_mp.ff",
             24620,
-            "8DB13A8AA7596F94",
+            "2B1AF42AB5AF8D17",
             "ru_base"
         ],
         [
             "zone/russian/rus_common.ff",
-            132334,
-            "D473C8C5F5D0631D",
+            124669,
+            "8134C20A0FF55990",
+            "ru_base"
+        ],
+        [
+            "zone/russian/rus_common_alien_dlc_mp.ff",
+            24620,
+            "AC52837514361D04",
             "ru_base"
         ],
         [
             "zone/russian/rus_common_alien_dlc_updated_mp.ff",
             24620,
-            "3548A1D70024AF14",
+            "E39AD59C6DEB6498",
             "ru_base"
         ],
         [
             "zone/russian/rus_common_alien_mp.ff",
             58947,
-            "B3789526B1A83A8A",
+            "E8AC1F865363C221",
             "ru_base"
         ],
         [
             "zone/russian/rus_common_bots_fireteam_mp.ff",
             24620,
-            "69F1619A4B03ADD9",
+            "0234C46E8F4F83FD",
             "ru_base"
         ],
         [
             "zone/russian/rus_common_bots_mp.ff",
             24620,
-            "A0E49790154572E8",
+            "87BAC791F4C9CD06",
+            "ru_base"
+        ],
+        [
+            "zone/russian/rus_common_core_dlc_mp.ff",
+            24620,
+            "FFB59B6EFD014EFC",
             "ru_base"
         ],
         [
             "zone/russian/rus_common_core_dlc_updated_mp.ff",
             24620,
-            "D110404C5B621E05",
+            "4EBDAEFA05808FD9",
             "ru_base"
         ],
         [
             "zone/russian/rus_common_core_mp.ff",
             58947,
-            "9F10C09F59C570EF",
+            "C3BF114B72BEE375",
             "ru_base"
         ],
         [
             "zone/russian/rus_common_mp.ff",
-            286764,
-            "83C7C6D17DCA5230",
+            278572,
+            "1E61199644392454",
             "ru_base"
         ],
         [
             "zone/russian/rus_cornered.ff",
-            1948259,
-            "23D3ABD0CEDCECBD",
+            1945125,
+            "02B55B91D23B06A8",
             "ru_base"
         ],
         [
             "zone/russian/rus_deer_hunt.ff",
-            102588,
-            "221D4340DA90BA77",
+            99964,
+            "CF34570010066468",
             "ru_base"
         ],
         [
@@ -10684,307 +10768,313 @@
         [
             "zone/russian/rus_development_mp.ff",
             24620,
-            "9A087CDA85D5CC1F",
+            "41C0F4B57DC516C1",
             "ru_base"
         ],
         [
             "zone/russian/rus_enemyhq.ff",
-            1248480,
-            "DE45E7BF699FC455",
+            1244565,
+            "27A203691CD810FD",
             "ru_base"
         ],
         [
             "zone/russian/rus_factory.ff",
-            4342369,
-            "F8F5961F4F6CA2B3",
+            4337349,
+            "EF6ADA1D0E8A36D4",
             "ru_base"
         ],
         [
             "zone/russian/rus_flood.ff",
-            2757875,
-            "7B07CB50C2CEDEC2",
+            2753932,
+            "E69E5B6BB15E4DB0",
             "ru_base"
         ],
         [
             "zone/russian/rus_homecoming.ff",
-            2439925,
-            "F40AC9EFEE5A4693",
+            2385585,
+            "4B057E149EA53863",
             "ru_base"
         ],
         [
             "zone/russian/rus_jungle_ghosts.ff",
-            3239936,
-            "E1F7B3A208B959AA",
+            3236811,
+            "BC636892396969CC",
             "ru_base"
         ],
         [
             "zone/russian/rus_las_vegas.ff",
-            2992049,
-            "32503A1926AAB363",
+            2988523,
+            "E60BB9990FB1EB75",
             "ru_base"
         ],
         [
             "zone/russian/rus_loki.ff",
-            506710,
-            "C69D17CB93732BAC",
+            503738,
+            "AC8E6DF8A2A7E31D",
             "ru_base"
         ],
         [
             "zone/russian/rus_mp_alien_armory.ff",
             188460,
-            "B65EC023C4B6EF56",
+            "C65B4928A0171110",
             "ru_dlc"
         ],
         [
             "zone/russian/rus_mp_alien_beacon.ff",
             213036,
-            "6396E949C8280F1E",
+            "C0EC14C6C215D77D",
             "ru_dlc"
         ],
         [
             "zone/russian/rus_mp_alien_dlc3.ff",
             221228,
-            "6BE112ECA78901D0",
+            "1FE8B07339694E53",
             "ru_dlc"
         ],
         [
             "zone/russian/rus_mp_alien_last.ff",
-            237612,
-            "EA7428D0F17BF9DF",
+            385068,
+            "C7D160F1D6E8CC26",
             "ru_dlc"
         ],
         [
             "zone/russian/rus_mp_alien_town.ff",
             172076,
-            "674AA63CD866E449",
+            "47238EBDCDABFC80",
             "ru_base"
         ],
         [
             "zone/russian/rus_mp_battery3.ff",
-            32812,
-            "F9BD2D7D29DA3821",
+            24620,
+            "01180C534B5E9547",
             "ru_dlc"
         ],
         [
             "zone/russian/rus_mp_boneyard_ns.ff",
             24620,
-            "AF42128A0D2B5890",
+            "DB7477ED90E16F98",
             "ru_dlc"
         ],
         [
             "zone/russian/rus_mp_ca_behemoth.ff",
             24620,
-            "A8E7A3BF02934351",
+            "07EE5AD65B340F82",
             "ru_dlc"
         ],
         [
             "zone/russian/rus_mp_ca_impact.ff",
             24620,
-            "8F3CEF23266F7347",
+            "051FAB1440B2A9E2",
             "ru_dlc"
         ],
         [
             "zone/russian/rus_mp_ca_red_river.ff",
             24620,
-            "520ED527C3CD6E8F",
+            "3872AFB225A9A715",
             "ru_dlc"
         ],
         [
             "zone/russian/rus_mp_ca_rumble.ff",
             24620,
-            "BD59DAE6602DE5D6",
+            "C99A0B1CC91E8F50",
             "ru_dlc"
         ],
         [
             "zone/russian/rus_mp_character_room.ff",
             24620,
-            "D11445411813B291",
+            "4728AAF566119A74",
             "ru_base"
         ],
         [
             "zone/russian/rus_mp_character_room_bodies.ff",
             24620,
-            "5AE52521938F6CB2",
+            "0F6F7B26FF07F244",
             "ru_base"
         ],
         [
             "zone/russian/rus_mp_character_room_bodies_updated.ff",
             24620,
-            "1504AC3C6ABEA187",
+            "C846EAE1935A45B6",
+            "ru_base"
+        ],
+        [
+            "zone/russian/rus_mp_character_room_dlc.ff",
+            24620,
+            "D8B3228EB658AE3A",
             "ru_base"
         ],
         [
             "zone/russian/rus_mp_character_room_dlc_updated.ff",
             24620,
-            "3173C11DAF459738",
+            "B2AFA5F07FF2D928",
             "ru_base"
         ],
         [
             "zone/russian/rus_mp_character_room_heads.ff",
             24620,
-            "D3A3BD46A13D8447",
+            "9F9CF73D9D1AC253",
             "ru_base"
         ],
         [
             "zone/russian/rus_mp_chasm.ff",
             24620,
-            "8D685745892852BA",
+            "9686C9C741CB3624",
             "ru_base"
         ],
         [
             "zone/russian/rus_mp_conflict.ff",
             32812,
-            "52F5661B7BA2B56B",
+            "4055E9E2DD53C117",
             "ru_dlc"
         ],
         [
             "zone/russian/rus_mp_dart.ff",
             24620,
-            "5A1057879EE9A744",
+            "0FF26A1158C70418",
             "ru_base"
         ],
         [
             "zone/russian/rus_mp_descent_new.ff",
             24620,
-            "1822C38EFF57D26E",
+            "578CF475E1C55EF3",
             "ru_base"
         ],
         [
             "zone/russian/rus_mp_dig.ff",
             32812,
-            "1F1889B87CF65F55",
+            "702547BC72F44B70",
             "ru_dlc"
         ],
         [
             "zone/russian/rus_mp_dome_ns.ff",
             24620,
-            "09C0C562AF9BA86F",
+            "0473A84E35CE6D52",
             "ru_dlc"
         ],
         [
             "zone/russian/rus_mp_fahrenheit.ff",
             24620,
-            "4C26DAF94979A565",
+            "1DD536A08639F010",
             "ru_base"
         ],
         [
             "zone/russian/rus_mp_favela_iw6.ff",
             32812,
-            "47EFC5AEAAF87A60",
+            "DDD266B4C5F8E32B",
             "ru_dlc"
         ],
         [
             "zone/russian/rus_mp_flooded.ff",
             24620,
-            "FFA4A5793EE22B7C",
+            "860DC6A5DDEA86D5",
             "ru_base"
         ],
         [
             "zone/russian/rus_mp_frag.ff",
             24620,
-            "1F07CDA9FC5B634B",
+            "C8DCACF24BE5FC9B",
             "ru_base"
         ],
         [
             "zone/russian/rus_mp_hashima.ff",
             24620,
-            "964CE847C215E90C",
+            "FFE3BE76F440BF16",
             "ru_base"
         ],
         [
             "zone/russian/rus_mp_lonestar.ff",
             24620,
-            "6EDE88EC7E32D281",
+            "11CFE03D5C8F4984",
             "ru_base"
         ],
         [
             "zone/russian/rus_mp_mine.ff",
             24620,
-            "E0F4A087CD0FA326",
+            "82567F6E19B4BB5B",
             "ru_dlc"
         ],
         [
             "zone/russian/rus_mp_pirate.ff",
             32812,
-            "B13AA071F6412A95",
+            "C6160752D1AF8BD6",
             "ru_dlc"
         ],
         [
             "zone/russian/rus_mp_prisonbreak.ff",
             24620,
-            "343D2C2A3457ACA2",
+            "FFD366A698CE5CA6",
             "ru_base"
         ],
         [
             "zone/russian/rus_mp_shipment_ns.ff",
             32812,
-            "EFA50BC34A2A986E",
+            "8C9B6425D0963A9C",
             "ru_dlc"
         ],
         [
             "zone/russian/rus_mp_skeleton.ff",
             24620,
-            "CE7E6F5909C9BFCA",
+            "08A9EFB3DEE74B83",
             "ru_base"
         ],
         [
             "zone/russian/rus_mp_snow.ff",
             24620,
-            "B6915A8F3ACC5E24",
+            "56EB76F13782B741",
             "ru_base"
         ],
         [
             "zone/russian/rus_mp_sovereign.ff",
             24620,
-            "650811F0EE996FE8",
+            "B32E4F2702E95993",
             "ru_base"
         ],
         [
             "zone/russian/rus_mp_strikezone.ff",
             24620,
-            "0948873808A275FE",
+            "B65DEE51C0C0DC92",
             "ru_base"
         ],
         [
             "zone/russian/rus_mp_swamp.ff",
             24620,
-            "EC98CA3F7D8C9C8E",
+            "906ADE1FA75421FD",
             "ru_dlc"
         ],
         [
             "zone/russian/rus_mp_warhawk.ff",
             24620,
-            "F2D6629586944739",
+            "702A2569CDF1E196",
             "ru_base"
         ],
         [
             "zone/russian/rus_mp_zebra.ff",
             24620,
-            "221C7890BDD5A3A0",
+            "2652DDA8C84BE817",
             "ru_base"
         ],
         [
             "zone/russian/rus_mp_zerosub.ff",
             32812,
-            "D859C4F5B4F064C8",
+            "D5996DC5D96C7844",
             "ru_dlc"
         ],
         [
             "zone/russian/rus_mp_zulu.ff",
             3924012,
-            "7D4CECB40B4F62BC",
+            "92E24445F4ED8FE8",
             "ru_dlc"
         ],
         [
             "zone/russian/rus_nml.ff",
-            3154003,
-            "A50B8FA47CF9DAC4",
+            3150659,
+            "2E160F7EBFAD5398",
             "ru_base"
         ],
         [
             "zone/russian/rus_oilrocks.ff",
-            59287,
-            "6BC16070EF1A86BD",
+            56006,
+            "F74538A97D1D7046",
             "ru_base"
         ],
         [
@@ -11007,68 +11097,68 @@
         ],
         [
             "zone/russian/rus_patch_code_post_gfx.ff",
-            184042,
-            "6A33BA0ADB454DC2",
+            182522,
+            "37E5245F2552E76A",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_code_post_gfx_mp.ff",
-            450604,
-            "BFE719BACB10DBB5",
+            442412,
+            "11314FFFE14B1A7C",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_code_pre_gfx.ff",
-            829,
-            "C176B7D5AE2851B6",
+            1322,
+            "07FECB7ADCC05064",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_code_pre_gfx_mp.ff",
             24620,
-            "1E33A3175F0EBB89",
+            "A26395E865AD6B69",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_common.ff",
-            9077,
-            "34EE33413AE21796",
+            3218,
+            "D737A275397B7C95",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_common_alien_mp.ff",
             49196,
-            "A6856305F0709492",
+            "AE29844617198D2A",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_common_bots_mp.ff",
             24620,
-            "4CD9169EC677DC50",
+            "195E2945FCBA7196",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_common_core_mp.ff",
             32812,
-            "D6C9857F49FB2B91",
+            "D4F53ABBD00BA5B1",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_common_mp.ff",
             65580,
-            "75ABFF2FE45EF9A8",
+            "E02AE2A46782FCFC",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_common_vo_mtx1_mp.ff",
             24620,
-            "E3257866C057B4CC",
+            "BF0A0801D950E897",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_common_vo_mtx2_mp.ff",
             24620,
-            "C92C5FD3FA14D1DD",
+            "E7B85D7B9B743C25",
             "ru_base"
         ],
         [
@@ -11122,223 +11212,229 @@
         [
             "zone/russian/rus_patch_mp_alien_armory.ff",
             114732,
-            "A821171A6EA78B8A",
+            "1CEBD3FB0A678D8F",
+            "ru_base"
+        ],
+        [
+            "zone/russian/rus_patch_mp_alien_armory_tu.ff",
+            114732,
+            "9A4F2F41BF4646D7",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_alien_beacon.ff",
             114732,
-            "CEF0255CA0186534",
+            "5FBB606DA2B99427",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_alien_dlc3.ff",
             114732,
-            "5B1071EF72807EB4",
+            "5062FD22CE90045E",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_alien_last.ff",
             163884,
-            "350444589E2B34AE",
+            "D5DA265213995A98",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_alien_town.ff",
             98348,
-            "1640D491DFF7BCB1",
+            "BFB1DA393CB6585F",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_battery3.ff",
             24620,
-            "832DB494AAC16257",
+            "0B7C7EE572926FBF",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_boneyard_ns.ff",
             24620,
-            "F72A67DA6DBF3FCF",
+            "DA51F835B0B423B3",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_ca_behemoth.ff",
             24620,
-            "DDC61E77E5EAA39A",
+            "C68357519817D080",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_ca_impact.ff",
             24620,
-            "8C2B8958EBACE628",
+            "D1BF999E19C43E2D",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_ca_red_river.ff",
             24620,
-            "F5672CF0C8D651CA",
+            "EBC5890284646CD4",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_ca_rumble.ff",
             24620,
-            "3F8C9C5695BAAEEB",
+            "56825316F02E5D26",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_character_room.ff",
             24620,
-            "A7EA70F71890D0F6",
+            "A659D555E9D7BB7C",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_chasm.ff",
             24620,
-            "179CE9329F926212",
+            "D783848329AB46C0",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_conflict.ff",
             24620,
-            "E0064A46B8AFC49D",
+            "56B7920BB55684FE",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_dart.ff",
             24620,
-            "557FD4AB02B4FDB6",
+            "C02DFA71739329F4",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_descent_new.ff",
             24620,
-            "5E24781CD3EAFF3B",
+            "E01C4F1CD1DD2A77",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_dig.ff",
             24620,
-            "950C63F45DEBA6DE",
+            "25224AA232E2C4EA",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_dome_ns.ff",
             24620,
-            "C272C31BB08B62B4",
+            "C05830F4ABC6C525",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_fahrenheit.ff",
             24620,
-            "7CBF5F18299FAA83",
+            "FB07BA38C82DCD7F",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_favela_iw6.ff",
             24620,
-            "0AFA10B44DE859F6",
+            "4A27D5C22F110553",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_flooded.ff",
             24620,
-            "25CAB70D4DD5EF6D",
+            "25D3A793D2F16C69",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_frag.ff",
             24620,
-            "EABA2FE72B5023C0",
+            "5D4301F0678B3FFE",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_hashima.ff",
             24620,
-            "CA6185D8ED883FF2",
+            "CCF02A143CED1C32",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_lonestar.ff",
             24620,
-            "CADFF637C4DE6291",
+            "C8A466D115D035BC",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_mine.ff",
             24620,
-            "123ABEA5B37D6694",
+            "481C02054E3F3D47",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_pirate.ff",
             24620,
-            "971E0CDF4D75EEA9",
+            "8196C5E762BA6F68",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_prisonbreak.ff",
             24620,
-            "340A486173D6B306",
+            "345CF127258BEAD8",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_shipment_ns.ff",
             24620,
-            "2221DE8A2E46ED01",
+            "E489D683F9767BCE",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_skeleton.ff",
             24620,
-            "DA26DA21996E50EA",
+            "223B18BFF1B6327C",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_snow.ff",
             24620,
-            "44765B356E8ECA48",
+            "29760ED0963C66E6",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_sovereign.ff",
             24620,
-            "0012A17CC352E55B",
+            "E13E3A7B99153798",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_strikezone.ff",
             24620,
-            "CF690DBEBC5220A6",
+            "B4748BE4BD54C3FB",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_swamp.ff",
             24620,
-            "15626210C1EB4187",
+            "F0E6CEFF14344FBD",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_warhawk.ff",
             24620,
-            "60FCE91575F33A4F",
+            "01D39DC92D9DD788",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_zebra.ff",
             24620,
-            "567BF937CEF99E07",
+            "8444CAE79B3D08E8",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_zerosub.ff",
             24620,
-            "80F43B5736ABE4C4",
+            "5E5FEB33D787A060",
             "ru_base"
         ],
         [
             "zone/russian/rus_patch_mp_zulu.ff",
             24620,
-            "8E8F0F5BEB6449CE",
+            "7DF7EB1EB34BCD99",
             "ru_base"
         ],
         [
@@ -11380,37 +11476,37 @@
         [
             "zone/russian/rus_patch_ui_mp.ff",
             32812,
-            "FE0625C2DD9BFAB3",
+            "3E63C331D004D821",
             "ru_base"
         ],
         [
             "zone/russian/rus_prologue.ff",
-            3655386,
-            "C095E337349529FE",
+            3650214,
+            "81C401E427B92AEA",
             "ru_base"
         ],
         [
             "zone/russian/rus_satfarm.ff",
-            72576,
-            "538357A5C265F550",
+            69028,
+            "6DC6D7A0225B6247",
             "ru_base"
         ],
         [
             "zone/russian/rus_satfarm_b.ff",
-            29664,
-            "232F37EA3908FB24",
+            26121,
+            "DE871D3C8A99504F",
             "ru_base"
         ],
         [
             "zone/russian/rus_ship_graveyard.ff",
-            3556952,
-            "8A1543CD264F5536",
+            3554387,
+            "DDD8872E88FA2FDD",
             "ru_base"
         ],
         [
             "zone/russian/rus_skyway.ff",
-            1799790,
-            "500442C52BE98196",
+            1786032,
+            "A82B60DF855EA338",
             "ru_base"
         ],
         [
@@ -11570,6 +11666,12 @@
             "ru_base"
         ],
         [
+            "zone/russian/rus_soundfile59.pak",
+            466824699,
+            "A5A8F090A3492A12",
+            "ru_base"
+        ],
+        [
             "zone/russian/rus_soundfile6.pak",
             278427823,
             "5D90D018ABE39B33",
@@ -11577,20 +11679,26 @@
         ],
         [
             "zone/russian/rus_soundfile60.pak",
-            529833938,
-            "5C3E182B37B6FF39",
+            63008722,
+            "41318E21F14DF58F",
+            "ru_base"
+        ],
+        [
+            "zone/russian/rus_soundfile62.pak",
+            1181192,
+            "0E1BD78B413DC315",
             "ru_base"
         ],
         [
             "zone/russian/rus_soundfile64.pak",
-            150825934,
-            "93E26F56B20A959E",
+            216220622,
+            "96574D79B7BC6310",
             "ru_dlc"
         ],
         [
             "zone/russian/rus_soundfile65.pak",
-            215088078,
-            "70F81198930B631F",
+            214873038,
+            "4AF9F5C9D1979E6F",
             "ru_dlc"
         ],
         [
@@ -11619,8 +11727,8 @@
         ],
         [
             "zone/russian/rus_ui.ff",
-            7329170,
-            "A19AC764863ED778",
+            8306074,
+            "2782FD08B294FBEA",
             "ru_base"
         ],
         [
@@ -11631,8 +11739,8 @@
         ],
         [
             "zone/russian/rus_ui_mp.ff",
-            7390787,
-            "BD820B7FE866AD4A",
+            8365635,
+            "7D47FB974665893A",
             "ru_base"
         ]
     ]
