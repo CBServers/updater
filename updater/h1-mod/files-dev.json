@@ -131,8 +131,8 @@
     ],
     [
         "cdata/ui_scripts/patches/language.lua",
-        3723,
-        "8AEBCB2647610895356297C2E05F6571736C2C5A"
+        3853,
+        "93C5925B91DBCE5B1107F9B03060CEE21E3CA79E"
     ],
     [
         "cdata/ui_scripts/patches/no_mode_switch.lua",
@@ -271,10 +271,10 @@
     ],
     [
         "h1-mod.exe",
-        10133504,
-        "D9DA517DB116834BD058A23BEAE76583EBDFF410"
+        10147328,
+        "E283D1EDE97942ECCBD691C6562E128E22EB7010"
     ],
     {
-        "ManifestHash": "D063BC71D4E0569F99850EC3BEC933ECF9AEE124C98FA2E3E4E35FB9E929C9B5"
+        "ManifestHash": "F2FEB8867B2DABA26B533D057F1CB6B03865BB4CC44192F9A8ACAF5C7CB209A8"
     }
 ]

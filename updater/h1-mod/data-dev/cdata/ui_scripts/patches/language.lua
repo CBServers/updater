@@ -17,14 +17,17 @@ if user_language ~= "" and game:islanguageavailable(user_language) then
     current_language = user_language
 end
 
-LUI.addmenubutton("pc_controls", {
-    index = 4,
-    text = "LUA_MENU_CHOOSE_LANGUAGE",
-    description = Engine.Localize("LUA_MENU_CHOOSE_LANGUAGE_DESC"),
-    callback = function()
-        LUI.FlowManager.RequestAddMenu(nil, "choose_language_menu")
-    end
-})
+-- localization.txt decides the language when it names one
+if not game:islanguagefixed() then
+    LUI.addmenubutton("pc_controls", {
+        index = 4,
+        text = "LUA_MENU_CHOOSE_LANGUAGE",
+        description = Engine.Localize("LUA_MENU_CHOOSE_LANGUAGE_DESC"),
+        callback = function()
+            LUI.FlowManager.RequestAddMenu(nil, "choose_language_menu")
+        end
+    })
+end
 
 LUI.MenuBuilder.registerType("choose_language_menu", function(a1)
     local menu = LUI.MenuTemplate.new(a1, {
