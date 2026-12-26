@@ -1,5 +1,5 @@
 {
-  "fingerprint": "48fe578547a7",
+  "fingerprint": "a11aa5430694",
   "sources": [
     {
       "name": "CBServers/shield-launcher",
@@ -11,9 +11,9 @@
     {
       "name": "Shield game content",
       "kind": "manifest",
-      "version": "2026.12.21-1733",
+      "version": "2026.12.26-1123",
       "url": "https://github.com/NotNierPea/shield-launcher/releases/download/content/manifest.json",
-      "key": "053a609896662c17e2a8816054434a398e160f4415e38d30788ecfd67bdb39d2"
+      "key": "81275687896ab4c0a3ab6fecd4f72daaf5070d5b4e9b61e723b1e6a2ce0daa00"
     }
   ]
 }
