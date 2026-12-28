@@ -541,13 +541,13 @@
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/ModManager.luac",
-        56154,
-        "48B2BB13DEFFE8FB966E5CD0B09818282CB30679"
+        56194,
+        "32C0B754C6BDD30AD8BA1A1EF7EFEB40E66B7B4C"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/ModManager.luacallstackdb",
-        509051,
-        "07CF8F151417864642D12BE43F642791C2EFE975"
+        509769,
+        "A2B2C6298B0B41C2692A5E4A31F66046D995C84D"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/MovementSettings.luac",
@@ -2021,8 +2021,8 @@
     ],
     [
         "project-bo4/launcher/XInput9_1_0.dll",
-        6715392,
-        "56FA956055CB89AEE99DF8EB9D196DBB48623B73"
+        6775296,
+        "2C56F8BB668517A053CD3BEF3A01BCF480374FED"
     ],
     [
         "project-bo4/music_manager/music/add your own musics here.txt",
@@ -2131,8 +2131,8 @@
     ],
     [
         "project-bo4/zone/support_ui.ff",
-        7658536,
-        "DA7CDB776F295E5F87C5FAACD4FA09C541B501E5"
+        7733252,
+        "7AB0A6FEEFD7D9F250D147EE6E1F447EF1077912"
     ],
     [
         "project-bo4/zone/support_zm.ff",
@@ -2170,6 +2170,6 @@
         "D7764C549831E7750B8F178BEC426BC2E05D0F7E"
     ],
     {
-        "ManifestHash": "943E2D879D455BE610ED107E057B109CBDE1630F4E7555DC369331FB3FFDEADA"
+        "ManifestHash": "9C9FDD1B828C5026E9ADCDC488CD06BA1D264DB991423F3621A71B7D3C1DA6F6"
     }
 ]
