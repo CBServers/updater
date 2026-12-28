@@ -1,12 +1,73 @@
 {
-    "ManifestHash": "166893880A57CD25659FF9712D37FA3E0AD61ADF3CD97A053DC8C24D9A3915EB",
+    "version": 3,
+    "ManifestHash": "0661BF87C379EA5ACFF53AFD259D17658E9846B87F2DB409E95E3AC59EA5AF06",
+    "defaultLanguage": "en",
+    "languages": {
+        "en": {
+            "displayName": "English",
+            "folder": ""
+        },
+        "fr": {
+            "displayName": "Français",
+            "folder": "lang/fr"
+        },
+        "es": {
+            "displayName": "Español",
+            "folder": "lang/es"
+        },
+        "ru": {
+            "displayName": "Русский",
+            "folder": "lang/ru"
+        }
+    },
     "components": {
         "base": {
             "displayName": "Full Game",
             "show": true,
             "required": true,
             "defaultEnabled": true,
-            "totalSize": 62734245882
+            "totalSize": 62734245268,
+            "hash": "5467143AAEB95BD11CF84C96C94D7F8408E0A05A7BA599382DE90ECC9D9653CD"
+        },
+        "en_base": {
+            "displayName": "Full Game (English)",
+            "language": "en",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 614,
+            "hash": "85B4690ED9CD88A995A857D40132AA2AA95CA0C4948973D8995B4EED3F151402"
+        },
+        "fr_base": {
+            "displayName": "Full Game (Français)",
+            "language": "fr",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 1063751991,
+            "hash": "325E56E6711C72EEF69A8BB376283AA05BBC405606120D58C34EB18E0E45C875"
+        },
+        "es_base": {
+            "displayName": "Full Game (Español)",
+            "language": "es",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 1103931749,
+            "hash": "4035659A7D84189F31E2187097B33BD0DC4181C81A041D752EEF2CA5F4A54FC8"
+        },
+        "ru_base": {
+            "displayName": "Full Game (Русский)",
+            "language": "ru",
+            "parent": "base",
+            "show": false,
+            "required": false,
+            "defaultEnabled": false,
+            "totalSize": 1176520047,
+            "hash": "757C4438B4A65FD9B832EB31F7E31CC0ED1258448B0CED086F6BE8D2FB8CD556"
         }
     },
     "parts": {
@@ -390,6 +451,24 @@
                 "243E807EFCD130E5",
                 "48B09C4DDFA1DF5A",
                 "7E65B210A6D3A8A5"
+            ],
+            "47CDD13D84E33CC5": [
+                "670D5B47A2110DE2",
+                "BEA4A33CCFF63985",
+                "B3231208198338EA",
+                "E1D7E06AFB025793"
+            ],
+            "59502D3ED5D123A1": [
+                "CA7618C93028FF25",
+                "202A406B6672B994",
+                "B894F99027299990",
+                "B4E18C55AD156967"
+            ],
+            "71A860E245B1F00E": [
+                "B6995CA1A15546EF",
+                "D18A3BC0047DB736",
+                "D6185C9EFC8AAFEC",
+                "BBB01EAAB7628A61"
             ]
         }
     },
@@ -398,7 +477,7 @@
             ".build.info",
             614,
             "6C905E7E8464CC54",
-            "base"
+            "en_base"
         ],
         [
             "amd_ags_x64.dll",
@@ -1521,6 +1600,342 @@
             15360,
             "D975DAE223305F49",
             "base"
+        ],
+        [
+            ".build.info",
+            646,
+            "410F5589069821D9",
+            "fr_base"
+        ],
+        [
+            "Data/data/0000001000.idx",
+            65536,
+            "8BF587163689DE16",
+            "fr_base"
+        ],
+        [
+            "Data/data/0100001000.idx",
+            65536,
+            "CD5A97E03C1B60CF",
+            "fr_base"
+        ],
+        [
+            "Data/data/0200001000.idx",
+            65536,
+            "1E5B85BC84DA2C60",
+            "fr_base"
+        ],
+        [
+            "Data/data/0300001000.idx",
+            65536,
+            "3A6570DE313CD7BE",
+            "fr_base"
+        ],
+        [
+            "Data/data/0400001000.idx",
+            65536,
+            "E9932EA608FF698A",
+            "fr_base"
+        ],
+        [
+            "Data/data/0500001000.idx",
+            65536,
+            "F16B647717560A8D",
+            "fr_base"
+        ],
+        [
+            "Data/data/0600001000.idx",
+            65536,
+            "E2C723FB65C52184",
+            "fr_base"
+        ],
+        [
+            "Data/data/0700001000.idx",
+            65536,
+            "A4F573C8A5CA4F6F",
+            "fr_base"
+        ],
+        [
+            "Data/data/0800001000.idx",
+            65536,
+            "057564382118A758",
+            "fr_base"
+        ],
+        [
+            "Data/data/0900001000.idx",
+            65536,
+            "8BA42C3FD7940031",
+            "fr_base"
+        ],
+        [
+            "Data/data/0a00001000.idx",
+            65536,
+            "D35536E76B255017",
+            "fr_base"
+        ],
+        [
+            "Data/data/0b00001000.idx",
+            65536,
+            "81D6A0AE0A33127B",
+            "fr_base"
+        ],
+        [
+            "Data/data/0c00001000.idx",
+            65536,
+            "39C4F169A2C9044F",
+            "fr_base"
+        ],
+        [
+            "Data/data/0d00001000.idx",
+            65536,
+            "61F6944DEB4C4A37",
+            "fr_base"
+        ],
+        [
+            "Data/data/0e00001000.idx",
+            65536,
+            "27945862440E34A0",
+            "fr_base"
+        ],
+        [
+            "Data/data/0f00001000.idx",
+            65536,
+            "7CEE86FDD17D77C7",
+            "fr_base"
+        ],
+        [
+            "Data/data/data.065",
+            1062702769,
+            "47CDD13D84E33CC5",
+            "fr_base"
+        ],
+        [
+            ".build.info",
+            646,
+            "345BA851E041225E",
+            "es_base"
+        ],
+        [
+            "Data/data/0000001000.idx",
+            65536,
+            "3ACB078D175EB480",
+            "es_base"
+        ],
+        [
+            "Data/data/0100001000.idx",
+            65536,
+            "2BB2C5E202446AE0",
+            "es_base"
+        ],
+        [
+            "Data/data/0200001000.idx",
+            65536,
+            "EED57E9CAA672F0B",
+            "es_base"
+        ],
+        [
+            "Data/data/0300001000.idx",
+            65536,
+            "3A53F241FD7EC218",
+            "es_base"
+        ],
+        [
+            "Data/data/0400001000.idx",
+            65536,
+            "68C3F296D1065C7E",
+            "es_base"
+        ],
+        [
+            "Data/data/0500001000.idx",
+            65536,
+            "3C7990FD1A31F1A1",
+            "es_base"
+        ],
+        [
+            "Data/data/0600001000.idx",
+            65536,
+            "C396D490DBCC4339",
+            "es_base"
+        ],
+        [
+            "Data/data/0700001000.idx",
+            65536,
+            "C2C1617E27EC2D4B",
+            "es_base"
+        ],
+        [
+            "Data/data/0800001000.idx",
+            65536,
+            "4331A429CFEAFC53",
+            "es_base"
+        ],
+        [
+            "Data/data/0900001000.idx",
+            65536,
+            "E588D7F9C0FC2526",
+            "es_base"
+        ],
+        [
+            "Data/data/0a00001000.idx",
+            65536,
+            "C1A69B40D1904BC8",
+            "es_base"
+        ],
+        [
+            "Data/data/0b00001000.idx",
+            65536,
+            "9A93228C426FA0F1",
+            "es_base"
+        ],
+        [
+            "Data/data/0c00001000.idx",
+            65536,
+            "5DDDF8BFBB83F4C3",
+            "es_base"
+        ],
+        [
+            "Data/data/0d00001000.idx",
+            65536,
+            "1A52BFE0A30E0201",
+            "es_base"
+        ],
+        [
+            "Data/data/0e00001000.idx",
+            65536,
+            "D8C53D7682DF5677",
+            "es_base"
+        ],
+        [
+            "Data/data/0f00001000.idx",
+            65536,
+            "596135C9906198E2",
+            "es_base"
+        ],
+        [
+            "Data/data/data.065",
+            942909397,
+            "59502D3ED5D123A1",
+            "es_base"
+        ],
+        [
+            "Data/data/data.066",
+            159973130,
+            "4F471606777F316A",
+            "es_base"
+        ],
+        [
+            ".build.info",
+            646,
+            "5751E5B2B3640E38",
+            "ru_base"
+        ],
+        [
+            "Data/data/0000001000.idx",
+            65536,
+            "FD0BCACCC8B33A44",
+            "ru_base"
+        ],
+        [
+            "Data/data/0100001000.idx",
+            65536,
+            "0D8A5E9EF6B56239",
+            "ru_base"
+        ],
+        [
+            "Data/data/0200001000.idx",
+            65536,
+            "C667D2A8576A2BEA",
+            "ru_base"
+        ],
+        [
+            "Data/data/0300001000.idx",
+            65536,
+            "51F18236FE1CD0AF",
+            "ru_base"
+        ],
+        [
+            "Data/data/0400001000.idx",
+            65536,
+            "ED74D089D7F81EB3",
+            "ru_base"
+        ],
+        [
+            "Data/data/0500001000.idx",
+            65536,
+            "232D3A7A99795D1F",
+            "ru_base"
+        ],
+        [
+            "Data/data/0600001000.idx",
+            65536,
+            "CD0DFB94BDA5D0B1",
+            "ru_base"
+        ],
+        [
+            "Data/data/0700001000.idx",
+            65536,
+            "BA2DA453EB4EF9FC",
+            "ru_base"
+        ],
+        [
+            "Data/data/0800001000.idx",
+            65536,
+            "A9E073A8A593B332",
+            "ru_base"
+        ],
+        [
+            "Data/data/0900001000.idx",
+            65536,
+            "386E3EFE38B40A20",
+            "ru_base"
+        ],
+        [
+            "Data/data/0a00001000.idx",
+            65536,
+            "C9B5DCDBBA33392D",
+            "ru_base"
+        ],
+        [
+            "Data/data/0b00001000.idx",
+            65536,
+            "4FFEB1BA420D37CA",
+            "ru_base"
+        ],
+        [
+            "Data/data/0c00001000.idx",
+            65536,
+            "6A905EF94D3ED5AF",
+            "ru_base"
+        ],
+        [
+            "Data/data/0d00001000.idx",
+            65536,
+            "0D952688A34C62C1",
+            "ru_base"
+        ],
+        [
+            "Data/data/0e00001000.idx",
+            65536,
+            "2A1079E80B22AD38",
+            "ru_base"
+        ],
+        [
+            "Data/data/0f00001000.idx",
+            65536,
+            "76295F12B7C129B1",
+            "ru_base"
+        ],
+        [
+            "Data/data/data.065",
+            943838010,
+            "71A860E245B1F00E",
+            "ru_base"
+        ],
+        [
+            "Data/data/data.066",
+            231632815,
+            "A02C3EB2B7EA8DE1",
+            "ru_base"
         ]
     ]
 }
