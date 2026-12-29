@@ -5,14 +5,129 @@
         "DD0BC9ABEACC3B0C02A82FAA9E4769BC34A57C0B"
     ],
     [
+        "data/scripts/mp/hud_child_cleanup.gsc",
+        852,
+        "D4669BBB1071B6ECCFACA1D61221DA60720341F9"
+    ],
+    [
+        "data/scripts/mp/mp_zombie_berlin/ambient.gsc",
+        1372,
+        "7DBDA24BEAAF50DA7C76E7688B7690E37AAA527C"
+    ],
+    [
+        "data/scripts/mp/mp_zombie_berlin/hats.gsc",
+        1476,
+        "D6629BDA8C1437745396E1CF1D30B96E0534FC17"
+    ],
+    [
+        "data/scripts/mp/mp_zombie_berlin/intro.gsc",
+        204,
+        "0D4253E1EB28B8447714F8B7189B5D9D76D1A129"
+    ],
+    [
+        "data/scripts/mp/mp_zombie_descent/intro.gsc",
+        601,
+        "05F1C1C36D627533C562A5FA48C494BA374B7DC3"
+    ],
+    [
+        "data/scripts/mp/mp_zombie_descent/trap_damage.gsc",
+        560,
+        "D96B192EFA4EAB013A2AA6DE3D53F84ECC366C31"
+    ],
+    [
+        "data/scripts/mp/mp_zombie_dig_02/trap_damage.gsc",
+        554,
+        "D6C724FA200BDAAC56EB2CC6C8FADE915F3E8699"
+    ],
+    [
+        "data/scripts/mp/mp_zombie_dig_02_srv/trap_damage.gsc",
+        64,
+        "2DCDD845FD791B9903DC081B8D14740368EF86CF"
+    ],
+    [
+        "data/scripts/mp/mp_zombie_dnk/intro.gsc",
+        323,
+        "1C039794F6CC9CAE3EB2706A2530C2CE5927B92B"
+    ],
+    [
+        "data/scripts/mp/mp_zombie_dnk/trap_damage.gsc",
+        1048,
+        "598496A78DDD7216FEAC5F79594B0C6C8A1E7782"
+    ],
+    [
+        "data/scripts/mp/mp_zombie_dnk_srv/trap_damage.gsc",
+        61,
+        "3E5F843382F0E5E97A4E2FACABFD1DB76531DEE1"
+    ],
+    [
+        "data/scripts/mp/mp_zombie_island/intro.gsc",
+        3274,
+        "25D9ADA69C45290C7E80A066C04C9B2E746114F6"
+    ],
+    [
+        "data/scripts/mp/mp_zombie_island/jumpscares.gsc",
+        619,
+        "39D8E6845A8F1E3D62CF77CCC57969C5122D7EFA"
+    ],
+    [
+        "data/scripts/mp/mp_zombie_island/model_cleanup.gsc",
+        4776,
+        "260F78AA5FCDD38430D938AA7636FAD0694F5783"
+    ],
+    [
+        "data/scripts/mp/mp_zombie_windmill/intro.gsc",
+        210,
+        "3856FFF411C330BF6D9BB7B60406F71D024A7DBE"
+    ],
+    [
         "data/scripts/mp/tesla_class_guard.gsc",
         4406,
         "1F6A36E200455B756C548D87175014C97D039C0E"
     ],
     [
+        "data/scripts/mp/zombies/bots.gsc",
+        1291,
+        "8532B0A6C844874713D4C57C57916332E1F0DF1F"
+    ],
+    [
+        "data/scripts/mp/zombies/empty_server.gsc",
+        1926,
+        "0902C02E173E0409E20B697EDBEDB1D9253BAE71"
+    ],
+    [
+        "data/scripts/mp/zombies/intro.gsc",
+        585,
+        "5CCCF570FA8A025E15578FD9F43001A6E1AFAB07"
+    ],
+    [
+        "data/scripts/mp/zombies/kill_reporting.gsc",
+        1445,
+        "DC404534E7DB0072E3DB02E35B3136553A5BE254"
+    ],
+    [
         "data/scripts/mp/zombies/loading_cinematic.gsc",
         803,
         "25B7DBAE567D0CE137B63EE04C2E6E08F0A7E609"
+    ],
+    [
+        "data/scripts/mp/zombies/pommel_cleanup.gsc",
+        1358,
+        "FFBA774B7BACF8D9424C5BF64344349162A3E191"
+    ],
+    [
+        "data/scripts/mp/zombies/wave_end.gsc",
+        2751,
+        "B8BC89FF0DA8423D24E968FDB41FACE2F4D9CD23"
+    ],
+    [
+        "data/scripts/shared/hud_child_cleanup.gsc",
+        552,
+        "5A27060A37F7697DB7547814B821CBD4DDD902F4"
+    ],
+    [
+        "data/scripts/sp/hud_child_cleanup.gsc",
+        849,
+        "C31AC77C7B2867BFECDB94ABED6BCFC00D947F81"
     ],
     [
         "data/ui_scripts/mp/cod_points/__init__.lua",
@@ -21,8 +136,8 @@
     ],
     [
         "data/ui_scripts/mp/contracts/__init__.lua",
-        716,
-        "480CE9ABD0B249B81E54034519E436F032F9D5C2"
+        3133,
+        "62E1C368693BA702DDC21854AAA503F2AB5D3032"
     ],
     [
         "data/ui_scripts/mp/custom_match/loadouts.lua",
@@ -175,6 +290,11 @@
         "FABA91746DB2FF7FC6BAA7434A2B86E5FC40E067"
     ],
     [
+        "data/ui_scripts/mp/tank_hud/__init__.lua",
+        21715,
+        "9A4F43B06EF55FB8661ABB993EB5EEFE4A89FDE4"
+    ],
+    [
         "data/ui_scripts/mp/zombies_camos/__init__.lua",
         4338,
         "05669CAE53D60F16553B8B1FBE692ECFF1B4D3AF"
@@ -187,14 +307,14 @@
     [
         "data/zone/map_previews.ff",
         5112,
-        "8336FFFF8A44863B07944535030C38E09F800EAB"
+        "8092E8A697886E01003F121830160DE3BFB44911"
     ],
     [
         "s2x.exe",
-        10772480,
-        "726D730169969F64260641C07291F2B4A03F687A"
+        10834944,
+        "313FE251A237E65F1AA8EC9FFDBABF3613252EDA"
     ],
     {
-        "ManifestHash": "B42753142DF9A0467C4F1B4C13C0BF96D8AC00D50C3277AF2D109EFD21DF0F31"
+        "ManifestHash": "FE70F760D2BD99A64926E96BF26A4DA29712E6AD683F0F7FCC8664147C7630F9"
     }
 ]
