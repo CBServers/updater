@@ -1706,6 +1706,31 @@
         },
         {
             "type": "localizeentry",
+            "name": "shield/mod_restart_title",
+            "value": "Mod Requires Restart"
+        },
+        {
+            "type": "localizeentry",
+            "name": "shield/mod_restart_desc",
+            "value": "You need to Restart the game for the mod to be installed/updated."
+        },
+        {
+            "type": "localizeentry",
+            "name": "shield/mod_restart_change",
+            "value": "You need to Restart the game for the mod to be enabled/disabled/removed."
+        },
+        {
+            "type": "localizeentry",
+            "name": "shield/mod_restart_yes",
+            "value": "Restart Game"
+        },
+        {
+            "type": "localizeentry",
+            "name": "shield/mod_restart_no",
+            "value": "No Restart"
+        },
+        {
+            "type": "localizeentry",
             "name": "shield/splitscreen_signout_title",
             "value": "Sign Out Player 2?"
         },

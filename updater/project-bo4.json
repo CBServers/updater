@@ -162,12 +162,12 @@
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/BlackoutSettings.luac",
         19078,
-        "CC15AB181465E52FF6A5B10A470FDFC14B95ABB3"
+        "AABECA79B6AC05CF1A8BE84DA6D155D3530E68B9"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/BlackoutSettings.luacallstackdb",
-        175935,
-        "E37BDED303E98ABDEE1FB44038ADA92B05DB236C"
+        176060,
+        "1D403912744B90F6CD5E968B7C502ADCAC51B31A"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/BlackoutSliderNoLocalize.luac",
@@ -242,7 +242,12 @@
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/CommunityAd.luac",
         5790,
-        "007E39B0B096F24C6EB4E1490E3D6FCC5185AF03"
+        "20787C1E627946D06BF080FD7C79A63C7CF0F3B9"
+    ],
+    [
+        "project-bo4/internals/T8ShieldSupport/Lua/Frontend/CommunityAd.luacallstackdb",
+        45189,
+        "40596673E994917CCCADAD95E45F71EEB4C31754"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/Connection.luac",
@@ -377,7 +382,12 @@
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/DraftArrows.luac",
         6203,
-        "9DD7DFC2D0DC914A4DC6D13CA99B44309E7C6304"
+        "75C61B06D037EE240D6877E81BDD886BA993A996"
+    ],
+    [
+        "project-bo4/internals/T8ShieldSupport/Lua/Frontend/DraftArrows.luacallstackdb",
+        56162,
+        "8E00E05ADA58ED6DC8F1466A9808E7830957EE24"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/EarnCodPoints.luac",
@@ -402,22 +412,22 @@
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/Elixirs.luac",
         3900,
-        "D63803E383BD646E5632CF1883CDD8A7A8F87110"
+        "CE2810AA3E2C302CF9D1AA04E2EBF91604D37547"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/Elixirs.luacallstackdb",
-        32836,
-        "72BF8480B5185F9A5C8F3DFB31DF5EAC93996E8F"
+        32668,
+        "D6CA8D22E05D50B2A9C349F3578AF0100261C9FC"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/EmblemImport.luac",
         15405,
-        "375A449539DE95B238BAC2CAA515E00096EE6A77"
+        "ED7B08C833DDA0F82B18F8203CDA9CFFDA2A0892"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/EmblemImport.luacallstackdb",
-        113645,
-        "1CA3068A13A483B645C1B0DDE96F9F29223168F2"
+        113714,
+        "4800B6EA733A4B31467AA421A3EFFC2943919161"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/ExtraCamos.luac",
@@ -442,12 +452,12 @@
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/Freerun.luac",
         38176,
-        "34B6F4452B52A4ACB6113F1F9F2D0EDA4EE9DF3B"
+        "FDBDFF719126A1C71F07519EA7A23D8483F1D140"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/Freerun.luacallstackdb",
-        299901,
-        "FF32EE9586765AB5E0F8D549C93AEAC395EBE922"
+        299668,
+        "597733DFE7F782E73F7B0F812824B8BF28CC73F5"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/Friends.luac",
@@ -472,12 +482,12 @@
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/HostTeamSwitch.luac",
         21764,
-        "8481B1DF3FCD4D6258A78B068B0B39106CC3DD06"
+        "5FB03C28A03B519F83FACD007C41AF195CC5F004"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/HostTeamSwitch.luacallstackdb",
-        209183,
-        "4A2C13783567C86BE42CA092A971CF10B70A452F"
+        210850,
+        "3BAB342C1252B71B94C731C3AF2DDD9A1ACB32E2"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/LabOffers.luac",
@@ -502,22 +512,22 @@
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/MainMenu.luac",
         107741,
-        "722011B7D2CC8684566C7C795995BFE8832DF305"
+        "4922F2EBB4C5CEEB748ECB984330524B9BD9BADC"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/MainMenu.luacallstackdb",
-        827530,
-        "863277F2FC6B75574D47C7D607C569A71B04572E"
+        840636,
+        "86157285C6F7C04E5557D5D3471DC4013C843DFB"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/Mastercraft.luac",
         8456,
-        "2C3838E579580A610E0687B26B93FDC43F4C8285"
+        "E9A2846046DB6320F1CD0812220DC636B145EF4A"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/Mastercraft.luacallstackdb",
-        71650,
-        "2D2C2E1ED078A48F8E4CF1E276E5BAF7BCEE7705"
+        71095,
+        "1FEE915C589316A5494D3D2425D4A4A604A26D62"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/MatchmakingDvars.luac",
@@ -532,22 +542,22 @@
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/MiscSettings.luac",
         13246,
-        "A1991473E40B980160CC712EBE75E01078FBA497"
+        "BEBD3ADB598977075217499D80CFB723B40EE821"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/MiscSettings.luacallstackdb",
-        114672,
-        "78DC16CE78EB5A9CCB77971546531E648B09D91D"
+        114302,
+        "9E0E540A1C3EB8EE4EC512F987BC22832109EF5E"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/ModManager.luac",
-        56194,
-        "32C0B754C6BDD30AD8BA1A1EF7EFEB40E66B7B4C"
+        60844,
+        "D92EED1E9BBDB0FBAC7E619D9327257C315C515B"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/ModManager.luacallstackdb",
-        509769,
-        "A2B2C6298B0B41C2692A5E4A31F66046D995C84D"
+        534712,
+        "6419AB84F5E3A94470F2604E95284F4F4C50A2A0"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/MovementSettings.luac",
@@ -562,12 +572,12 @@
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/MultiplayerExtraGamemodes.luac",
         13103,
-        "BBD35B9D8851883C441C557D0C137A08C9D64288"
+        "4EAD3E332D8C744E8BE5E076D924112ADC2F670E"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/MultiplayerExtraGamemodes.luacallstackdb",
-        120443,
-        "FBE7EE1E9530F061D62B8AF7E60CC800E636A3AE"
+        121731,
+        "4AAABD62AA89B3E208159E5A7374177E5AA06EED"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/MultiplayerLobbySettings.luac",
@@ -682,12 +692,12 @@
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/ReloadOverrides.luac",
         17124,
-        "E17A4C37B33F7B881F371BEB84462C20BE432213"
+        "78DBB553311DBCFC276527F91834221A8FD4E1F9"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/ReloadOverrides.luacallstackdb",
-        169313,
-        "7D3E6FE6F3C0BCB528E07629BCBFB19CDD9CABBA"
+        169301,
+        "B5421B36D9E7A7BC23C2B47DCD271E027F9C9080"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/RemovePopUps.luac",
@@ -742,12 +752,12 @@
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/ShieldOptions.luac",
         39997,
-        "CEE7BBD087C72349D97BCBC0C5352E5C8FD88281"
+        "FDDBA2DE8A25D21E6FD0FD2B08458212B5D8DE5C"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/ShieldOptions.luacallstackdb",
-        326489,
-        "B1DD0E6AED3282142A3AA26404AC3DEC9ED6A2F0"
+        326267,
+        "0FA0C640E8FF9B8093DC359FD7F65E9F51F57284"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/Social.luac",
@@ -782,12 +792,12 @@
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/StateLoopWatch.luac",
         2652,
-        "BF7F58104CF609A31B6C52AC58399C5FEB517220"
+        "2E7AC20E9510B8E99E815111EF7A7A57DF577C2F"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/StateLoopWatch.luacallstackdb",
-        21016,
-        "135667EF061E33DCE6AB0AC184D56B64C4188E23"
+        21085,
+        "1F4EF6E01A43F490056CDA922E929BAB319301AA"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/StoreUnavailable.luac",
@@ -1582,12 +1592,12 @@
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Game/CustomMapHud.luac",
         2768,
-        "8E702754515A6E0A8CBE37EC766AE32C6857B76F"
+        "6ED1EF110E0D44579270097617B5BD6F95BFBE10"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Game/CustomMapHud.luacallstackdb",
         21638,
-        "2F2F4BD942BB3EBA430B91F99276BC0DC232D5C0"
+        "2DDC39A86A405A56F5B3B46A25F308261E730198"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Game/DiscordRPC.luac",
@@ -1607,17 +1617,22 @@
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Game/ElixirsHud.luac",
         937,
-        "5C71583C1D35B44CEFDD315777EEC58CD0A9FBA5"
+        "FCA5E5F886D1A95B60700977018D715B49B12021"
+    ],
+    [
+        "project-bo4/internals/T8ShieldSupport/Lua/Game/ElixirsHud.luacallstackdb",
+        4598,
+        "C78ECE93D6BAF33C1D51E4EEFD4AA13899A55BBA"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Game/FreerunHud.luac",
         16551,
-        "88086C2C6ACA04CFE332C5EF5D9EEEC891B06FC4"
+        "3AF99073BBE4ECC4156481B2E25F4FA40DB4C0DD"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Game/FreerunHud.luacallstackdb",
-        142420,
-        "D4AA8C7715E5D86ABBADFDEA990C8A293651424C"
+        142387,
+        "8EADBA680389B7ED6EC542A698E24CDDC5487642"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Game/HashesFlash.luac",
@@ -1642,7 +1657,12 @@
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Game/OutfitPortraits.luac",
         5072,
-        "AE55D25B9D7DB187FC7B837E5861F4BE348FCB89"
+        "9097460CC9D34C9094EADC9ED5A6A6D24D8FC1E2"
+    ],
+    [
+        "project-bo4/internals/T8ShieldSupport/Lua/Game/OutfitPortraits.luacallstackdb",
+        48502,
+        "8ECD39C444DA0037DCA14D168AED663DD55083DD"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Game/PodiumHud.luac",
@@ -1717,12 +1737,12 @@
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Game/SplitscreenInput.luac",
         4024,
-        "506BE706E23F7CC306DA50C5D3049C1FAE97286A"
+        "4872F3BBAEE8786CD3612B667351892D671AB78B"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Game/SplitscreenInput.luacallstackdb",
-        40707,
-        "40DCEA2EF9E5B8B06A3285011A035C6164D8C9DE"
+        40729,
+        "0B80BB2895140D10D9A49F21C297B622576C7177"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Game/SprayGestureWheel.luac",
@@ -1786,18 +1806,18 @@
     ],
     [
         "project-bo4/internals/T8ShieldSupport/metadata.json",
-        107421,
-        "E3BD561AFA1F126E9540CE29397A974E115B1B53"
+        108270,
+        "F257175DDE112DD50543B901449C0EA4263C5AD6"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Scripts/SupportCSC.csic",
         52348,
-        "C5D6EEFF7DDBCB0FB8AB3F1328B1B64814092543"
+        "3122E770C5C60D301F5C6DF2E31FD35AAE23D8EB"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Scripts/SupportGSC.gsic",
         399284,
-        "5DCBCF6693670B173CD23DD33B4C60D3236DACC3"
+        "E0ADF3163C077BA99674DDEFB5D6882356033CD1"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/SupportUtils/SupportErrors.tsv",
@@ -1807,7 +1827,7 @@
     [
         "project-bo4/internals/T8ShieldSupport/SupportUtils/SupportHashes.txt",
         81033,
-        "F9917FA2428EC5A317BEE4DCDC5B00E5E48432D7"
+        "ADBDE320111A8E300B1B2C08879E5A28F99036EC"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/SupportUtils/SupportStrings.txt",
@@ -2021,8 +2041,8 @@
     ],
     [
         "project-bo4/launcher/XInput9_1_0.dll",
-        6775296,
-        "2C56F8BB668517A053CD3BEF3A01BCF480374FED"
+        6871040,
+        "6F7AD3614E5889FBE83D57FAFC8FEA52E4483E49"
     ],
     [
         "project-bo4/music_manager/music/add your own musics here.txt",
@@ -2170,6 +2190,6 @@
         "D7764C549831E7750B8F178BEC426BC2E05D0F7E"
     ],
     {
-        "ManifestHash": "9C9FDD1B828C5026E9ADCDC488CD06BA1D264DB991423F3621A71B7D3C1DA6F6"
+        "ManifestHash": "5EB9B106CF9D02004DF09D5BD3DB5FC892F1D434A60F2563AD2A22CDEF03411F"
     }
 ]
