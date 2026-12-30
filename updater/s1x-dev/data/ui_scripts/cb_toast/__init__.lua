@@ -157,14 +157,22 @@ local function show_toast(root, event)
 	toast:addElement(timer)
 end
 
-local root = Engine.GetLuiRoot()
-if root then
+local function listen(root)
 	root:registerEventHandler("cb_toast", function(element, event)
 		local ok, err = pcall(show_toast, root, event)
 		if not ok then
 			print("[cb_lui] cb_toast: " .. tostring(err))
 		end
 	end)
-else
+end
+
+-- When a match loads, the roots are there before Engine.GetLuiRoot knows them
+local listening = false
+for _, root in pairs(LUI.roots or {}) do
+	listen(root)
+	listening = true
+end
+
+if not listening then
 	print("[cb_lui] cb_toast: no LUI root")
 end

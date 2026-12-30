@@ -29,6 +29,9 @@ game:addlocalizedstring("LUA_MENU_UNLOCKALL_ITEMS_DESC", "Unlock items that are 
 game:addlocalizedstring("LUA_MENU_UNLOCKALL_LOOT", "Unlock All Loot")
 game:addlocalizedstring("LUA_MENU_UNLOCKALL_LOOT_DESC", "Unlock supply drop loot.")
 
+game:addlocalizedstring("LUA_MENU_ENDLESS_SUPPLY_DROPS", "Endless Supply Drops")
+game:addlocalizedstring("LUA_MENU_ENDLESS_SUPPLY_DROPS_DESC", "Open as many advanced supply drops as you like. You keep everything you get.")
+
 game:addlocalizedstring("LUA_MENU_UNLOCKALL_CLASSES", "Unlock All Classes")
 game:addlocalizedstring("LUA_MENU_UNLOCKALL_CLASSES_DESC", "Unlock extra class slots.")
 
@@ -39,6 +42,7 @@ game:addlocalizedstring("LUA_MENU_RANK_DESC", "Edit rank.")
 
 local armorybutton = LUI.MPLobbyBase.AddArmoryButton
 LUI.MPLobbyBase.AddArmoryButton = function(menu)
+	armorybutton(menu)
 	menu:AddButton("@LUA_MENU_STATS", function(a1, a2)
 		LUI.FlowManager.RequestAddMenu(a1, "menu_stats", true, nil)
 	end)
@@ -122,6 +126,15 @@ LUI.MenuBuilder.registerType("menu_stats", function(a1, a2)
 			ToggleEnable("cg_unlockall_loot")
 		end)
 
+	local endlessbutton = menu:AddButtonVariant(GenericButtonSettings.Variants.Select,
+		"@LUA_MENU_ENDLESS_SUPPLY_DROPS", "@LUA_MENU_ENDLESS_SUPPLY_DROPS_DESC", function()
+			return IsEnabled("cg_endlessSupplyDrops")
+		end, function()
+			ToggleEnable("cg_endlessSupplyDrops")
+		end, function()
+			ToggleEnable("cg_endlessSupplyDrops")
+		end)
+
 	local classesbutton = menu:AddButtonVariant(GenericButtonSettings.Variants.Select,
 		"@LUA_MENU_UNLOCKALL_CLASSES", "@LUA_MENU_UNLOCKALL_CLASSES_DESC", function()
 			return IsEnabled("cg_unlockall_classes")
@@ -132,7 +145,7 @@ LUI.MenuBuilder.registerType("menu_stats", function(a1, a2)
 		end)
 
 	local prestige = Engine.GetPlayerDataEx(0, CoD.StatsGroup.Ranked, "prestige") or 0
-	local experience = Engine.GetPlayerDataEx(0, CoD.StatsGroup.Ranked, "experience") or 0
+	local experience = AAR.GetCareerExperience(0)
 	local rank = AAR.GetRankForXP(experience, prestige)
 
 	local prestigevalue = prestige
@@ -140,6 +153,10 @@ LUI.MenuBuilder.registerType("menu_stats", function(a1, a2)
 
 	-- save changes made
 	local save_changes = function()
+		if (prestigevalue == prestige and rankvalue == rank) then
+			return
+		end
+
 		Engine.SetPlayerDataEx(0, CoD.StatsGroup.Ranked, "prestige", tonumber(prestigevalue))
 
 		local rank = tonumber(rankvalue)
@@ -147,6 +164,10 @@ LUI.MenuBuilder.registerType("menu_stats", function(a1, a2)
 		local experience = rank == 0 and 0 or Rank.GetRankMaxXP(tonumber(rankvalue) - 1, prestige)
 
 		Engine.SetPlayerDataEx(0, CoD.StatsGroup.Ranked, "experience", experience)
+
+		-- XP from redeemed loot is counted on top, so start it over
+		local lootexperience = Engine.GetPlayerDataEx(0, CoD.StatsGroup.Ranked, "inventoryTotalXP") or 0
+		Engine.SetPlayerDataEx(0, CoD.StatsGroup.Ranked, "inventoryXPAtLastReset", lootexperience)
 	end
 
 	-- back callback
@@ -174,7 +195,7 @@ end)
 
 function CreateEditButton(menu, dvar, name, desc, callback)
 	local prestige = Engine.GetPlayerDataEx(0, CoD.StatsGroup.Ranked, "prestige") or 0
-	local experience = Engine.GetPlayerDataEx(0, CoD.StatsGroup.Ranked, "experience") or 0
+	local experience = AAR.GetCareerExperience(0)
 
 	local dvarValue = nil
 	local max = nil

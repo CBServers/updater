@@ -1,4 +1,4 @@
-if (game:issingleplayer() or not Engine.InFrontend()) then
+if (game:issingleplayer() or not Engine.InFrontend() or partyprivacy.isenabled()) then
 	return
 end
 

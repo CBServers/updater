@@ -18,7 +18,8 @@ LeaveXboxLive = function(f5_arg0)
 	end
 end
 
-function LeaveLobby(a1)
+-- local, or it replaces the game's own LeaveLobby, which closes the private match lobby
+local function LeaveLobby(a1)
 	LUI.MarketingPanel.ClearViewedMessages({ LUI.MarketingLocation.CaC, LUI.MarketingLocation.PlayOnline,
 		LUI.MarketingLocation.CaO })
 	LeaveXboxLive()
@@ -43,7 +44,7 @@ function menu_xboxlive(a1, a2)
 	-- server list button
 	local serverListButton = menu:AddButton("@LUA_MENU_SERVERLIST", function(a1, a2)
 		LUI.FlowManager.RequestAddMenu(a1, "menu_systemlink_join", true, nil)
-	end)
+	end, MPLobbyOnline.disablePublicMatchButton)
 	serverListButton:setDisabledRefreshRate(500)
 
 	-- private match button

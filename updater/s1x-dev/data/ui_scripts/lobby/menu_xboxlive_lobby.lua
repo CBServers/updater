@@ -4,6 +4,11 @@ function StartButtonAction(f2_arg0, f2_arg1)
 	Engine.SetDvarInt("party_minplayers", 1)
 end
 
+-- Only the leader starts the match, in Exo Zombies everyone presses Ready Up
+function IsStartButtonDisabled()
+	return not Engine.IsZombiesMode() and Lobby.IsInPrivateParty() and not Lobby.IsPrivatePartyHost()
+end
+
 function StartButtonText(f5_arg0, f5_arg1)
 	f5_arg0:processEvent({
 		name = "refresh_disabled"
@@ -37,7 +42,7 @@ function menu_xboxlive_lobby(f7_arg0, f7_arg1)
 	}, true)
 	f7_local1:setClass(LUI.MPLobbyPublic)
 	if Engine.IsMultiplayer() then
-		f7_local1:AddReadyUpButton("pt_AliensReadyUpPublicInUse", StartButtonAction, false, StartButtonText)
+		f7_local1:AddReadyUpButton("pt_AliensReadyUpPublicInUse", StartButtonAction, IsStartButtonDisabled, StartButtonText)
 		-- f7_local1:AddButton( "@LUA_MENU_GAME_SETUP", OnGameSetup ) -- WIP
 	end
 	if Engine.IsCoreMode() then

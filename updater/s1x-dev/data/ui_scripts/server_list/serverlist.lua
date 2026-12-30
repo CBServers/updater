@@ -45,7 +45,22 @@ function menu_systemlink_join(f19_arg0, f19_arg1)
 	Lobby.RefreshServerList(Engine.GetFirstActiveController())
 
 	SystemLinkJoinMenu.UpdateGameList(menu)
-	menu:registerEventHandler("updateGameList", SystemLinkJoinMenu.UpdateGameList)
+
+	-- members follow their leader, so whoever becomes one while the browser is open leaves it
+	local closing = false
+	menu:registerEventHandler("updateGameList", function(...)
+		if closing then
+			return
+		end
+
+		if Lobby.IsInPrivateParty() and not Lobby.IsPrivatePartyHost() then
+			closing = true
+			LUI.FlowManager.RequestLeaveMenu(menu)
+			return
+		end
+
+		return SystemLinkJoinMenu.UpdateGameList(...)
+	end)
 	menu:addElement(LUI.UITimer.new(250, "updateGameList"))
 
 	menu:AddHelp({

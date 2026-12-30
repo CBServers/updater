@@ -32,7 +32,7 @@
     [
         "data/dw/social_tu22.cfg",
         5010,
-        "AD730BBB5D12917B89447824FF827821A999FB28"
+        "1933F9265242A7DD81A1592CDDAD5E4E21154D03"
     ],
     [
         "data/dw/winStoreConfig_tu22.csv",
@@ -71,13 +71,13 @@
     ],
     [
         "data/ui_scripts/cb_toast/__init__.lua",
-        4725,
-        "4660CDAA9DF58F07AB1E9C41773D3538610D95DF"
+        4910,
+        "629A63AD8F3DF4FB03D69F5D4455E51A5B0A370F"
     ],
     [
         "data/ui_scripts/endgame/__init__.lua",
-        6259,
-        "9E37860EA7B1CCD33B20EA596417A931907719A8"
+        7567,
+        "2623A5DC11147072ECB5FD10AF8829FC929AE813"
     ],
     [
         "data/ui_scripts/hud_info/hud.lua",
@@ -96,13 +96,13 @@
     ],
     [
         "data/ui_scripts/lobby/menu_xboxlive.lua",
-        3609,
-        "A51C711D3D3E64F66193C095839DB03C3F5E3162"
+        3744,
+        "9684757FAD76B59146CEDEFB1039175017BC3AFF"
     ],
     [
         "data/ui_scripts/lobby/menu_xboxlive_lobby.lua",
-        2952,
-        "F1AA5B7EB8043C80DEB17A79859A9CE024B6A1B8"
+        3183,
+        "DA09CAB6A9FB6612CBFCE911DD8E4657D3FFDD7F"
     ],
     [
         "data/ui_scripts/lobby/__init__.lua",
@@ -110,14 +110,29 @@
         "0E78A2BCABB5BE7447EBA5F4EF85B19D106139C0"
     ],
     [
+        "data/ui_scripts/manage_party/__init__.lua",
+        7752,
+        "1354D287F975223D697ECFF1E04CA4752D596AC8"
+    ],
+    [
         "data/ui_scripts/match_settings/__init__.lua",
-        7780,
-        "CD006ED0C192909924F2CCD48AEAAEFE9CA6FD06"
+        7808,
+        "BD1E2267A42DF1BB20E9E53BAF72C84A587F18FC"
     ],
     [
         "data/ui_scripts/nat_friends/__init__.lua",
-        2731,
-        "6984CCDDA6467763E0D76650E08075181DA26D40"
+        2759,
+        "CAE452F41077FF31DF64F260093DFBDF04C0BCA0"
+    ],
+    [
+        "data/ui_scripts/party_relaunch/__init__.lua",
+        1163,
+        "54658437659BFC4D8A2B12656AB0BCE67C1D97B5"
+    ],
+    [
+        "data/ui_scripts/party_room/__init__.lua",
+        2141,
+        "65D85ED5E65C855A0FE3DDF88E99D274704A7EC5"
     ],
     [
         "data/ui_scripts/patches/__init__.lua",
@@ -136,8 +151,8 @@
     ],
     [
         "data/ui_scripts/server_list/serverlist.lua",
-        2134,
-        "B1BD3F6B9F34693631A22B1B4ED50C9561632776"
+        2465,
+        "839721E149E18AD93289671DE3ABD29D170448BE"
     ],
     [
         "data/ui_scripts/server_list/__init__.lua",
@@ -146,13 +161,18 @@
     ],
     [
         "data/ui_scripts/stats/__init__.lua",
-        6249,
-        "D14940437A804EC050711904EBAE5BB2D0125679"
+        7085,
+        "389BA83D6672B23AED203E82E9EC2728CB2D61D9"
+    ],
+    [
+        "data/ui_scripts/supply_drops/__init__.lua",
+        1393,
+        "0FC06C4E15AEBD18FE8457791C1EB77D2AF40A9B"
     ],
     [
         "s1x.exe",
-        7848960,
-        "A1EF1557E3EF496429EB31F6AF1C7A240E861BCE"
+        8047104,
+        "9DADF4CF26061C19292269B6AFA28711C47C8D1D"
     ],
     [
         "s1_mp64_ship.exe",
@@ -165,6 +185,6 @@
         "BF0B4972F9CFF75958BA77D36E899AB712E10DAA"
     ],
     {
-        "ManifestHash": "D9AE7F8F279FB64F4BBE7DC17CBF452CA771CC344D70FD6FA133AB6E838F41E0"
+        "ManifestHash": "D4EC96016FA8E3B005F8ADD7FFC0436E5B83E6F941CA517D7FCD59F4AECE7298"
     }
 ]

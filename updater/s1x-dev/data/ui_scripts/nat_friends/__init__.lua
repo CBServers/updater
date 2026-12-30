@@ -1,4 +1,4 @@
-if (game:issingleplayer()) then
+if (game:issingleplayer() or partyprivacy.isenabled()) then
 	return
 end
 
