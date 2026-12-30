@@ -1812,12 +1812,12 @@
     [
         "project-bo4/internals/T8ShieldSupport/Scripts/SupportCSC.csic",
         52348,
-        "3122E770C5C60D301F5C6DF2E31FD35AAE23D8EB"
+        "C8442DF82A3560BA0CD2C256A0E97717623DB046"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Scripts/SupportGSC.gsic",
-        399284,
-        "E0ADF3163C077BA99674DDEFB5D6882356033CD1"
+        399900,
+        "3BB3D394BA6815873D0AB1FF6477FFEF8A8C0FEF"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/SupportUtils/SupportErrors.tsv",
@@ -1826,8 +1826,8 @@
     ],
     [
         "project-bo4/internals/T8ShieldSupport/SupportUtils/SupportHashes.txt",
-        81033,
-        "ADBDE320111A8E300B1B2C08879E5A28F99036EC"
+        81509,
+        "AD992BB46442F9E04C45B8370D6BAB53DC74337C"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/SupportUtils/SupportStrings.txt",
@@ -2042,7 +2042,7 @@
     [
         "project-bo4/launcher/XInput9_1_0.dll",
         6871040,
-        "6F7AD3614E5889FBE83D57FAFC8FEA52E4483E49"
+        "9C3D15BE71B46A40A7CCA59CA65C58A7B8571AEA"
     ],
     [
         "project-bo4/music_manager/music/add your own musics here.txt",
@@ -2190,6 +2190,6 @@
         "D7764C549831E7750B8F178BEC426BC2E05D0F7E"
     ],
     {
-        "ManifestHash": "5EB9B106CF9D02004DF09D5BD3DB5FC892F1D434A60F2563AD2A22CDEF03411F"
+        "ManifestHash": "B0589057CAECC1C138D1B46304CB593FE36BBF57C3EC5B8737C4F8B18569A699"
     }
 ]
