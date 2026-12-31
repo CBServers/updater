@@ -137,8 +137,15 @@ BoiiiParty.StepLobbyToMode = function(mainMode)
 
 	local current = LobbyData:UITargetFromId(Engine.GetLobbyUIScreen())
 	if current ~= nil and current.mainMode == mainMode then
+		-- Our own step opens the mode's game lobby a moment after the menu shows
+		local opening = lobbyStep ~= nil and current.lobbyType == Enum.LobbyType.LOBBY_TYPE_GAME
+			and not Engine.IsLobbyActive(Enum.LobbyType.LOBBY_TYPE_GAME) and Engine.milliseconds() - lobbyStep.at < LOBBY_STEP_TIMEOUT
+		if LobbyBusy() or opening then
+			return "wait"
+		end
+
 		lobbyStep = nil
-		return LobbyBusy() and "wait" or "done"
+		return "done"
 	end
 
 	-- The title screen still needs START to sign in
@@ -165,6 +172,27 @@ BoiiiParty.StepLobbyToMode = function(mainMode)
 	end
 
 	return "wait"
+end
+
+-- A server's lobby took the place of the one the Zombies menu keeps the party in; going back a menu makes a new one
+BoiiiParty.RestoreLobby = function()
+	-- Leaving alone rebuilds the private lobby first
+	if not Engine.IsLobbyActive(Enum.LobbyType.LOBBY_TYPE_PRIVATE) then
+		return "wait"
+	end
+
+	local current = LobbyData:UITargetFromId(Engine.GetLobbyUIScreen())
+	if not Engine.IsLobbyHost(Enum.LobbyType.LOBBY_TYPE_PRIVATE) or Engine.IsLobbyActive(Enum.LobbyType.LOBBY_TYPE_GAME)
+		or current == nil or current.lobbyType ~= Enum.LobbyType.LOBBY_TYPE_GAME then
+		return "done"
+	end
+
+	if LobbyBusy() then
+		return "wait"
+	end
+
+	Engine.LobbyVM_CallFunc("GoBack", {controller = Engine.GetPrimaryController(), withParty = LuaEnums.LEAVE_WITH_PARTY.WITH})
+	return "done"
 end
 
 -- The leader's quit from a server the party followed it into offers to bring the party along

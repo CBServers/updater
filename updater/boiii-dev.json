@@ -6,8 +6,8 @@
     ],
     [
         "boiii.exe",
-        3529728,
-        "4012E2BEF98D9B7EBF5EB883896C0DA79DFD924F"
+        3549696,
+        "8F2316C860B04E4C260567A8AB77A1C2590DBC94"
     ],
     [
         "data/gamesettings/mp/gamesettings_escort.cfg",
@@ -171,8 +171,8 @@
     ],
     [
         "data/ui_scripts/party_follow/__init__.lua",
-        6057,
-        "8EA919C46501E75D730F173B1A010F002949B588"
+        7154,
+        "02FA2FB746F232CE912787F3D404B6EBE70D4437"
     ],
     [
         "data/ui_scripts/playlist/widget_playlist_category_match_settings_info.lua",
@@ -220,6 +220,6 @@
         "BE692175B916BC9A8098835BB1EE5A288B35D1E8"
     ],
     {
-        "ManifestHash": "4D31EEE68D6371508A00D1F67E486FB1A8CB0175701313F3A20627937F6F6D3F"
+        "ManifestHash": "40D82027AC03BA97A3DBB0644AB8DFBC345053664B6DA4CE7393E51184F82F95"
     }
 ]
