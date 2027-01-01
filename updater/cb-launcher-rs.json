@@ -220,6 +220,26 @@
         "904FDA85074945A2DAD633A5E7346D15FECFC3A0"
     ],
     [
+        "data/art/moscovium/capsule.jpg",
+        73226,
+        "D76357D25CD8515BE8B8023D59E7FA4E0A5E7C59"
+    ],
+    [
+        "data/art/moscovium/hero.jpg",
+        218102,
+        "4A090AA8CB2B237BE09CF8A8813BE879667F3822"
+    ],
+    [
+        "data/art/moscovium/icon.ico",
+        6417,
+        "8ADBC6F5F2CD2FD36811FFFEF75A11F358250EFC"
+    ],
+    [
+        "data/art/moscovium/logo.png",
+        43577,
+        "C838762BE1392EBB0E2E612BDE1FB35ACA710048"
+    ],
+    [
         "data/art/mw2/capsule.jpg",
         96323,
         "1AB910901072462738DC73640C68489789E7D44E"
@@ -391,8 +411,8 @@
     ],
     [
         "data/manifests/bo4.json",
-        75861,
-        "C15DD5FFCBFC6FC4369E8E37300E155AF870955D"
+        94905,
+        "FA0CEBC37BC60F3696A79826C05A8E0664951B21"
     ],
     [
         "data/manifests/cod1.json",
@@ -436,8 +456,8 @@
     ],
     [
         "data/manifests/mw2r.json",
-        37156,
-        "3FDD0F5E58631DC068B449D80AB8DA0365BAAB8D"
+        47183,
+        "86766A82B2B076E9847DC820E48E4F8AD0AE6208"
     ],
     [
         "data/manifests/mw3.json",
@@ -461,20 +481,20 @@
     ],
     [
         "linux/cb-ipc-bridge.exe",
-        438272,
-        "5A31ECF789A96DAAB1984C2C85986E765DAC7F1D"
+        439296,
+        "AEF199D2007F222BAE9E5F4DB3F57EFF7DAC0AC1"
     ],
     [
         "linux/cb-launcher",
-        42481456,
-        "8E073115A8B396F030B338668FE848295DEA9259"
+        43891624,
+        "9FB5733EB101D8A86086B84B25229EE9DE916632"
     ],
     [
         "windows/cb-launcher.exe",
-        34272768,
-        "4F0A78A460756F14D75E0996F2A4B85DE1F6AF69"
+        35916800,
+        "7469D4CBCC62B7F2491181F3D40CD6B84FFD5309"
     ],
     {
-        "ManifestHash": "A4961349166D738B1639F84D5A7A3225C342EED050571423F2837D3689E9FD3F"
+        "ManifestHash": "7C7F7BBEEDBFA80BD0CDE49D0AB5B5EA14B79675F93158A066730C514EE31862"
     }
 ]
