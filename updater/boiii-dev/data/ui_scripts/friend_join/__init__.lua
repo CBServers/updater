@@ -207,8 +207,8 @@ pcall( function ()
 	end
 end )
 
--- toast on INVITE GAME, mirroring the open-to-friends toggle toast; when we're the host of a
--- closed match or lobby, sending the invite auto-opens it (C++ request_invite), so say that too
+-- toast on INVITE GAME; when we're the host of a closed match or lobby, sending the invite
+-- moves it to INVITE ONLY (C++ request_invite), so say that too
 pcall( function ()
 	require( "ui.uieditor.actions" )
 

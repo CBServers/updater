@@ -2,6 +2,49 @@ if Engine.GetCurrentMap() ~= "core_frontend" then
 	return
 end
 
+local PRIVACY_VAR = "party_privacyStatus"
+
+-- Writes the same profile var as the stock dropdown under Social; native_party.cpp follows it
+local function createPrivacySetting(controller)
+	local id = "BoiiiLobbySettings_privacy"
+	local title = Engine.Localize("MPUI_LOBBY_PRIVACY")
+	local desc = "Who can join your lobby and the matches you host. This is the same setting as under Social, and you can also change it in the pause menu."
+
+	DataSources[id] = DataSourceHelpers.ListSetup(id, function()
+		local current = tonumber(Engine.ProfileValueAsString(controller, PRIVACY_VAR))
+		local levels = {}
+		for _, level in ipairs({
+			{Enum.PartyPrivacy.PARTY_PRIVACY_OPEN, "MENU_PARTY_PRIVACY_OPEN"},
+			{Enum.PartyPrivacy.PARTY_PRIVACY_FRIENDS_ONLY, "MENU_PARTY_PRIVACY_FRIENDS_ONLY"},
+			{Enum.PartyPrivacy.PARTY_PRIVACY_INVITE_ONLY, "MENU_PARTY_PRIVACY_INVITE_ONLY"},
+			{Enum.PartyPrivacy.PARTY_PRIVACY_CLOSED, "MENU_PARTY_PRIVACY_CLOSED"},
+		}) do
+			table.insert(levels, {
+				models = {text = level[2]},
+				properties = {
+					title = title,
+					desc = desc,
+					value = level[1],
+					selectIndex = level[1] == current,
+					loopEdges = false,
+					action = function(self, element, controller)
+						UpdateInfoModels(element)
+						if tonumber(Engine.ProfileValueAsString(controller, PRIVACY_VAR)) ~= element.value then
+							Engine.SetProfileVar(controller, PRIVACY_VAR, element.value)
+							Engine.Exec(controller, "updategamerprofile")
+						end
+					end
+				}
+			})
+		end
+		levels[1].properties.first = true
+		levels[#levels].properties.last = true
+		return levels
+	end)
+
+	return {models = {name = title, desc = desc, optionsDatasource = id}}
+end
+
 DataSources.BoiiiLobbySettings = DataSourceHelpers.ListSetup("BoiiiLobbySettings", function(controller)
 	local optionsTable = {}
 
@@ -13,20 +56,7 @@ DataSources.BoiiiLobbySettings = DataSourceHelpers.ListSetup("BoiiiLobbySettings
 		Engine.SetDvar(dvarName, f1_arg1.value)
 	end
 
-	table.insert(optionsTable,
-		CoD.OptionsUtility.CreateDvarSettings(controller, "Open To Friends",
-			"Open to friends as soon as a match you host starts, instead of opening it from the pause menu. After the match your lobby goes back to your LOBBY PRIVACY setting. Stays set until you restart the game.",
-			"BoiiiLobbySettings_auto_open", "nat_autoOpen", {
-				{
-					option = "MENU_DISABLED",
-					value = 0,
-					default = true
-				},
-				{
-					option = "MENU_ENABLED",
-					value = 1
-				},
-			}, nil, updateDvar))
+	table.insert(optionsTable, createPrivacySetting(controller))
 
 	local sessionMode = Engine.CurrentSessionMode()
 	if sessionMode == Enum.eModes.MODE_ZOMBIES or sessionMode == Enum.eModes.MODE_CAMPAIGN then
@@ -107,12 +137,11 @@ LUI.createMenu.BoiiiLobbySettingsMenu = function(controller)
 		name = "update_state",
 		menu = self
 	})
-	if not self:restoreState() then
-		self.Options:processEvent({
-			name = "gain_focus",
-			controller = controller
-		})
-	end
+	-- No restoreState: it would put back an old slider position and write that level again
+	self.Options:processEvent({
+		name = "gain_focus",
+		controller = controller
+	})
 
 	LUI.OverrideFunction_CallOriginalSecond(self, "close", function(element)
 		element.GameSettingsBackground:close()

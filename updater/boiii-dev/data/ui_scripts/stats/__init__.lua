@@ -46,7 +46,51 @@ DataSources.MPStatsSettings = DataSourceHelpers.ListSetup("MPStatsSettings", fun
 					value = 1
 				},
 			}, nil, updateDvar))
+	if Engine.CurrentSessionMode() == Enum.eModes.MODE_ZOMBIES then
+		table.insert(optionsTable,
+			CoD.OptionsUtility.CreateDvarSettings(controller, "Unlimited GobbleGums",
+				"All GobbleGums are available and never run out.", "MPStatsSettings_unlimited_gobblegums",
+				"cg_unlockall_gobblegums", {
+					{
+						option = "MENU_DISABLED",
+						value = 0,
+						default = true
+					},
+					{
+						option = "MENU_ENABLED",
+						value = 1
+					},
+				}, nil, updateDvar))
+		table.insert(optionsTable,
+			CoD.OptionsUtility.CreateDvarSettings(controller, "Unlimited Liquid Divinium",
+				"Opening vats and buying Distills costs nothing. The Liquid Divinium you earned is kept.", "MPStatsSettings_unlimited_divinium",
+				"cg_unlimited_divinium", {
+					{
+						option = "MENU_DISABLED",
+						value = 0,
+						default = true
+					},
+					{
+						option = "MENU_ENABLED",
+						value = 1
+					},
+				}, nil, updateDvar))
+	end
 	if Engine.CurrentSessionMode() == Enum.eModes.MODE_MULTIPLAYER then
+		table.insert(optionsTable,
+			CoD.OptionsUtility.CreateDvarSettings(controller, "Unlimited Cryptokeys",
+				"Opening supply drops costs nothing. The Cryptokeys you earned are kept.", "MPStatsSettings_unlimited_cryptokeys",
+				"cg_unlimited_cryptokeys", {
+					{
+						option = "MENU_DISABLED",
+						value = 0,
+						default = true
+					},
+					{
+						option = "MENU_ENABLED",
+						value = 1
+					},
+				}, nil, updateDvar))
 		table.insert(optionsTable,
 			CoD.OptionsUtility.CreateDvarSettings(controller, "Unlock All Purchases",
 				"All items that need to be purchased with unlock tokens are unlocked.", "MPStatsSettings_purchase_all",

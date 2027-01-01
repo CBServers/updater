@@ -1,15 +1,64 @@
-local function insertFriendsToggle(options, index)
-	local isOpen = Dvar.nat_open:get()
+local PRIVACY_OVERLAY = "BoiiiLobbyPrivacy"
+
+local privacyLevels = {
+	{value = Enum.PartyPrivacy.PARTY_PRIVACY_OPEN, name = "MENU_PARTY_PRIVACY_OPEN"},
+	{value = Enum.PartyPrivacy.PARTY_PRIVACY_FRIENDS_ONLY, name = "MENU_PARTY_PRIVACY_FRIENDS_ONLY"},
+	{value = Enum.PartyPrivacy.PARTY_PRIVACY_INVITE_ONLY, name = "MENU_PARTY_PRIVACY_INVITE_ONLY"},
+	{value = Enum.PartyPrivacy.PARTY_PRIVACY_CLOSED, name = "MENU_PARTY_PRIVACY_CLOSED"}
+}
+
+local function getPrivacyText()
+	local title = Engine.Localize("MPUI_LOBBY_PRIVACY_CAPS")
+	local current = game.getLobbyPrivacy()
+	for _, level in ipairs(privacyLevels) do
+		if level.value == current then
+			return title .. ": " .. LocalizeToUpperString(level.name)
+		end
+	end
+	return title
+end
+
+CoD.OverlayUtility.AddSystemOverlay(PRIVACY_OVERLAY, {
+	menuName = "SystemOverlay_Full",
+	categoryType = CoD.OverlayUtility.OverlayTypes.Settings,
+	title = Engine.Localize("MPUI_LOBBY_PRIVACY_CAPS"),
+	description = "Who can join your lobby and the matches you host. Players who are already in stay.",
+	listDatasource = function(textModel)
+		DataSources[PRIVACY_OVERLAY] = DataSourceHelpers.ListSetup(PRIVACY_OVERLAY, function(controller)
+			local current = game.getLobbyPrivacy()
+			local options = {}
+			for _, level in ipairs(privacyLevels) do
+				table.insert(options, {
+					models = {displayText = LocalizeToUpperString(level.name)},
+					properties = {
+						action = function(element, event, controller, param, menu)
+							game.setLobbyPrivacy(level.value)
+							if textModel then
+								Engine.SetModelValue(textModel, getPrivacyText())
+							end
+							GoBack(menu, controller)
+						end,
+						selectIndex = level.value == current
+					}
+				})
+			end
+			return options
+		end, true, nil)
+		return PRIVACY_OVERLAY
+	end,
+	[CoD.OverlayUtility.GoBackPropertyName] = CoD.OverlayUtility.DefaultGoBack
+})
+
+local function insertLobbyPrivacy(options, index)
+	-- An older boiii.exe lacks this, and an error here would take the whole pause menu with it
+	if not game.getLobbyPrivacy then
+		return
+	end
+
 	table.insert(options, index or #options + 1, {models = {
-		displayText = isOpen and "CLOSE TO FRIENDS" or "OPEN TO FRIENDS",
-		action = function(...)
-			Engine.Exec(nil, "nat_host")
-			CoD.OverlayUtility.ShowToast("Invite",
-				isOpen and "CLOSED TO FRIENDS" or "OPEN TO FRIENDS",
-				isOpen and "Friends can no longer join this match."
-					or "Friends can now join this match.",
-				isOpen and "uie_t7_icon_menu_invite_fail" or "uie_t7_icon_menu_invite_sent")
-			StartMenuGoBack_ListElement(...) -- close the pause menu so the label refreshes on reopen
+		displayText = getPrivacyText(),
+		action = function(self, element, controller, param, menu)
+			CoD.OverlayUtility.CreateOverlay(controller, menu, PRIVACY_OVERLAY, element:getModel(controller, "displayText"))
 		end
 	}})
 end
@@ -49,7 +98,7 @@ DataSources.StartMenuGameOptions = ListHelper_SetupDataSource("StartMenuGameOpti
 				table.insert(options, {models = {displayText = "MENU_CHANGE_DIFFICULTY_CAPS", action = OpenDifficultySelect}})
 			end
 			if controller == Engine.GetPrimaryController() and not (CoD.isSafehouse and inTrainingSim == 1) then
-				insertFriendsToggle(options)
+				insertLobbyPrivacy(options)
 			end
 			if CoD.isSafehouse and inTrainingSim == 1 then
 				table.insert(options, {models = {displayText = "MENU_END_TRAINING_SIM", action = EndTrainingSim}})
@@ -74,7 +123,7 @@ DataSources.StartMenuGameOptions = ListHelper_SetupDataSource("StartMenuGameOpti
 		end
 		if controller == 0 then
 			if isLobbyHost then
-				insertFriendsToggle(options)
+				insertLobbyPrivacy(options)
 			end
 			local endGameText = "MENU_QUIT_GAME_CAPS"
 			if isLobbyHost then
@@ -88,7 +137,7 @@ DataSources.StartMenuGameOptions = ListHelper_SetupDataSource("StartMenuGameOpti
 			table.insert(options, {models = {displayText = "MENU_RESTART_LEVEL_CAPS", action = RestartGame}})
 		end
 		if isLobbyHost then
-			insertFriendsToggle(options)
+			insertLobbyPrivacy(options)
 			table.insert(options, {models = {displayText = "MENU_END_GAME_CAPS", action = QuitGame_MP}})
 		else
 			table.insert(options, {models = {displayText = "MENU_QUIT_GAME_CAPS", action = QuitGame_MP}})
@@ -98,7 +147,7 @@ DataSources.StartMenuGameOptions = ListHelper_SetupDataSource("StartMenuGameOpti
 	return options
 end, true)
 
--- AAE's zombies pause menu builds its own list instead of StartMenuGameOptions; slot the toggle in above END GAME
+-- AAE's zombies pause menu builds its own list instead of StartMenuGameOptions; slot the button in above END GAME
 local listHelperPrepare = CoD.BoiiiListHelperPrepare or ListHelper_Prepare
 CoD.BoiiiListHelperPrepare = listHelperPrepare
 ListHelper_Prepare = function(list, controller, name, listFunc, ...)
@@ -113,7 +162,7 @@ ListHelper_Prepare = function(list, controller, name, listFunc, ...)
 					break
 				end
 			end
-			insertFriendsToggle(options, endGameIndex)
+			insertLobbyPrivacy(options, endGameIndex)
 			return options
 		end
 	end

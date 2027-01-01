@@ -1,5 +1,6 @@
 -- The party follows its leader into dedicated servers (party_follow.cpp): the leader's NOT ENOUGH ROOM prompt,
--- the lobby mode switch before the join, and QUIT WITH PARTY / QUIT ALONE in the leader's in-match quit
+-- the lobby mode switch before the join, and QUIT WITH PARTY / QUIT ALONE in the leader's in-match quit.
+-- A member's quit question says when leaving the match also leaves the party
 
 if CoD == nil or CoD.OverlayUtility == nil or game == nil then
 	return
@@ -176,11 +177,6 @@ end
 
 -- A server's lobby took the place of the one the Zombies menu keeps the party in; going back a menu makes a new one
 BoiiiParty.RestoreLobby = function()
-	-- Leaving alone rebuilds the private lobby first
-	if not Engine.IsLobbyActive(Enum.LobbyType.LOBBY_TYPE_PRIVATE) then
-		return "wait"
-	end
-
 	local current = LobbyData:UITargetFromId(Engine.GetLobbyUIScreen())
 	if not Engine.IsLobbyHost(Enum.LobbyType.LOBBY_TYPE_PRIVATE) or Engine.IsLobbyActive(Enum.LobbyType.LOBBY_TYPE_GAME)
 		or current == nil or current.lobbyType ~= Enum.LobbyType.LOBBY_TYPE_GAME then
@@ -199,6 +195,17 @@ end
 local endGame = CoD.OverlayUtility.Overlays.EndGamePopup
 if endGame ~= nil and not endGame.boiiiParty then
 	endGame.boiiiParty = true
+
+	local stockDescription = endGame.description
+	endGame.description = function(...)
+		local text = stockDescription(...)
+		if game.partyLeavesOnQuit == nil or not Try(game.partyLeavesOnQuit) then
+			return text
+		end
+
+		local notice = "You will also leave the party."
+		return text ~= nil and text ~= "" and text .. "\n" .. notice or notice
+	end
 
 	local stockList = endGame.listDatasource
 	endGame.listDatasource = function(...)

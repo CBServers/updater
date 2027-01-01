@@ -6,8 +6,8 @@
     ],
     [
         "boiii.exe",
-        3549696,
-        "8F2316C860B04E4C260567A8AB77A1C2590DBC94"
+        3656704,
+        "1DDAA168129BA0C715680C55E1B518AD54951104"
     ],
     [
         "data/gamesettings/mp/gamesettings_escort.cfg",
@@ -96,8 +96,8 @@
     ],
     [
         "data/ui_scripts/friend_join/__init__.lua",
-        8556,
-        "7229C2FE7D6EE9C00B123CA49DBAFB4338E4C2C8"
+        8522,
+        "92BA83B803A3D9A49019FA4E9760FF04B3B7B067"
     ],
     [
         "data/ui_scripts/frontend_menus/datasources_change_map_categories.lua",
@@ -126,8 +126,8 @@
     ],
     [
         "data/ui_scripts/frontend_menus/__init__.lua",
-        9384,
-        "3E59CBA076FDC9FAB65034345147DC8A2006DDB8"
+        9464,
+        "B780FD7D439D28ABAD1C4F6C7587446AE2C0A975"
     ],
     [
         "data/ui_scripts/graphics_settings/__init__.lua",
@@ -141,8 +141,8 @@
     ],
     [
         "data/ui_scripts/lobby_settings/__init__.lua",
-        4497,
-        "1FC6D9054AA679106E16EFD91FA6544A5C372905"
+        5744,
+        "9BA6B4855F5439510C032A212ADB37BF76809254"
     ],
     [
         "data/ui_scripts/lua_fixes/__init__.lua",
@@ -156,8 +156,8 @@
     ],
     [
         "data/ui_scripts/party/datasources_start_menu_game_options.lua",
-        6248,
-        "356455ABA2D3BBCC7E3D0EAE05AFF6D501FD2BB4"
+        7907,
+        "9D4182094B8D63FF485710EF90B7C5D99C04D46A"
     ],
     [
         "data/ui_scripts/party/zombie_toast.lua",
@@ -171,8 +171,8 @@
     ],
     [
         "data/ui_scripts/party_follow/__init__.lua",
-        7154,
-        "02FA2FB746F232CE912787F3D404B6EBE70D4437"
+        7437,
+        "0676D0B5EF032F47FD3DE32D2F4BFECFE8A824BD"
     ],
     [
         "data/ui_scripts/playlist/widget_playlist_category_match_settings_info.lua",
@@ -186,8 +186,8 @@
     ],
     [
         "data/ui_scripts/playlist/__init__.lua",
-        939,
-        "FBC0F87748F61E478A0D36A51C1675124D43FC65"
+        1090,
+        "FC50566C602C64210B01345FDB849DB4FEFDA28E"
     ],
     [
         "data/ui_scripts/ranked/online_mods_loaded.lua",
@@ -211,8 +211,8 @@
     ],
     [
         "data/ui_scripts/stats/__init__.lua",
-        14424,
-        "4A4CAA94F77577C57F594156A2F1FFA321F0716D"
+        15777,
+        "5446EBA0AFD771344493B442EA977930CCBE01AD"
     ],
     [
         "data/ui_scripts/weapon_build_kits/__init__.lua",
@@ -220,6 +220,6 @@
         "BE692175B916BC9A8098835BB1EE5A288B35D1E8"
     ],
     {
-        "ManifestHash": "40D82027AC03BA97A3DBB0644AB8DFBC345053664B6DA4CE7393E51184F82F95"
+        "ManifestHash": "CAA922E3D0702EED41D736D444AEA317E12A04D1D606A4F9B6C7624DF619F51E"
     }
 ]
