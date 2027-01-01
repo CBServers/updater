@@ -89,8 +89,8 @@ package.loaded["LUI.mp_hud.OptionsMenu"].options_def = function()
 		})
 	end
 
-	-- Listen-server host: toggle NAT hole punching so Discord friends can join.
-	if Engine.GetDvarBool( "sv_running" ) then
+	-- Listen-server host: who can join. With parties that is the party's privacy, see manage_party.
+	if Engine.GetDvarBool( "sv_running" ) and not partyprivacy.isenabled() then
 		LUI.MenuBuilder.BuildAddChild(self, {
 			type = "UIGenericButton",
 			id = "btn_MPPause_friends",

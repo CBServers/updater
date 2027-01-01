@@ -76,13 +76,13 @@
     ],
     [
         "data/ui_scripts/cb_toast/__init__.lua",
-        3952,
-        "72D2D73244E2B533D8B418D3424DAF03FB4053B2"
+        4017,
+        "BADE58945C7DF9DB8C80F2C132873A77133F113E"
     ],
     [
         "data/ui_scripts/end_game/__init__.lua",
-        6536,
-        "1229873F29ADE5654BBDDB08031D196280F1B336"
+        7958,
+        "CBE5C2C53A38DE786C4FEA7432BAEEC282383F3F"
     ],
     [
         "data/ui_scripts/infect/__init__.lua",
@@ -95,9 +95,14 @@
         "5C6010A5B27FDFB2180658C41559133B20E8291A"
     ],
     [
+        "data/ui_scripts/manage_party/__init__.lua",
+        10338,
+        "7900C97C1EE7042010E8365E226BA3C16B7F20BF"
+    ],
+    [
         "data/ui_scripts/match_settings/__init__.lua",
-        6382,
-        "9FCFCCF6647D99C889840B5D50AED4C39DBDBBB4"
+        6491,
+        "90172600DECF9000588FD90A70A554622C2B45A4"
     ],
     [
         "data/ui_scripts/menu_mods/__init__.lua",
@@ -111,8 +116,13 @@
     ],
     [
         "data/ui_scripts/mp_live_public_lobby/__init__.lua",
-        10040,
-        "5D2DDA5D3BB741E412DDF75A52821F38FE79AA8A"
+        10529,
+        "3C3C98F4F5192DEFDAE3557828662F7D4302EAE2"
+    ],
+    [
+        "data/ui_scripts/party_room/__init__.lua",
+        1923,
+        "7E1FB9F6AFA77FC32D986C032679272A51828D0A"
     ],
     [
         "data/ui_scripts/server_filter/__init__.lua",
@@ -121,8 +131,8 @@
     ],
     [
         "data/ui_scripts/server_list/__init__.lua",
-        17479,
-        "F283D677243AC8E85F55FF9BA20871497B0F62B8"
+        17809,
+        "03E125B8B74448CA2BF13ED3E8E7BC8EA853C374"
     ],
     [
         "data/ui_scripts/stats/__init__.lua",
@@ -136,8 +146,8 @@
     ],
     [
         "data/ui_scripts/team_select/__init__.lua",
-        5166,
-        "F36D9BEE1F4C6B625C4A9C444016BE46E880E156"
+        5219,
+        "2E8F07E325F217F71747D38E21E9309B65F25E43"
     ],
     [
         "iw6mp64_ship.exe",
@@ -151,10 +161,10 @@
     ],
     [
         "iw6x.exe",
-        7123456,
-        "DE0E48C740DD51482F4664EBB3E3F7FB90C8AACA"
+        7263744,
+        "ED8E1182FB8B59A6730CBC081C5E2B84640B3254"
     ],
     {
-        "ManifestHash": "A40356638B95C331A4BD93B8F68B7D45152C99E723F06E3DFB88E70201AA2692"
+        "ManifestHash": "DBCAA4BAC98B9CBD653DD6D0743D06FE60C78D402E203163B47778F87DF26E66"
     }
 ]

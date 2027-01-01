@@ -15,7 +15,17 @@ COLUMN_3 = 800
 COLUMN_4 = 985
 COLUMN_5 = 500
 
+-- Members follow their leader, so they can't pick a server themselves
+local function is_party_member()
+	return partyprivacy and partyprivacy.isenabled() and Lobby.IsInPrivateParty() and not Lobby.IsPrivatePartyHost()
+end
+
 SystemLinkJoinMenu.UpdateGameList = function(f3_arg0, f3_arg1)
+	if is_party_member() then
+		LUI.FlowManager.RequestLeaveMenuByName("menu_systemlink_join")
+		return
+	end
+
 	local f3_local0 = f3_arg1.controller
 	if not f3_local0 then
 		f3_local0 = Engine.GetFirstActiveController()

@@ -2,6 +2,19 @@ if (game:issingleplayer() or not Engine.InFrontend()) then
 	return
 end
 
+-- Only the host starts the match, party members follow
+local is_not_host = function()
+	return not Lobby.IsGameHost()
+end
+
+local refresh_start_button = function( f1_arg0, f1_arg1 )
+	if is_not_host() then
+		-- the status line counts missing players with it
+		Engine.SetDvarInt( "party_minplayers", 1 )
+	end
+	LUI.mp_menus.MPLivePublicLobby.RefreshButtonDisable( f1_arg0, f1_arg1 )
+end
+
 package.loaded["LUI.mp_menus.MPLivePublicLobby"].LivePublicLobbyOptionsFeeder = function( f18_arg0 )
 	local f18_local0 = Lobby.GetVoteMapName( MapVoting.MapA.refNum )
 	local f18_local1 = Lobby.GetVoteMapName( MapVoting.MapB.refNum )
@@ -34,12 +47,15 @@ package.loaded["LUI.mp_menus.MPLivePublicLobby"].LivePublicLobbyOptionsFeeder = 
 			f18_local11[#f18_local11 + 1] = {
 				type = "UIGenericButton",
 				id = "ready_up_button_id",
-				disabledFunc = false,
+				disabledFunc = is_not_host,
 				properties = {
-					disabledFunc = false,
+					disabledFunc = is_not_host,
 					button_text = Engine.Localize( "@LUA_MENU_START_GAME_CAPS" ),
 					button_action_func = ReadyUpAction,
 					desc_text = Engine.Localize( "@LUA_MENU_DESC_READY_UP" ),
+					additional_handlers = {
+						check_button_disable_status = refresh_start_button
+					}
 			}
 		}
 	end

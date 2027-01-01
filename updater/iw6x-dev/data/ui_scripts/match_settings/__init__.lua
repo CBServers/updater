@@ -2,6 +2,11 @@ if (game:issingleplayer() or not Engine.InFrontend()) then
 	return
 end
 
+-- With parties, manage_party puts MANAGE PARTY in its place
+if (partyprivacy.isenabled()) then
+	return
+end
+
 local Lobby = luiglobals.Lobby
 local private_lobby = package.loaded["LUI.mp_menus.MPLivePrivateLobby"]
 if (private_lobby == nil) then

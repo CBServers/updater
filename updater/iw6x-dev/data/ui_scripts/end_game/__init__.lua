@@ -27,8 +27,35 @@ local f0_local4 = function ( f5_arg0 )
 	return Engine.GetDvarBool( "onlinegame" )
 end
 
+local is_party_with_others = function ()
+	return Lobby.IsInPrivateParty() and not Lobby.IsAloneInPrivateParty()
+end
+
+-- A member who leaves the match their leader hosts leaves the party too, on a server the party stays
+local leaves_party = function ()
+	return is_party_with_others() and partyprivacy.isinleadersmatch()
+end
+
+local add_party_notice = function ( message )
+	return leaves_party() and message .. "\n\nYou will also leave the party." or message
+end
+
 local f0_local5 = function ( f6_arg0 )
-	if f0_local4( f6_arg0 ) then
+	if f0_local4( f6_arg0 ) and is_party_with_others() then
+		local leaving_party = leaves_party()
+		-- private match has to be off before the menu loads
+		Engine.SetDvarBool( "xblive_privatematch", false )
+		-- the other way round the server never hears that we left
+		Engine.ExecFirstClient( "disconnect" )
+		Engine.ExecFirstClient( "xstopparty" )
+		if leaving_party then
+			Engine.ExecFirstClient( "xstopprivateparty" )
+		end
+		Engine.ExecFirstClient( "onlinegame 1" )
+		if leaving_party then
+			Engine.ExecFirstClient( "xstartprivateparty" )
+		end
+	elseif f0_local4( f6_arg0 ) then
 		Engine.ExecFirstClient( "xstopprivateparty" )
 		Engine.ExecFirstClient( "disconnect" )
 		Engine.ExecFirstClient( "xblive_privatematch 0" )
@@ -67,6 +94,10 @@ local f0_local8 = function ( f9_arg0, f9_arg1 )
 	Engine.Exec( "onPlayerQuit" )
 	if Engine.GetDvarBool( "sv_running" ) then
 		f0_local3( f9_arg0 )
+	elseif is_party_with_others() then
+		-- the members on this server leave it too, and the party stays
+		Engine.ExecNow( "party_leave_together" )
+		f0_local5( f9_arg0 )
 	else
 		f0_local2( f9_arg0 )
 	end
@@ -142,7 +173,7 @@ local f0_local12 = function ()
 		id = "privateGame_options_list_id",
 		properties = {
 			message_text_alignment = LUI.Alignment.Center,
-			message_text = f13_local1,
+			message_text = add_party_notice( f13_local1 ),
 			popup_title = f13_local2,
 			padding_top = 12,
 			yes_action = f0_local7
@@ -156,6 +187,11 @@ local f0_local12 = function ()
 end
 
 local f0_local13 = function ()
+	-- Combat Training with others ends for everyone, as a private match does
+	if Engine.GetDvarBool( "sv_running" ) and (f0_local10() or partyprivacy.ishostingothers()) then
+		return f0_local12()
+	end
+
 	local self = LUI.UIElement.new()
 	self.id = "leave_game_id"
 	self:registerAnimationState( "default", {
@@ -175,7 +211,7 @@ local f0_local13 = function ()
 		id = "publicGame_options_list_id",
 		properties = {
 			message_text_alignment = LUI.Alignment.Center,
-			message_text = Engine.IsAliensMode() and Engine.Localize( "@ALIENS_LEAVE_GAME_DESC" ) or Engine.Localize( "@LUA_MENU_LEAVE_GAME_DESC" ),
+			message_text = add_party_notice( Engine.IsAliensMode() and Engine.Localize( "@ALIENS_LEAVE_GAME_DESC" ) or Engine.Localize( "@LUA_MENU_LEAVE_GAME_DESC" ) ),
 			popup_title = Engine.IsAliensMode() and Engine.Localize( "@MENU_NOTICE" ) or Engine.Localize( "@LUA_MENU_LEAVE_GAME_TITLE" ),
 			padding_top = 12,
 			yes_action = f0_local11
