@@ -2,8 +2,22 @@ function CONDITIONS.IsMatchSimToolEnabled(self)
 	return false
 end
 
+-- Party members only follow, everything here is their leader's to set up
+local function is_member()
+	return Lobby.IsInPrivateParty() and not Lobby.IsPrivatePartyHost()
+end
+
+local function lock_for_members(self, button, controller_index)
+	local function update()
+		button:SetButtonDisabled(is_member())
+	end
+
+	self:SubscribeToModel(LUI.DataSourceInGlobalModel.new("frontEnd.lobby.areWeGameHost"):GetModel(controller_index), update)
+	self:SubscribeToModel(DataSources.frontEnd.lobby.memberCount:GetModel(controller_index), update)
+	update()
+end
+
 local set_matchmaking_dvars = function()
-	Engine.Exec("xstopprivateparty")
 	Engine.Exec("online_matchmaking_dedi_required 0")
 	Engine.Exec("online_matchmaking_disband_on_update_failure 1")
 	Engine.Exec("online_matchmaking_no_dedi_search 1")
@@ -80,12 +94,20 @@ local LobbyMissionButtons = function(menu, controller)
 		})
 	end)
 
-	set_matchmaking_dvars()
-	SyncCombatTrainingMatchRules()
+	lock_for_members(self, StartButton, controller_index)
+	lock_for_members(self, GameSetupButton, controller_index)
 
-	if not CombatTrainingVoteRequested then
-		CombatTrainingVoteRequested = true
-		Engine.Exec("xpartystartvote 15")
+	if is_member() then
+		-- The status line counts missing players with it
+		Engine.Exec("party_minplayers 1")
+	else
+		set_matchmaking_dvars()
+		SyncCombatTrainingMatchRules()
+
+		if not CombatTrainingVoteRequested then
+			CombatTrainingVoteRequested = true
+			Engine.Exec("xpartystartvote 15")
+		end
 	end
 
 	local CRMMain = MenuBuilder.BuildRegisteredType("CRMMain", {
@@ -108,3 +130,23 @@ local LobbyMissionButtons = function(menu, controller)
 end
 
 MenuBuilder.m_types["LobbyMissionButtons"] = LobbyMissionButtons
+
+-- The stock question only names the lobby, but a member leaves the party with it
+local LeaveMissionLobby_original = MenuBuilder.m_types["LeaveMissionLobby"]
+MenuBuilder.m_types["LeaveMissionLobby"] = function(menu, options)
+	if not is_member() then
+		return LeaveMissionLobby_original(menu, options)
+	end
+
+	local popup = MenuBuilder.BuildRegisteredType("PopupYesNo", {
+		title = Engine.Localize("MENU_NOTICE"),
+		message = Engine.Localize("XBOXLIVE_LEAVEPARTYANDLOBBY"),
+		yesAction = function()
+			Lobby.LeavePublicLobby()
+			LUI.FlowManager.RequestLeaveMenu(options.LobbyMission, true, true)
+		end,
+		noAction = function() end,
+	})
+	popup.id = "LeaveMissionLobby"
+	return popup
+end

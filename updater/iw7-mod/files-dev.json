@@ -261,8 +261,8 @@
     ],
     [
         "cdata/ui_scripts/EndGame/__init__.lua",
-        9725,
-        "F55251F34259EF5BF036443B530FDB5AAA150623"
+        11236,
+        "F73E912FD29230126BFB035BEF335C3CF9CE3411"
     ],
     [
         "cdata/ui_scripts/Lobby/GameSetupButtonsBots.lua",
@@ -276,8 +276,8 @@
     ],
     [
         "cdata/ui_scripts/Lobby/LobbyMissionButtons.lua",
-        4318,
-        "50BB278D251DFD0D7748229AAFE9355B9A3D0D8A"
+        5756,
+        "04B9FA0913748630B1DD40ECAB4762E6735565D3"
     ],
     [
         "cdata/ui_scripts/Lobby/__init__.lua",
@@ -320,6 +320,11 @@
         "FCF12AF8AF708FFCBC0A96353ED58B8ADC081F2D"
     ],
     [
+        "cdata/ui_scripts/ManageParty/__init__.lua",
+        10186,
+        "0C829579A5BDE7420F9A59292865C1035C9C9DA3"
+    ],
+    [
         "cdata/ui_scripts/MatchSettings/__init__.lua",
         5524,
         "5F278613FDC912215CA5BDFBA22F486A36955113"
@@ -348,6 +353,16 @@
         "cdata/ui_scripts/Mods/__init__.lua",
         123,
         "ADE157FF5AD6687C1ED78F567B9872D27B602C72"
+    ],
+    [
+        "cdata/ui_scripts/PartyMember/__init__.lua",
+        1499,
+        "B4B81F672C1183BFFCDEA5EFC3EFC9132644DC45"
+    ],
+    [
+        "cdata/ui_scripts/PartyRoom/__init__.lua",
+        1038,
+        "AEAACF3B265381434A84AC8957A44DDF05E6660E"
     ],
     [
         "cdata/ui_scripts/Patches/__init__.lua",
@@ -431,10 +446,10 @@
     ],
     [
         "iw7-mod.exe",
-        5827584,
-        "4C0D90445133F495602742EBC8A32FAB2713D0FB"
+        5985792,
+        "725653A8D770428A33973ADDDE2F2821713E5728"
     ],
     {
-        "ManifestHash": "A1925C5886FACA8CC546265363F48A588506C48DA7F430E6BD3B57B57539016F"
+        "ManifestHash": "E7E78C6F2A9476A0D85A0A33BB0668E3EF71835BB29D9EFC78542740F6133280"
     }
 ]
