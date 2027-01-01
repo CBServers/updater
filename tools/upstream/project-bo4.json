@@ -1,12 +1,12 @@
 {
-  "fingerprint": "f92e4ab2d770",
+  "fingerprint": "b7ed522abbca",
   "sources": [
     {
       "name": "CBServers/shield-launcher",
       "kind": "release",
-      "version": "v1.1.4-cb.26",
-      "url": "https://github.com/CBServers/shield-launcher/releases/tag/v1.1.4-cb.26",
-      "key": "4b315e92f2d1ee5093b4c377f5ad591b0945fd3a827361b5005cf726308f7d83"
+      "version": "v1.1.6-cb.27",
+      "url": "https://github.com/CBServers/shield-launcher/releases/tag/v1.1.6-cb.27",
+      "key": "b31f9a9a097a80100f713ac87181f5661b8547ea9f55e6b0dae225f1634047e0"
     },
     {
       "name": "Shield game content",

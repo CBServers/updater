@@ -12,7 +12,7 @@
     [
         "Launch Project BO4.exe",
         112640,
-        "31DD5C84C006D6B7775FAD637FA5E78D200B672F"
+        "E03C45AA48FAF30B60B62D4309463CA649069719"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Data/blackmarket_data.json",
@@ -2031,8 +2031,8 @@
     ],
     [
         "project-bo4/launcher/Shield_Launcher.exe",
-        667136,
-        "FD209ADF95CA70591979DEBF1FB508FFD304E5DA"
+        657920,
+        "EA04206811F54E984581A96E1454D28C6F7FA3CA"
     ],
     [
         "project-bo4/launcher/Sounds/startup_sound.mp3",
@@ -2190,6 +2190,6 @@
         "BBD9A6226923CE983304E8035F796488B818D30E"
     ],
     {
-        "ManifestHash": "D308D392C304F3557F1442E4A3B104B74ACDB0C7600A5627D7B67C0AAB754395"
+        "ManifestHash": "6CEA5BB4B622F07C8F332528A6EDF36113DC213EC212A8A62F007260AC6DA97D"
     }
 ]
