@@ -1,7 +1,7 @@
 local Lobby = luiglobals.Lobby
 local MPLobbyOnline = LUI.mp_menus.MPLobbyOnline
 
-function LeaveLobby()
+local function LeaveLobby()
     LeaveXboxLive()
     if Lobby.IsInPrivateParty() == false or Lobby.IsPrivatePartyHost() then
         LUI.FlowManager.RequestLeaveMenuByName("menu_xboxlive")
@@ -19,7 +19,7 @@ function menu_xboxlive(f16_arg0)
 
     local serverListButton = menu:AddButton("@LUA_MENU_SERVERLIST", function(a1)
         LUI.FlowManager.RequestAddMenu(a1, "menu_systemlink_join", true, nil)
-    end)
+    end, MPLobbyOnline.disablePublicMatchButton)
     serverListButton:setDisabledRefreshRate(500)
     if Engine.IsCoreMode() then
         menu:AddCACButton()

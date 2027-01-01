@@ -132,8 +132,8 @@ local function show_toast(root, event)
     toast:animateToState("visible", FADE_IN_MS)
 end
 
-local root = Engine.GetLuiRoot()
-if root then
+-- While a match loads, the roots exist before Engine.GetLuiRoot knows them
+for _, root in pairs(LUI.roots) do
     root:registerEventHandler("cb_toast", function(element, event)
         local ok, err = pcall(show_toast, root, event)
         if not ok then

@@ -69,7 +69,8 @@ if not game:issingleplayer() then
     local addPauseButtons = function(element)
         local menu = element
         -- Listen-server host (sv_running): show the friends toggle in place of quit-to-desktop.
-        if (Engine.GetDvarBool("sv_running")) then
+        -- With parties on, party_menu.lua has the privacy and everyone gets quit-to-desktop.
+        if (Engine.GetDvarBool("sv_running") and not partyprivacy.isenabled()) then
             pcall(function()
                 local button = menu:AddButton(friends_button_text(), on_toggle_friends)
                 if (button and button.rename) then

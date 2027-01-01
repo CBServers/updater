@@ -26,8 +26,8 @@
     ],
     [
         "cdata/ui_scripts/cb_toast/__init__.lua",
-        4517,
-        "25DA9B3F33886CFBA0C40F8E8AA8F744D96C5D15"
+        4582,
+        "7AB580ABC5A8F0A4735B9E604995AEF397662C12"
     ],
     [
         "cdata/ui_scripts/classes/__init__.lua",
@@ -81,8 +81,8 @@
     ],
     [
         "cdata/ui_scripts/match_settings/__init__.lua",
-        3467,
-        "2503A7B0639E92B364737E562AEB770B9D73826B"
+        3566,
+        "2143EDD94E81E67F1F37581D9A1C2506223CB5B4"
     ],
     [
         "cdata/ui_scripts/mods/download.lua",
@@ -141,8 +141,8 @@
     ],
     [
         "cdata/ui_scripts/patches/pausequit.lua",
-        3166,
-        "5FFFEA88DB3FBE8FB2A88C32E03B1EB6457195EA"
+        3293,
+        "EE5ED06267AB7B5939B36108AD81D6CDC4BCBEE1"
     ],
     [
         "cdata/ui_scripts/patches/scoreboard.lua",
@@ -171,8 +171,8 @@
     ],
     [
         "cdata/ui_scripts/server_list/lobby.lua",
-        3421,
-        "8AB2BE86B523998E768ED955A4458D4693ED3A00"
+        3467,
+        "979AEBD3B0D5A845C526B3A3A9DDB27FDD1CDCEF"
     ],
     [
         "cdata/ui_scripts/server_list/serverlist.lua",
@@ -271,10 +271,10 @@
     ],
     [
         "h1-mod.exe",
-        10147328,
-        "E283D1EDE97942ECCBD691C6562E128E22EB7010"
+        10291200,
+        "4B91DF4D67E92E4B1E9E498AADAA9AA66AC5F0D2"
     ],
     {
-        "ManifestHash": "F2FEB8867B2DABA26B533D057F1CB6B03865BB4CC44192F9A8ACAF5C7CB209A8"
+        "ManifestHash": "A2D48F38E0889AC7009C0635CC5AEF4162801F2D6FAC393C515E104EB319F12C"
     }
 ]

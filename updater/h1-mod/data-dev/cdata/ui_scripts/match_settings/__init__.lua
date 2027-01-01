@@ -2,6 +2,11 @@ if (game:issingleplayer() or not Engine.InFrontend()) then
     return
 end
 
+-- The party's own privacy decides who can join
+if (partyprivacy.isenabled()) then
+    return
+end
+
 -- "MATCH SETTINGS" in the private match lobby; the popup only sets dvars that nat.cpp reads in-match
 local Lobby = luiglobals.Lobby
 local POPUP_ID = "cb_match_settings_popup"
