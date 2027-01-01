@@ -661,13 +661,13 @@
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/ProgressionFixes.luac",
-        3980,
-        "ECD772D7F238DCE31717D280CD0F26F855105701"
+        4296,
+        "658E4639FBE58A11A1BD69C496CE34E105052689"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/ProgressionFixes.luacallstackdb",
-        34773,
-        "A7F49DE0FE5DA7238D5FDD82F2B13D990D53A2E7"
+        33969,
+        "7C1A23208998BF7C9A4EFD406BE03434DAE18CE1"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Frontend/RankUtils.luac",
@@ -1581,13 +1581,13 @@
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Game/ClassEdit.luac",
-        14267,
-        "1C231ED7A789C0EE53861316B08FDE2029A3A5D3"
+        15831,
+        "5B6E417737D4AB5498F69608F9D637DF90AB4AC5"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Game/ClassEdit.luacallstackdb",
-        82998,
-        "71F56E3FE722DA799669E7B274ABA939A7472272"
+        97854,
+        "FEF739C7665117CE2ECA79CEC3C8E70E3494A040"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Lua/Game/CustomMapHud.luac",
@@ -1811,13 +1811,13 @@
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Scripts/SupportCSC.csic",
-        52348,
-        "3122E770C5C60D301F5C6DF2E31FD35AAE23D8EB"
+        54208,
+        "B16FFA1686FBB5CDC6241D3340F85C8EB49AA9C9"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/Scripts/SupportGSC.gsic",
-        399284,
-        "E0ADF3163C077BA99674DDEFB5D6882356033CD1"
+        399900,
+        "518E09AC52D66E759D9B4DABBAA07D001AD67BC5"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/SupportUtils/SupportErrors.tsv",
@@ -1826,8 +1826,8 @@
     ],
     [
         "project-bo4/internals/T8ShieldSupport/SupportUtils/SupportHashes.txt",
-        81033,
-        "ADBDE320111A8E300B1B2C08879E5A28F99036EC"
+        81912,
+        "16E701F3939C1606E3374E934F85934342E5C227"
     ],
     [
         "project-bo4/internals/T8ShieldSupport/SupportUtils/SupportStrings.txt",
@@ -2041,8 +2041,8 @@
     ],
     [
         "project-bo4/launcher/XInput9_1_0.dll",
-        6871040,
-        "6F7AD3614E5889FBE83D57FAFC8FEA52E4483E49"
+        6874624,
+        "322157F592B42EBD750418340674C86EA036EBCA"
     ],
     [
         "project-bo4/music_manager/music/add your own musics here.txt",
@@ -2186,10 +2186,10 @@
     ],
     [
         "project-bo4/zone_mods/T8ShieldSupport_FF/config.json",
-        184715,
-        "D7764C549831E7750B8F178BEC426BC2E05D0F7E"
+        184748,
+        "BBD9A6226923CE983304E8035F796488B818D30E"
     ],
     {
-        "ManifestHash": "5EB9B106CF9D02004DF09D5BD3DB5FC892F1D434A60F2563AD2A22CDEF03411F"
+        "ManifestHash": "D308D392C304F3557F1442E4A3B104B74ACDB0C7600A5627D7B67C0AAB754395"
     }
 ]

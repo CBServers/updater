@@ -3648,7 +3648,8 @@
                     "name": "Richtofen (No Vials)"
                 }
             ],
-            "override": true
+            "override": true,
+            "sounds_last": true
         },
         "support_mp": {
             "hook": "mp_common",
