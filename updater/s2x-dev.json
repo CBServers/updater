@@ -270,6 +270,11 @@
         "405459499F1E8E68FE39D0FC8DC6616B4D41F11C"
     ],
     [
+        "data/ui_scripts/mp/patches/party_leave.lua",
+        3307,
+        "B6436467C99457BFF88F09CD692F6D04A8412DF6"
+    ],
+    [
         "data/ui_scripts/mp/patches/unlocks.lua",
         20948,
         "3A5DC13F3B147731DEF24EB6512E03F3BD92F578"
@@ -281,8 +286,8 @@
     ],
     [
         "data/ui_scripts/mp/patches/__init__.lua",
-        525,
-        "4934424B1CB3C78C31DC8DE97C349143273EC093"
+        586,
+        "E53DEE76E76CF59BECFCFC4B741399D7D98A32D6"
     ],
     [
         "data/ui_scripts/mp/quartermaster/__init__.lua",
@@ -311,10 +316,10 @@
     ],
     [
         "s2x.exe",
-        10834944,
-        "313FE251A237E65F1AA8EC9FFDBABF3613252EDA"
+        10853888,
+        "08F9894B028BD2AD5CDAF88F90B8B46F768E40DA"
     ],
     {
-        "ManifestHash": "FE70F760D2BD99A64926E96BF26A4DA29712E6AD683F0F7FCC8664147C7630F9"
+        "ManifestHash": "C07568FBF8E51D7C67FFE979387DF5E23336DF8870DEDF3342339945ADCEC11C"
     }
 ]

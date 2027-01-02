@@ -6,6 +6,7 @@ package.loaded["unlocks"] = nil
 package.loaded["cb_toast"] = nil
 package.loaded["unlock_overrides"] = nil
 package.loaded["leave_game"] = nil
+package.loaded["party_leave"] = nil
 
 require( "dedicated_party" )
 require( "dedicated_lobby" )
@@ -15,3 +16,4 @@ require( "unlocks" )
 require( "cb_toast" )
 require( "unlock_overrides" )
 require( "leave_game" )
+require( "party_leave" )
