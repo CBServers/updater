@@ -261,8 +261,8 @@
     ],
     [
         "cdata/ui_scripts/EndGame/__init__.lua",
-        11236,
-        "F73E912FD29230126BFB035BEF335C3CF9CE3411"
+        11497,
+        "69E77C666DCA6F9CB23578B58233E2651783DF53"
     ],
     [
         "cdata/ui_scripts/Lobby/GameSetupButtonsBots.lua",
@@ -446,10 +446,10 @@
     ],
     [
         "iw7-mod.exe",
-        5985792,
-        "725653A8D770428A33973ADDDE2F2821713E5728"
+        5992448,
+        "2B2EBCD3DD37C6FD2395C7DF46EA7F6C05F92023"
     ],
     {
-        "ManifestHash": "E7E78C6F2A9476A0D85A0A33BB0668E3EF71835BB29D9EFC78542740F6133280"
+        "ManifestHash": "2CDFC99333BB2FBBB03823C8626FB44BBE63AFCB6D39D381DBE8F8262C7ED671"
     }
 ]
