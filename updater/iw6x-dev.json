@@ -81,8 +81,8 @@
     ],
     [
         "data/ui_scripts/end_game/__init__.lua",
-        7958,
-        "CBE5C2C53A38DE786C4FEA7432BAEEC282383F3F"
+        8220,
+        "ED28E0A0F11D6602B45B34F36618A874AE7345E3"
     ],
     [
         "data/ui_scripts/infect/__init__.lua",
@@ -161,10 +161,10 @@
     ],
     [
         "iw6x.exe",
-        7267328,
-        "6CBA360B0D58A47F7683584F09839A38667B3D5D"
+        7271424,
+        "090556460CA1AF9A04DE970C95D9D5EAB17AB181"
     ],
     {
-        "ManifestHash": "BC1D57D2F0F21786B2DCD4CF7D9EEA713440B533458A1F39C424ACA30423667C"
+        "ManifestHash": "08141C54DE11623EBECB8D1124785891F34FFC640443D439FF9EBE061E8CDCB6"
     }
 ]
