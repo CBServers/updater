@@ -76,8 +76,8 @@
     ],
     [
         "data/ui_scripts/endgame/__init__.lua",
-        7567,
-        "2623A5DC11147072ECB5FD10AF8829FC929AE813"
+        7827,
+        "4C23143F46DB87683C7EB932DD10417E4DA0C446"
     ],
     [
         "data/ui_scripts/hud_info/hud.lua",
@@ -171,8 +171,8 @@
     ],
     [
         "s1x.exe",
-        8051200,
-        "2BA5C848E85F84DCE47F71757AE46B03103A0A8E"
+        8056832,
+        "FEA830FA580425DCF3998FE7190A576AF431B0D0"
     ],
     [
         "s1_mp64_ship.exe",
@@ -185,6 +185,6 @@
         "BF0B4972F9CFF75958BA77D36E899AB712E10DAA"
     ],
     {
-        "ManifestHash": "CB9D1521406CDCDB6D11F30999F49EC2442FE5EBA7C45E9FFE530002560914DC"
+        "ManifestHash": "F2CDC7A861FA0CEE5F8121BFC77C98B9BA0202D0688DF8D7E4B5A04D90BD1E6F"
     }
 ]

@@ -35,18 +35,19 @@ local IsPartyWithOthers = function()
 	return Lobby.IsInPrivateParty() and not Lobby.IsAloneInPrivateParty()
 end
 
--- A member who leaves the match their leader hosts leaves the party too, on a server the party stays
+-- A member who leaves the match their leader is in leaves the party too, and a leader who leaves members behind ends it
 local LeavesParty = function()
-	return IsPartyWithOthers() and partyprivacy.isinleadersmatch()
+	return IsPartyWithOthers() and partyprivacy.leavesparty()
 end
 
+-- The leader is asked about the party next
 local AddPartyNotice = function(message)
-	return LeavesParty() and message .. "\n\nYou will also leave the party." or message
+	return not Lobby.IsPrivatePartyHost() and LeavesParty() and message .. "\n\nYou will also leave the party." or message
 end
 
-local f0_local5 = function(f6_arg0)
+local f0_local5 = function(f6_arg0, brings_party)
 	if f0_local4(f6_arg0) and IsPartyWithOthers() then
-		local leaves_party = LeavesParty()
+		local leaves_party = not brings_party and LeavesParty()
 		-- private match has to be off before the menu loads
 		Engine.ExecFirstClient("xstopparty")
 		Engine.SetDvarBool("xblive_privatematch", false)
@@ -108,7 +109,7 @@ local f0_local8 = function(f9_arg0, f9_arg1)
 	elseif IsPartyWithOthers() then
 		-- the members on this server leave it too, and the party stays
 		Engine.ExecNow("party_leave_together")
-		f0_local5(f9_arg0)
+		f0_local5(f9_arg0, true)
 	else
 		f0_local2(f9_arg0)
 	end
@@ -185,7 +186,8 @@ local f0_local12 = function()
 			message_text = AddPartyNotice(Engine.Localize("@LUA_MENU_END_GAME_DESC")),
 			popup_title = Engine.Localize("@LUA_MENU_LEAVE_GAME_TITLE"),
 			padding_top = 12,
-			yes_action = f0_local7
+			-- on a server the leader is asked about the party
+			yes_action = f0_local10() and not Engine.GetDvarBool("sv_running") and f0_local11 or f0_local7
 		}
 	})
 	local f13_local1 = LUI.UIBindButton.new()
